@@ -1,0 +1,10 @@
+# Data (never commit raw/cache)
+data/cache/
+data/raw/
+logs/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+*.zip
