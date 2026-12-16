@@ -1,0 +1,10 @@
+[Unit]
+Description=Start/watch the F1 data download at login and every 20 minutes
+
+[Timer]
+OnStartupSec=2min
+OnUnitActiveSec=20min
+Unit=f1-autoresume.service
+
+[Install]
+WantedBy=timers.target

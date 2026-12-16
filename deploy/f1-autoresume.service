@@ -1,0 +1,9 @@
+[Unit]
+Description=Resume F1 data download in tmux if not running (watchdog)
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/projects/f1-race-prediction
+ExecStart=%h/projects/f1-race-prediction/scripts/autoresume.sh
+# keep the tmux server / downloader alive after this oneshot exits
+KillMode=process

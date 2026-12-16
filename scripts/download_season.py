@@ -274,6 +274,17 @@ def fastf1_authenticated() -> tuple[bool, str]:
     return True, f"subscription={tok.claims.get('SubscriptionStatus')}"
 
 
+def notify(title: str, body: str):
+    """Best-effort desktop notification (no-op without a desktop session)."""
+    import shutil
+    import subprocess
+    if shutil.which("notify-send"):
+        try:
+            subprocess.run(["notify-send", "-u", "critical", title, body], timeout=10, check=False)
+        except Exception:  # noqa: BLE001
+            pass
+
+
 def wait_for_token():
     """Pause (not stop) while the F1TV token is missing/expired, so that we never
     write empty sessions; resumes once the user re-authenticates."""
@@ -286,6 +297,7 @@ def wait_for_token():
             return
         if not warned:
             log.error("PAUSED: %s. Waiting; re-check every 5 min.", msg)
+            notify("F1 download PAUSED", "F1TV token expired. Run: .venv/bin/python -m fastf1 auth f1tv --authenticate")
             warned = True
         time.sleep(300)
 
@@ -352,8 +364,7 @@ def download_fastf1(year: int, ck: Checkpoint, allow_unauth: bool = False):
     ok, msg = fastf1_authenticated()
     log.info("FastF1 auth: %s", msg)
     if not ok and not allow_unauth:
-        log.error("Skipping FastF1 for %d: livetiming requires an F1TV subscription token. %s", year, msg)
-        return
+        wait_for_token()  # pause until the user re-authenticates, then continue
     fastf1 = fastf1_setup()
     sched = fastf1.get_event_schedule(year, include_testing=False)
     now = datetime.now(timezone.utc)
@@ -367,7 +378,8 @@ def download_fastf1(year: int, ck: Checkpoint, allow_unauth: bool = False):
             sdate = ev.get(f"Session{idx}DateUtc")
             if sdate is not None and str(sdate) != "NaT" and sdate.tz_localize("UTC") > now:
                 continue
-            wait_for_token()
+            if not allow_unauth:
+                wait_for_token()
             t0, r0, b0 = time.time(), req_snapshot(), dir_size(CACHE_DIR)
             err, missing = "", []
             try:
@@ -420,6 +432,25 @@ def main():
             download_fastf1(year, ck, allow_unauth=args.allow_unauth)
     counts = collections.Counter(v["status"] for v in ck.data.values())
     log.info("finished. checkpoint status counts: %s", dict(counts))
+
+    # Mark the download complete when every FastF1 session of these years is done,
+    # or gave up after 3 attempts (genuinely missing data). autoresume.sh stops then.
+    if "fastf1" in sources:
+        years = {str(y) for y in args.years}
+        open_items = [k for k, v in ck.data.items()
+                      if k.startswith("fastf1/") and k.split("/")[1] in years
+                      and v["status"] != "done" and v.get("attempts", 0) < 3]
+        if open_items:
+            log.info("%d sessions still open (will retry): %s", len(open_items), open_items[:10])
+        else:
+            gave_up = [k for k, v in ck.data.items() if k.startswith("fastf1/")
+                       and k.split("/")[1] in years and v["status"] != "done"]
+            (RAW_DIR / "DOWNLOAD_COMPLETE").write_text(json.dumps(
+                {"years": sorted(years), "finished": datetime.now().isoformat(timespec="seconds"),
+                 "not_done_after_3_attempts": gave_up}, indent=1))
+            log.info("ALL DONE for %s; %d sessions incomplete after 3 attempts", sorted(years), len(gave_up))
+            notify("F1 download finished", f"FastF1 {min(years)}-{max(years)} done. "
+                   f"{len(gave_up)} sessions incomplete after 3 attempts.")
 
 
 if __name__ == "__main__":
