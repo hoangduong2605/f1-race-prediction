@@ -157,7 +157,7 @@ leakage and timeline tests need the processed data and run on the machine that h
 
 Data comes from:
 - [FastF1](https://github.com/theOehrly/Fast-F1) (F1 live timing);
-- [Jolpica-F1](https://github.com/jolpica/jolpica-f1) (the Ergast successor);
+- [Jolpica-F1](https://github.com/jolpica/jolpica-f1) (the Ergast successor, CC BY-NC-SA 4.0);
 - [Open-Meteo](https://open-meteo.com/) (forecasts and ERA5 reanalysis, CC BY 4.0);
 - FIA decision documents.
 
@@ -169,6 +169,9 @@ Formula One Licensing B.V.
 
 ## License
 
-The code is released under the [MIT License](LICENSE). The data and anything derived
-from it remain subject to the terms of their sources listed above: for example,
-Open-Meteo data is CC BY 4.0 and FIA documents belong to the FIA.
+- **Code:** [MIT License](LICENSE).
+- **Data files** (`data/features/`, `data/models/`, `predictions/`, figures and notebook
+  outputs): **not** MIT. They are released under CC BY-NC-SA 4.0, the license of the
+  Jolpica-F1 results they are built from, and are for non-commercial use only. See
+  [DATA_LICENSE.md](DATA_LICENSE.md) for which files are covered and the terms of each
+  source.
