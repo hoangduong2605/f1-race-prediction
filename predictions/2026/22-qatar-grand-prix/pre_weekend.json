@@ -1,0 +1,46 @@
+{
+ "meta": {
+  "year": 2026,
+  "round": 22,
+  "race_name": "Qatar Grand Prix",
+  "circuit_id": "losail",
+  "checkpoint": "pre_weekend",
+  "cutoff_utc": "2026-11-27T12:30:00+00:00",
+  "race_start_utc": "2026-11-29T16:00:00+00:00",
+  "generated_utc": "2026-12-23T02:14:32+00:00",
+  "backfill": true,
+  "calendar_estimated": false,
+  "provisional_entry_list": false,
+  "train_events": 194,
+  "n_sims": 10000,
+  "sigma": 0.6,
+  "sc_boost": 0.5,
+  "gamma": 0.0,
+  "dnf_model": "logistic"
+ },
+ "context": {
+  "safety_car_probability_model": 0.763,
+  "sc_rate_all_races": 0.763,
+  "sc_rate_this_circuit": 1.0,
+  "sc_circuit_races": 4,
+  "grid_finish_corr": 0.718,
+  "overtaking_difficulty_pct": 35,
+  "editions": 4,
+  "pit_stops_expected": 2.49,
+  "pit_stops_seasons": [
+   2021,
+   2023,
+   2024,
+   2025
+  ],
+  "rain": {
+   "forecast_precipitation_mm": 0.0,
+   "forecast_temperature_c": 23.4,
+   "forecast_lead_days": 3,
+   "rain_expected": false,
+   "source": "archived forecast",
+   "rain_climatology": 0.0,
+   "climatology_races": 4
+  }
+ }
+}

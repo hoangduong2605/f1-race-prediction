@@ -1,0 +1,41 @@
+{
+ "meta": {
+  "year": 2027,
+  "round": 1,
+  "race_name": "Bahrain Grand Prix",
+  "circuit_id": "bahrain",
+  "checkpoint": "pre_weekend",
+  "cutoff_utc": "2027-03-12T10:30:00+00:00",
+  "race_start_utc": "2027-03-14T15:00:00+00:00",
+  "generated_utc": "2026-12-23T02:15:14+00:00",
+  "backfill": false,
+  "calendar_estimated": true,
+  "provisional_entry_list": true,
+  "train_events": 196,
+  "n_sims": 10000,
+  "sigma": 0.6,
+  "sc_boost": 0.5,
+  "gamma": 0.0,
+  "dnf_model": "logistic"
+ },
+ "context": {
+  "safety_car_probability_model": 0.765,
+  "sc_rate_all_races": 0.765,
+  "sc_rate_this_circuit": 0.889,
+  "sc_circuit_races": 9,
+  "grid_finish_corr": 0.73,
+  "overtaking_difficulty_pct": 39,
+  "editions": 8,
+  "pit_stops_expected": 2.45,
+  "pit_stops_seasons": [
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "rain": {
+   "rain_climatology": 0.0,
+   "climatology_races": 9
+  }
+ }
+}

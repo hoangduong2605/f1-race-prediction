@@ -1,0 +1,8 @@
+pyproject.toml
+src/f1pred/__init__.py
+src/f1pred/paths.py
+src/f1pred.egg-info/PKG-INFO
+src/f1pred.egg-info/SOURCES.txt
+src/f1pred.egg-info/dependency_links.txt
+src/f1pred.egg-info/top_level.txt
+src/f1pred/sources/__init__.py

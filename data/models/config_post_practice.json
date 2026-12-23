@@ -1,0 +1,38 @@
+{
+ "config": {
+  "lgb": {
+   "objective": "lambdarank",
+   "learning_rate": 0.056813146338545076,
+   "num_leaves": 23,
+   "min_data_in_leaf": 123,
+   "feature_fraction": 0.5637030314396082,
+   "bagging_fraction": 0.8,
+   "bagging_freq": 1,
+   "lambda_l2": 1.2652920245805401,
+   "lambdarank_truncation_level": 20,
+   "verbose": -1,
+   "num_threads": 4,
+   "seed": 7
+  },
+  "xgb": {
+   "objective": "rank:ndcg",
+   "learning_rate": 0.056813146338545076,
+   "max_depth": 3,
+   "min_child_weight": 5.1261168145783484,
+   "subsample": 0.8,
+   "colsample_bytree": 0.5637030314396082,
+   "reg_lambda": 1.2652920245805401,
+   "nthread": 4,
+   "seed": 7,
+   "lambdarank_pair_method": "topk",
+   "lambdarank_num_pair_per_sample": 20
+  },
+  "n_trees": 650,
+  "decay": 0.9244186174005035,
+  "reg_bonus": 2.0160000274892838,
+  "w_lgb": 0.5139522169682531
+ },
+ "best_value": 1.5418980718062538,
+ "default_value": 1.5312133758526034,
+ "n_trials": 40
+}

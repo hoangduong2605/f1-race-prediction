@@ -1,0 +1,45 @@
+{
+ "meta": {
+  "year": 2026,
+  "round": 21,
+  "race_name": "Las Vegas Grand Prix",
+  "circuit_id": "vegas",
+  "checkpoint": "post_practice",
+  "cutoff_utc": "2026-11-20T05:42:21.182000+00:00",
+  "race_start_utc": "2026-11-22T04:00:00+00:00",
+  "generated_utc": "2026-12-23T02:14:15+00:00",
+  "backfill": true,
+  "calendar_estimated": false,
+  "provisional_entry_list": false,
+  "train_events": 193,
+  "n_sims": 10000,
+  "sigma": 0.6,
+  "sc_boost": 0.25,
+  "gamma": 0.0,
+  "dnf_model": "logistic"
+ },
+ "context": {
+  "safety_car_probability_model": 0.762,
+  "sc_rate_all_races": 0.762,
+  "sc_rate_this_circuit": 0.667,
+  "sc_circuit_races": 3,
+  "grid_finish_corr": 0.494,
+  "overtaking_difficulty_pct": 10,
+  "editions": 3,
+  "pit_stops_expected": 1.63,
+  "pit_stops_seasons": [
+   2023,
+   2024,
+   2025
+  ],
+  "rain": {
+   "forecast_precipitation_mm": 0.0,
+   "forecast_temperature_c": 12.6,
+   "forecast_lead_days": 3,
+   "rain_expected": false,
+   "source": "archived forecast",
+   "rain_climatology": 0.0,
+   "climatology_races": 2
+  }
+ }
+}

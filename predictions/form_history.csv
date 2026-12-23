@@ -1,0 +1,1465 @@
+year,round,event_idx,Driver,Team,form_index,race_name
+2024,1,125,ALB,Williams,82.2,Bahrain Grand Prix
+2024,1,125,ALO,Aston Martin,78.2,Bahrain Grand Prix
+2024,1,125,BOT,Kick Sauber,62.4,Bahrain Grand Prix
+2024,1,125,GAS,Alpine,59.7,Bahrain Grand Prix
+2024,1,125,HAM,Mercedes,41.1,Bahrain Grand Prix
+2024,1,125,HUL,Haas F1 Team,63.9,Bahrain Grand Prix
+2024,1,125,LEC,Ferrari,58.6,Bahrain Grand Prix
+2024,1,125,MAG,Haas F1 Team,23.3,Bahrain Grand Prix
+2024,1,125,NOR,McLaren,72.0,Bahrain Grand Prix
+2024,1,125,OCO,Alpine,34.7,Bahrain Grand Prix
+2024,1,125,PER,Red Bull Racing,9.8,Bahrain Grand Prix
+2024,1,125,PIA,McLaren,10.1,Bahrain Grand Prix
+2024,1,125,RIC,RB,39.4,Bahrain Grand Prix
+2024,1,125,RUS,Mercedes,36.2,Bahrain Grand Prix
+2024,1,125,SAI,Ferrari,27.9,Bahrain Grand Prix
+2024,1,125,SAR,Williams,17.5,Bahrain Grand Prix
+2024,1,125,STR,Aston Martin,12.5,Bahrain Grand Prix
+2024,1,125,TSU,RB,54.3,Bahrain Grand Prix
+2024,1,125,VER,Red Bull Racing,77.8,Bahrain Grand Prix
+2024,1,125,ZHO,Kick Sauber,42.4,Bahrain Grand Prix
+2024,2,126,ALB,Williams,79.3,Saudi Arabian Grand Prix
+2024,2,126,ALO,Aston Martin,79.1,Saudi Arabian Grand Prix
+2024,2,126,BEA,Ferrari,36.1,Saudi Arabian Grand Prix
+2024,2,126,BOT,Kick Sauber,50.6,Saudi Arabian Grand Prix
+2024,2,126,GAS,Alpine,62.5,Saudi Arabian Grand Prix
+2024,2,126,HAM,Mercedes,28.6,Saudi Arabian Grand Prix
+2024,2,126,HUL,Haas F1 Team,71.7,Saudi Arabian Grand Prix
+2024,2,126,LEC,Ferrari,55.8,Saudi Arabian Grand Prix
+2024,2,126,MAG,Haas F1 Team,11.1,Saudi Arabian Grand Prix
+2024,2,126,NOR,McLaren,71.9,Saudi Arabian Grand Prix
+2024,2,126,OCO,Alpine,41.9,Saudi Arabian Grand Prix
+2024,2,126,PER,Red Bull Racing,7.0,Saudi Arabian Grand Prix
+2024,2,126,PIA,McLaren,14.3,Saudi Arabian Grand Prix
+2024,2,126,RIC,RB,51.4,Saudi Arabian Grand Prix
+2024,2,126,RUS,Mercedes,51.5,Saudi Arabian Grand Prix
+2024,2,126,SAR,Williams,21.0,Saudi Arabian Grand Prix
+2024,2,126,STR,Aston Martin,13.3,Saudi Arabian Grand Prix
+2024,2,126,TSU,RB,54.6,Saudi Arabian Grand Prix
+2024,2,126,VER,Red Bull Racing,84.2,Saudi Arabian Grand Prix
+2024,2,126,ZHO,Kick Sauber,46.6,Saudi Arabian Grand Prix
+2024,3,127,ALB,Williams,86.6,Australian Grand Prix
+2024,3,127,ALO,Aston Martin,88.2,Australian Grand Prix
+2024,3,127,BOT,Kick Sauber,25.2,Australian Grand Prix
+2024,3,127,GAS,Alpine,58.5,Australian Grand Prix
+2024,3,127,HAM,Mercedes,26.1,Australian Grand Prix
+2024,3,127,HUL,Haas F1 Team,72.1,Australian Grand Prix
+2024,3,127,LEC,Ferrari,68.8,Australian Grand Prix
+2024,3,127,MAG,Haas F1 Team,12.0,Australian Grand Prix
+2024,3,127,NOR,McLaren,59.9,Australian Grand Prix
+2024,3,127,OCO,Alpine,52.0,Australian Grand Prix
+2024,3,127,PER,Red Bull Racing,7.8,Australian Grand Prix
+2024,3,127,PIA,McLaren,22.3,Australian Grand Prix
+2024,3,127,RIC,RB,51.5,Australian Grand Prix
+2024,3,127,RUS,Mercedes,54.2,Australian Grand Prix
+2024,3,127,SAI,Ferrari,32.5,Australian Grand Prix
+2024,3,127,STR,Aston Martin,6.6,Australian Grand Prix
+2024,3,127,TSU,RB,63.5,Australian Grand Prix
+2024,3,127,VER,Red Bull Racing,82.5,Australian Grand Prix
+2024,3,127,ZHO,Kick Sauber,51.9,Australian Grand Prix
+2024,4,128,ALB,Williams,84.3,Japanese Grand Prix
+2024,4,128,ALO,Aston Martin,76.9,Japanese Grand Prix
+2024,4,128,BOT,Kick Sauber,36.1,Japanese Grand Prix
+2024,4,128,GAS,Alpine,62.9,Japanese Grand Prix
+2024,4,128,HAM,Mercedes,21.6,Japanese Grand Prix
+2024,4,128,HUL,Haas F1 Team,71.5,Japanese Grand Prix
+2024,4,128,LEC,Ferrari,59.2,Japanese Grand Prix
+2024,4,128,MAG,Haas F1 Team,15.1,Japanese Grand Prix
+2024,4,128,NOR,McLaren,62.0,Japanese Grand Prix
+2024,4,128,OCO,Alpine,53.5,Japanese Grand Prix
+2024,4,128,PER,Red Bull Racing,18.5,Japanese Grand Prix
+2024,4,128,PIA,McLaren,20.6,Japanese Grand Prix
+2024,4,128,RIC,RB,44.0,Japanese Grand Prix
+2024,4,128,RUS,Mercedes,45.4,Japanese Grand Prix
+2024,4,128,SAI,Ferrari,39.4,Japanese Grand Prix
+2024,4,128,SAR,Williams,17.2,Japanese Grand Prix
+2024,4,128,STR,Aston Martin,14.8,Japanese Grand Prix
+2024,4,128,TSU,RB,78.9,Japanese Grand Prix
+2024,4,128,VER,Red Bull Racing,63.8,Japanese Grand Prix
+2024,4,128,ZHO,Kick Sauber,42.8,Japanese Grand Prix
+2024,5,129,ALB,Williams,87.8,Chinese Grand Prix
+2024,5,129,ALO,Aston Martin,87.4,Chinese Grand Prix
+2024,5,129,BOT,Kick Sauber,65.5,Chinese Grand Prix
+2024,5,129,GAS,Alpine,58.2,Chinese Grand Prix
+2024,5,129,HAM,Mercedes,21.5,Chinese Grand Prix
+2024,5,129,HUL,Haas F1 Team,79.3,Chinese Grand Prix
+2024,5,129,LEC,Ferrari,63.2,Chinese Grand Prix
+2024,5,129,MAG,Haas F1 Team,16.9,Chinese Grand Prix
+2024,5,129,NOR,McLaren,64.6,Chinese Grand Prix
+2024,5,129,OCO,Alpine,60.7,Chinese Grand Prix
+2024,5,129,PER,Red Bull Racing,19.3,Chinese Grand Prix
+2024,5,129,PIA,McLaren,11.9,Chinese Grand Prix
+2024,5,129,RIC,RB,43.0,Chinese Grand Prix
+2024,5,129,RUS,Mercedes,39.9,Chinese Grand Prix
+2024,5,129,SAI,Ferrari,47.6,Chinese Grand Prix
+2024,5,129,SAR,Williams,9.7,Chinese Grand Prix
+2024,5,129,STR,Aston Martin,7.1,Chinese Grand Prix
+2024,5,129,TSU,RB,77.4,Chinese Grand Prix
+2024,5,129,VER,Red Bull Racing,63.4,Chinese Grand Prix
+2024,5,129,ZHO,Kick Sauber,18.3,Chinese Grand Prix
+2024,6,130,ALB,Williams,90.0,Miami Grand Prix
+2024,6,130,ALO,Aston Martin,89.2,Miami Grand Prix
+2024,6,130,BOT,Kick Sauber,65.4,Miami Grand Prix
+2024,6,130,GAS,Alpine,57.6,Miami Grand Prix
+2024,6,130,HAM,Mercedes,16.0,Miami Grand Prix
+2024,6,130,HUL,Haas F1 Team,88.6,Miami Grand Prix
+2024,6,130,LEC,Ferrari,61.6,Miami Grand Prix
+2024,6,130,MAG,Haas F1 Team,11.2,Miami Grand Prix
+2024,6,130,NOR,McLaren,77.6,Miami Grand Prix
+2024,6,130,OCO,Alpine,56.6,Miami Grand Prix
+2024,6,130,PER,Red Bull Racing,16.4,Miami Grand Prix
+2024,6,130,PIA,McLaren,7.3,Miami Grand Prix
+2024,6,130,RIC,RB,49.0,Miami Grand Prix
+2024,6,130,RUS,Mercedes,60.2,Miami Grand Prix
+2024,6,130,SAI,Ferrari,43.9,Miami Grand Prix
+2024,6,130,SAR,Williams,6.3,Miami Grand Prix
+2024,6,130,STR,Aston Martin,3.1,Miami Grand Prix
+2024,6,130,TSU,RB,70.6,Miami Grand Prix
+2024,6,130,VER,Red Bull Racing,68.5,Miami Grand Prix
+2024,6,130,ZHO,Kick Sauber,24.8,Miami Grand Prix
+2024,7,131,ALB,Williams,89.9,Emilia Romagna Grand Prix
+2024,7,131,ALO,Aston Martin,89.0,Emilia Romagna Grand Prix
+2024,7,131,BOT,Kick Sauber,72.0,Emilia Romagna Grand Prix
+2024,7,131,GAS,Alpine,62.8,Emilia Romagna Grand Prix
+2024,7,131,HAM,Mercedes,27.3,Emilia Romagna Grand Prix
+2024,7,131,HUL,Haas F1 Team,86.3,Emilia Romagna Grand Prix
+2024,7,131,LEC,Ferrari,69.4,Emilia Romagna Grand Prix
+2024,7,131,MAG,Haas F1 Team,8.6,Emilia Romagna Grand Prix
+2024,7,131,NOR,McLaren,84.0,Emilia Romagna Grand Prix
+2024,7,131,OCO,Alpine,50.6,Emilia Romagna Grand Prix
+2024,7,131,PER,Red Bull Racing,12.5,Emilia Romagna Grand Prix
+2024,7,131,PIA,McLaren,3.1,Emilia Romagna Grand Prix
+2024,7,131,RIC,RB,33.2,Emilia Romagna Grand Prix
+2024,7,131,RUS,Mercedes,51.2,Emilia Romagna Grand Prix
+2024,7,131,SAI,Ferrari,37.9,Emilia Romagna Grand Prix
+2024,7,131,SAR,Williams,6.2,Emilia Romagna Grand Prix
+2024,7,131,STR,Aston Martin,5.5,Emilia Romagna Grand Prix
+2024,7,131,TSU,RB,83.5,Emilia Romagna Grand Prix
+2024,7,131,VER,Red Bull Racing,73.5,Emilia Romagna Grand Prix
+2024,7,131,ZHO,Kick Sauber,24.0,Emilia Romagna Grand Prix
+2024,8,132,ALB,Williams,94.4,Monaco Grand Prix
+2024,8,132,ALO,Aston Martin,78.5,Monaco Grand Prix
+2024,8,132,BOT,Kick Sauber,75.3,Monaco Grand Prix
+2024,8,132,GAS,Alpine,67.3,Monaco Grand Prix
+2024,8,132,HAM,Mercedes,28.8,Monaco Grand Prix
+2024,8,132,HUL,Haas F1 Team,92.0,Monaco Grand Prix
+2024,8,132,LEC,Ferrari,65.3,Monaco Grand Prix
+2024,8,132,MAG,Haas F1 Team,8.0,Monaco Grand Prix
+2024,8,132,NOR,McLaren,81.7,Monaco Grand Prix
+2024,8,132,OCO,Alpine,43.6,Monaco Grand Prix
+2024,8,132,PER,Red Bull Racing,7.0,Monaco Grand Prix
+2024,8,132,PIA,McLaren,4.0,Monaco Grand Prix
+2024,8,132,RIC,RB,31.7,Monaco Grand Prix
+2024,8,132,RUS,Mercedes,50.4,Monaco Grand Prix
+2024,8,132,SAI,Ferrari,40.0,Monaco Grand Prix
+2024,8,132,SAR,Williams,2.8,Monaco Grand Prix
+2024,8,132,STR,Aston Martin,13.0,Monaco Grand Prix
+2024,8,132,TSU,RB,79.2,Monaco Grand Prix
+2024,8,132,VER,Red Bull Racing,87.5,Monaco Grand Prix
+2024,8,132,ZHO,Kick Sauber,25.4,Monaco Grand Prix
+2024,9,133,ALB,Williams,97.7,Canadian Grand Prix
+2024,9,133,ALO,Aston Martin,61.9,Canadian Grand Prix
+2024,9,133,BOT,Kick Sauber,80.9,Canadian Grand Prix
+2024,9,133,GAS,Alpine,67.9,Canadian Grand Prix
+2024,9,133,HAM,Mercedes,31.0,Canadian Grand Prix
+2024,9,133,HUL,Haas F1 Team,91.6,Canadian Grand Prix
+2024,9,133,LEC,Ferrari,71.8,Canadian Grand Prix
+2024,9,133,MAG,Haas F1 Team,8.6,Canadian Grand Prix
+2024,9,133,NOR,McLaren,73.6,Canadian Grand Prix
+2024,9,133,OCO,Alpine,41.0,Canadian Grand Prix
+2024,9,133,PER,Red Bull Racing,4.8,Canadian Grand Prix
+2024,9,133,PIA,McLaren,5.8,Canadian Grand Prix
+2024,9,133,RIC,RB,29.1,Canadian Grand Prix
+2024,9,133,RUS,Mercedes,52.0,Canadian Grand Prix
+2024,9,133,SAI,Ferrari,32.0,Canadian Grand Prix
+2024,9,133,SAR,Williams,2.0,Canadian Grand Prix
+2024,9,133,STR,Aston Martin,18.0,Canadian Grand Prix
+2024,9,133,TSU,RB,83.4,Canadian Grand Prix
+2024,9,133,VER,Red Bull Racing,88.0,Canadian Grand Prix
+2024,9,133,ZHO,Kick Sauber,24.0,Canadian Grand Prix
+2024,10,134,ALB,Williams,98.5,Spanish Grand Prix
+2024,10,134,ALO,Aston Martin,65.7,Spanish Grand Prix
+2024,10,134,BOT,Kick Sauber,85.4,Spanish Grand Prix
+2024,10,134,GAS,Alpine,69.3,Spanish Grand Prix
+2024,10,134,HAM,Mercedes,35.6,Spanish Grand Prix
+2024,10,134,HUL,Haas F1 Team,87.6,Spanish Grand Prix
+2024,10,134,LEC,Ferrari,65.8,Spanish Grand Prix
+2024,10,134,MAG,Haas F1 Team,15.4,Spanish Grand Prix
+2024,10,134,NOR,McLaren,71.1,Spanish Grand Prix
+2024,10,134,OCO,Alpine,42.2,Spanish Grand Prix
+2024,10,134,PER,Red Bull Racing,1.7,Spanish Grand Prix
+2024,10,134,PIA,McLaren,6.1,Spanish Grand Prix
+2024,10,134,RIC,RB,32.3,Spanish Grand Prix
+2024,10,134,RUS,Mercedes,48.7,Spanish Grand Prix
+2024,10,134,SAI,Ferrari,39.1,Spanish Grand Prix
+2024,10,134,SAR,Williams,1.5,Spanish Grand Prix
+2024,10,134,STR,Aston Martin,14.7,Spanish Grand Prix
+2024,10,134,TSU,RB,71.6,Spanish Grand Prix
+2024,10,134,VER,Red Bull Racing,95.4,Spanish Grand Prix
+2024,10,134,ZHO,Kick Sauber,19.5,Spanish Grand Prix
+2024,11,135,ALB,Williams,97.9,Austrian Grand Prix
+2024,11,135,ALO,Aston Martin,71.0,Austrian Grand Prix
+2024,11,135,BOT,Kick Sauber,85.1,Austrian Grand Prix
+2024,11,135,GAS,Alpine,72.5,Austrian Grand Prix
+2024,11,135,HAM,Mercedes,42.8,Austrian Grand Prix
+2024,11,135,HUL,Haas F1 Team,89.5,Austrian Grand Prix
+2024,11,135,LEC,Ferrari,64.5,Austrian Grand Prix
+2024,11,135,MAG,Haas F1 Team,9.2,Austrian Grand Prix
+2024,11,135,NOR,McLaren,74.2,Austrian Grand Prix
+2024,11,135,OCO,Alpine,36.9,Austrian Grand Prix
+2024,11,135,PER,Red Bull Racing,1.5,Austrian Grand Prix
+2024,11,135,PIA,McLaren,4.5,Austrian Grand Prix
+2024,11,135,RIC,RB,40.0,Austrian Grand Prix
+2024,11,135,RUS,Mercedes,54.8,Austrian Grand Prix
+2024,11,135,SAI,Ferrari,39.9,Austrian Grand Prix
+2024,11,135,SAR,Williams,2.0,Austrian Grand Prix
+2024,11,135,STR,Aston Martin,13.6,Austrian Grand Prix
+2024,11,135,TSU,RB,61.7,Austrian Grand Prix
+2024,11,135,VER,Red Bull Racing,95.4,Austrian Grand Prix
+2024,11,135,ZHO,Kick Sauber,26.6,Austrian Grand Prix
+2024,12,136,ALB,Williams,98.2,British Grand Prix
+2024,12,136,ALO,Aston Martin,69.0,British Grand Prix
+2024,12,136,BOT,Kick Sauber,85.8,British Grand Prix
+2024,12,136,GAS,Alpine,71.8,British Grand Prix
+2024,12,136,HAM,Mercedes,37.2,British Grand Prix
+2024,12,136,HUL,Haas F1 Team,90.9,British Grand Prix
+2024,12,136,LEC,Ferrari,53.8,British Grand Prix
+2024,12,136,MAG,Haas F1 Team,9.7,British Grand Prix
+2024,12,136,NOR,McLaren,66.2,British Grand Prix
+2024,12,136,OCO,Alpine,37.5,British Grand Prix
+2024,12,136,PER,Red Bull Racing,0.9,British Grand Prix
+2024,12,136,PIA,McLaren,5.1,British Grand Prix
+2024,12,136,RIC,RB,47.7,British Grand Prix
+2024,12,136,RUS,Mercedes,63.1,British Grand Prix
+2024,12,136,SAI,Ferrari,47.3,British Grand Prix
+2024,12,136,SAR,Williams,2.3,British Grand Prix
+2024,12,136,STR,Aston Martin,16.8,British Grand Prix
+2024,12,136,TSU,RB,57.7,British Grand Prix
+2024,12,136,VER,Red Bull Racing,98.7,British Grand Prix
+2024,12,136,ZHO,Kick Sauber,24.9,British Grand Prix
+2024,13,137,ALB,Williams,97.5,Hungarian Grand Prix
+2024,13,137,ALO,Aston Martin,67.7,Hungarian Grand Prix
+2024,13,137,BOT,Kick Sauber,90.4,Hungarian Grand Prix
+2024,13,137,GAS,Alpine,70.8,Hungarian Grand Prix
+2024,13,137,HAM,Mercedes,36.2,Hungarian Grand Prix
+2024,13,137,HUL,Haas F1 Team,92.3,Hungarian Grand Prix
+2024,13,137,LEC,Ferrari,48.3,Hungarian Grand Prix
+2024,13,137,MAG,Haas F1 Team,9.1,Hungarian Grand Prix
+2024,13,137,NOR,McLaren,67.0,Hungarian Grand Prix
+2024,13,137,OCO,Alpine,46.5,Hungarian Grand Prix
+2024,13,137,PER,Red Bull Racing,0.4,Hungarian Grand Prix
+2024,13,137,PIA,McLaren,5.9,Hungarian Grand Prix
+2024,13,137,RIC,RB,39.7,Hungarian Grand Prix
+2024,13,137,RUS,Mercedes,64.7,Hungarian Grand Prix
+2024,13,137,SAI,Ferrari,45.1,Hungarian Grand Prix
+2024,13,137,SAR,Williams,3.3,Hungarian Grand Prix
+2024,13,137,STR,Aston Martin,20.9,Hungarian Grand Prix
+2024,13,137,TSU,RB,68.9,Hungarian Grand Prix
+2024,13,137,VER,Red Bull Racing,99.1,Hungarian Grand Prix
+2024,13,137,ZHO,Kick Sauber,15.6,Hungarian Grand Prix
+2024,14,138,ALB,Williams,96.0,Belgian Grand Prix
+2024,14,138,ALO,Aston Martin,63.7,Belgian Grand Prix
+2024,14,138,BOT,Kick Sauber,92.6,Belgian Grand Prix
+2024,14,138,GAS,Alpine,66.0,Belgian Grand Prix
+2024,14,138,HAM,Mercedes,58.8,Belgian Grand Prix
+2024,14,138,HUL,Haas F1 Team,90.9,Belgian Grand Prix
+2024,14,138,LEC,Ferrari,47.8,Belgian Grand Prix
+2024,14,138,MAG,Haas F1 Team,13.4,Belgian Grand Prix
+2024,14,138,NOR,McLaren,65.8,Belgian Grand Prix
+2024,14,138,OCO,Alpine,51.2,Belgian Grand Prix
+2024,14,138,PER,Red Bull Racing,0.8,Belgian Grand Prix
+2024,14,138,PIA,McLaren,11.7,Belgian Grand Prix
+2024,14,138,RIC,RB,35.9,Belgian Grand Prix
+2024,14,138,RUS,Mercedes,47.7,Belgian Grand Prix
+2024,14,138,SAI,Ferrari,33.6,Belgian Grand Prix
+2024,14,138,SAR,Williams,3.2,Belgian Grand Prix
+2024,14,138,STR,Aston Martin,23.1,Belgian Grand Prix
+2024,14,138,TSU,RB,73.8,Belgian Grand Prix
+2024,14,138,VER,Red Bull Racing,97.6,Belgian Grand Prix
+2024,14,138,ZHO,Kick Sauber,10.8,Belgian Grand Prix
+2024,15,139,ALB,Williams,95.9,Dutch Grand Prix
+2024,15,139,ALO,Aston Martin,70.1,Dutch Grand Prix
+2024,15,139,BOT,Kick Sauber,94.8,Dutch Grand Prix
+2024,15,139,GAS,Alpine,62.4,Dutch Grand Prix
+2024,15,139,HAM,Mercedes,61.5,Dutch Grand Prix
+2024,15,139,HUL,Haas F1 Team,88.4,Dutch Grand Prix
+2024,15,139,LEC,Ferrari,50.0,Dutch Grand Prix
+2024,15,139,MAG,Haas F1 Team,16.7,Dutch Grand Prix
+2024,15,139,NOR,McLaren,63.5,Dutch Grand Prix
+2024,15,139,OCO,Alpine,56.7,Dutch Grand Prix
+2024,15,139,PER,Red Bull Racing,1.0,Dutch Grand Prix
+2024,15,139,PIA,McLaren,15.1,Dutch Grand Prix
+2024,15,139,RIC,RB,46.0,Dutch Grand Prix
+2024,15,139,RUS,Mercedes,34.4,Dutch Grand Prix
+2024,15,139,SAI,Ferrari,34.9,Dutch Grand Prix
+2024,15,139,SAR,Williams,2.5,Dutch Grand Prix
+2024,15,139,STR,Aston Martin,24.0,Dutch Grand Prix
+2024,15,139,TSU,RB,59.4,Dutch Grand Prix
+2024,15,139,VER,Red Bull Racing,97.6,Dutch Grand Prix
+2024,15,139,ZHO,Kick Sauber,6.7,Dutch Grand Prix
+2024,16,140,ALB,Williams,95.9,Italian Grand Prix
+2024,16,140,ALO,Aston Martin,68.2,Italian Grand Prix
+2024,16,140,BOT,Kick Sauber,96.1,Italian Grand Prix
+2024,16,140,COL,Williams,35.1,Italian Grand Prix
+2024,16,140,GAS,Alpine,78.0,Italian Grand Prix
+2024,16,140,HAM,Mercedes,57.7,Italian Grand Prix
+2024,16,140,HUL,Haas F1 Team,90.1,Italian Grand Prix
+2024,16,140,LEC,Ferrari,51.3,Italian Grand Prix
+2024,16,140,MAG,Haas F1 Team,11.9,Italian Grand Prix
+2024,16,140,NOR,McLaren,69.6,Italian Grand Prix
+2024,16,140,OCO,Alpine,48.1,Italian Grand Prix
+2024,16,140,PER,Red Bull Racing,1.1,Italian Grand Prix
+2024,16,140,PIA,McLaren,11.7,Italian Grand Prix
+2024,16,140,RIC,RB,44.3,Italian Grand Prix
+2024,16,140,RUS,Mercedes,38.9,Italian Grand Prix
+2024,16,140,SAI,Ferrari,34.2,Italian Grand Prix
+2024,16,140,STR,Aston Martin,23.2,Italian Grand Prix
+2024,16,140,TSU,RB,53.7,Italian Grand Prix
+2024,16,140,VER,Red Bull Racing,97.9,Italian Grand Prix
+2024,16,140,ZHO,Kick Sauber,4.6,Italian Grand Prix
+2024,17,141,ALB,Williams,97.1,Azerbaijan Grand Prix
+2024,17,141,ALO,Aston Martin,69.7,Azerbaijan Grand Prix
+2024,17,141,BEA,Haas F1 Team,25.7,Azerbaijan Grand Prix
+2024,17,141,BOT,Kick Sauber,96.5,Azerbaijan Grand Prix
+2024,17,141,COL,Williams,23.1,Azerbaijan Grand Prix
+2024,17,141,GAS,Alpine,78.6,Azerbaijan Grand Prix
+2024,17,141,HAM,Mercedes,52.3,Azerbaijan Grand Prix
+2024,17,141,HUL,Haas F1 Team,84.3,Azerbaijan Grand Prix
+2024,17,141,LEC,Ferrari,56.8,Azerbaijan Grand Prix
+2024,17,141,NOR,McLaren,66.8,Azerbaijan Grand Prix
+2024,17,141,OCO,Alpine,45.3,Azerbaijan Grand Prix
+2024,17,141,PER,Red Bull Racing,1.2,Azerbaijan Grand Prix
+2024,17,141,PIA,McLaren,14.2,Azerbaijan Grand Prix
+2024,17,141,RIC,RB,65.8,Azerbaijan Grand Prix
+2024,17,141,RUS,Mercedes,39.7,Azerbaijan Grand Prix
+2024,17,141,SAI,Ferrari,35.4,Azerbaijan Grand Prix
+2024,17,141,STR,Aston Martin,15.3,Azerbaijan Grand Prix
+2024,17,141,TSU,RB,30.5,Azerbaijan Grand Prix
+2024,17,141,VER,Red Bull Racing,98.0,Azerbaijan Grand Prix
+2024,17,141,ZHO,Kick Sauber,5.0,Azerbaijan Grand Prix
+2024,18,142,ALB,Williams,95.2,Singapore Grand Prix
+2024,18,142,ALO,Aston Martin,76.8,Singapore Grand Prix
+2024,18,142,BOT,Kick Sauber,96.0,Singapore Grand Prix
+2024,18,142,COL,Williams,38.4,Singapore Grand Prix
+2024,18,142,GAS,Alpine,84.2,Singapore Grand Prix
+2024,18,142,HAM,Mercedes,48.3,Singapore Grand Prix
+2024,18,142,HUL,Haas F1 Team,80.7,Singapore Grand Prix
+2024,18,142,LEC,Ferrari,58.7,Singapore Grand Prix
+2024,18,142,MAG,Haas F1 Team,15.5,Singapore Grand Prix
+2024,18,142,NOR,McLaren,52.4,Singapore Grand Prix
+2024,18,142,OCO,Alpine,36.9,Singapore Grand Prix
+2024,18,142,PER,Red Bull Racing,1.6,Singapore Grand Prix
+2024,18,142,PIA,McLaren,31.6,Singapore Grand Prix
+2024,18,142,RIC,RB,74.0,Singapore Grand Prix
+2024,18,142,RUS,Mercedes,46.8,Singapore Grand Prix
+2024,18,142,SAI,Ferrari,24.2,Singapore Grand Prix
+2024,18,142,STR,Aston Martin,12.2,Singapore Grand Prix
+2024,18,142,TSU,RB,22.6,Singapore Grand Prix
+2024,18,142,VER,Red Bull Racing,94.7,Singapore Grand Prix
+2024,18,142,ZHO,Kick Sauber,6.1,Singapore Grand Prix
+2024,19,143,ALB,Williams,92.0,United States Grand Prix
+2024,19,143,ALO,Aston Martin,85.0,United States Grand Prix
+2024,19,143,BOT,Kick Sauber,95.5,United States Grand Prix
+2024,19,143,COL,Williams,54.2,United States Grand Prix
+2024,19,143,GAS,Alpine,77.9,United States Grand Prix
+2024,19,143,HAM,Mercedes,47.3,United States Grand Prix
+2024,19,143,HUL,Haas F1 Team,82.9,United States Grand Prix
+2024,19,143,LAW,RB,35.8,United States Grand Prix
+2024,19,143,LEC,Ferrari,62.0,United States Grand Prix
+2024,19,143,MAG,Haas F1 Team,8.4,United States Grand Prix
+2024,19,143,NOR,McLaren,60.2,United States Grand Prix
+2024,19,143,OCO,Alpine,48.0,United States Grand Prix
+2024,19,143,PER,Red Bull Racing,0.9,United States Grand Prix
+2024,19,143,PIA,McLaren,25.2,United States Grand Prix
+2024,19,143,RUS,Mercedes,49.3,United States Grand Prix
+2024,19,143,SAI,Ferrari,25.7,United States Grand Prix
+2024,19,143,STR,Aston Martin,9.2,United States Grand Prix
+2024,19,143,TSU,RB,30.4,United States Grand Prix
+2024,19,143,VER,Red Bull Racing,96.6,United States Grand Prix
+2024,19,143,ZHO,Kick Sauber,9.3,United States Grand Prix
+2024,20,144,ALB,Williams,84.9,Mexico City Grand Prix
+2024,20,144,ALO,Aston Martin,82.6,Mexico City Grand Prix
+2024,20,144,BOT,Kick Sauber,95.1,Mexico City Grand Prix
+2024,20,144,COL,Williams,77.6,Mexico City Grand Prix
+2024,20,144,GAS,Alpine,86.5,Mexico City Grand Prix
+2024,20,144,HAM,Mercedes,23.1,Mexico City Grand Prix
+2024,20,144,HUL,Haas F1 Team,84.0,Mexico City Grand Prix
+2024,20,144,LAW,RB,66.0,Mexico City Grand Prix
+2024,20,144,LEC,Ferrari,60.0,Mexico City Grand Prix
+2024,20,144,MAG,Haas F1 Team,7.8,Mexico City Grand Prix
+2024,20,144,NOR,McLaren,66.1,Mexico City Grand Prix
+2024,20,144,OCO,Alpine,37.7,Mexico City Grand Prix
+2024,20,144,PER,Red Bull Racing,0.7,Mexico City Grand Prix
+2024,20,144,PIA,McLaren,23.0,Mexico City Grand Prix
+2024,20,144,RUS,Mercedes,64.8,Mexico City Grand Prix
+2024,20,144,SAI,Ferrari,27.7,Mexico City Grand Prix
+2024,20,144,STR,Aston Martin,7.4,Mexico City Grand Prix
+2024,20,144,TSU,RB,28.3,Mexico City Grand Prix
+2024,20,144,VER,Red Bull Racing,96.9,Mexico City Grand Prix
+2024,20,144,ZHO,Kick Sauber,10.7,Mexico City Grand Prix
+2024,21,145,ALB,Williams,87.3,São Paulo Grand Prix
+2024,21,145,ALO,Aston Martin,78.0,São Paulo Grand Prix
+2024,21,145,BEA,Haas F1 Team,35.4,São Paulo Grand Prix
+2024,21,145,BOT,Kick Sauber,95.6,São Paulo Grand Prix
+2024,21,145,COL,Williams,73.6,São Paulo Grand Prix
+2024,21,145,GAS,Alpine,88.1,São Paulo Grand Prix
+2024,21,145,HAM,Mercedes,24.5,São Paulo Grand Prix
+2024,21,145,HUL,Haas F1 Team,78.0,São Paulo Grand Prix
+2024,21,145,LAW,RB,50.0,São Paulo Grand Prix
+2024,21,145,LEC,Ferrari,54.4,São Paulo Grand Prix
+2024,21,145,NOR,McLaren,79.2,São Paulo Grand Prix
+2024,21,145,OCO,Alpine,29.9,São Paulo Grand Prix
+2024,21,145,PER,Red Bull Racing,0.5,São Paulo Grand Prix
+2024,21,145,PIA,McLaren,12.0,São Paulo Grand Prix
+2024,21,145,RUS,Mercedes,61.1,São Paulo Grand Prix
+2024,21,145,SAI,Ferrari,31.8,São Paulo Grand Prix
+2024,21,145,STR,Aston Martin,14.7,São Paulo Grand Prix
+2024,21,145,TSU,RB,31.1,São Paulo Grand Prix
+2024,21,145,VER,Red Bull Racing,98.3,São Paulo Grand Prix
+2024,21,145,ZHO,Kick Sauber,13.6,São Paulo Grand Prix
+2024,22,146,ALB,Williams,92.5,Las Vegas Grand Prix
+2024,22,146,ALO,Aston Martin,76.7,Las Vegas Grand Prix
+2024,22,146,BOT,Kick Sauber,96.3,Las Vegas Grand Prix
+2024,22,146,COL,Williams,43.5,Las Vegas Grand Prix
+2024,22,146,GAS,Alpine,86.8,Las Vegas Grand Prix
+2024,22,146,HAM,Mercedes,20.3,Las Vegas Grand Prix
+2024,22,146,HUL,Haas F1 Team,71.0,Las Vegas Grand Prix
+2024,22,146,LAW,RB,50.0,Las Vegas Grand Prix
+2024,22,146,LEC,Ferrari,74.2,Las Vegas Grand Prix
+2024,22,146,MAG,Haas F1 Team,12.9,Las Vegas Grand Prix
+2024,22,146,NOR,McLaren,81.9,Las Vegas Grand Prix
+2024,22,146,OCO,Alpine,30.0,Las Vegas Grand Prix
+2024,22,146,PER,Red Bull Racing,0.5,Las Vegas Grand Prix
+2024,22,146,PIA,McLaren,10.4,Las Vegas Grand Prix
+2024,22,146,RUS,Mercedes,64.9,Las Vegas Grand Prix
+2024,22,146,SAI,Ferrari,17.8,Las Vegas Grand Prix
+2024,22,146,STR,Aston Martin,8.3,Las Vegas Grand Prix
+2024,22,146,TSU,RB,38.3,Las Vegas Grand Prix
+2024,22,146,VER,Red Bull Racing,97.9,Las Vegas Grand Prix
+2024,22,146,ZHO,Kick Sauber,12.6,Las Vegas Grand Prix
+2024,23,147,ALB,Williams,81.7,Qatar Grand Prix
+2024,23,147,ALO,Aston Martin,74.1,Qatar Grand Prix
+2024,23,147,BOT,Kick Sauber,92.8,Qatar Grand Prix
+2024,23,147,COL,Williams,58.7,Qatar Grand Prix
+2024,23,147,GAS,Alpine,85.1,Qatar Grand Prix
+2024,23,147,HAM,Mercedes,23.4,Qatar Grand Prix
+2024,23,147,HUL,Haas F1 Team,75.5,Qatar Grand Prix
+2024,23,147,LAW,RB,26.4,Qatar Grand Prix
+2024,23,147,LEC,Ferrari,67.5,Qatar Grand Prix
+2024,23,147,MAG,Haas F1 Team,12.6,Qatar Grand Prix
+2024,23,147,NOR,McLaren,80.3,Qatar Grand Prix
+2024,23,147,OCO,Alpine,31.0,Qatar Grand Prix
+2024,23,147,PER,Red Bull Racing,0.3,Qatar Grand Prix
+2024,23,147,PIA,McLaren,13.5,Qatar Grand Prix
+2024,23,147,RUS,Mercedes,61.7,Qatar Grand Prix
+2024,23,147,SAI,Ferrari,24.5,Qatar Grand Prix
+2024,23,147,STR,Aston Martin,6.7,Qatar Grand Prix
+2024,23,147,TSU,RB,60.4,Qatar Grand Prix
+2024,23,147,VER,Red Bull Racing,98.4,Qatar Grand Prix
+2024,23,147,ZHO,Kick Sauber,27.0,Qatar Grand Prix
+2024,24,148,ALB,Williams,81.2,Abu Dhabi Grand Prix
+2024,24,148,ALO,Aston Martin,85.1,Abu Dhabi Grand Prix
+2024,24,148,BOT,Kick Sauber,91.2,Abu Dhabi Grand Prix
+2024,24,148,COL,Williams,52.6,Abu Dhabi Grand Prix
+2024,24,148,DOO,Alpine,37.4,Abu Dhabi Grand Prix
+2024,24,148,GAS,Alpine,89.7,Abu Dhabi Grand Prix
+2024,24,148,HAM,Mercedes,18.7,Abu Dhabi Grand Prix
+2024,24,148,HUL,Haas F1 Team,58.8,Abu Dhabi Grand Prix
+2024,24,148,LAW,RB,27.2,Abu Dhabi Grand Prix
+2024,24,148,LEC,Ferrari,68.0,Abu Dhabi Grand Prix
+2024,24,148,MAG,Haas F1 Team,28.1,Abu Dhabi Grand Prix
+2024,24,148,NOR,McLaren,71.7,Abu Dhabi Grand Prix
+2024,24,148,PER,Red Bull Racing,0.4,Abu Dhabi Grand Prix
+2024,24,148,PIA,McLaren,16.0,Abu Dhabi Grand Prix
+2024,24,148,RUS,Mercedes,66.8,Abu Dhabi Grand Prix
+2024,24,148,SAI,Ferrari,22.0,Abu Dhabi Grand Prix
+2024,24,148,STR,Aston Martin,5.2,Abu Dhabi Grand Prix
+2024,24,148,TSU,RB,62.0,Abu Dhabi Grand Prix
+2024,24,148,VER,Red Bull Racing,98.6,Abu Dhabi Grand Prix
+2024,24,148,ZHO,Kick Sauber,29.3,Abu Dhabi Grand Prix
+2025,1,149,ALB,Williams,69.9,Australian Grand Prix
+2025,1,149,ALO,Aston Martin,72.4,Australian Grand Prix
+2025,1,149,ANT,Mercedes,36.8,Australian Grand Prix
+2025,1,149,BEA,Haas F1 Team,40.2,Australian Grand Prix
+2025,1,149,BOR,Kick Sauber,36.8,Australian Grand Prix
+2025,1,149,DOO,Alpine,27.5,Australian Grand Prix
+2025,1,149,GAS,Alpine,79.4,Australian Grand Prix
+2025,1,149,HAD,Racing Bulls,36.8,Australian Grand Prix
+2025,1,149,HAM,Ferrari,24.3,Australian Grand Prix
+2025,1,149,HUL,Kick Sauber,56.6,Australian Grand Prix
+2025,1,149,LAW,Red Bull Racing,32.6,Australian Grand Prix
+2025,1,149,LEC,Ferrari,50.5,Australian Grand Prix
+2025,1,149,NOR,McLaren,62.4,Australian Grand Prix
+2025,1,149,OCO,Haas F1 Team,23.6,Australian Grand Prix
+2025,1,149,PIA,McLaren,19.3,Australian Grand Prix
+2025,1,149,RUS,Mercedes,58.8,Australian Grand Prix
+2025,1,149,SAI,Williams,32.4,Australian Grand Prix
+2025,1,149,STR,Aston Martin,11.2,Australian Grand Prix
+2025,1,149,TSU,Racing Bulls,48.3,Australian Grand Prix
+2025,1,149,VER,Red Bull Racing,84.7,Australian Grand Prix
+2025,2,150,ALB,Williams,69.2,Chinese Grand Prix
+2025,2,150,ALO,Aston Martin,68.8,Chinese Grand Prix
+2025,2,150,ANT,Mercedes,19.6,Chinese Grand Prix
+2025,2,150,BEA,Haas F1 Team,57.8,Chinese Grand Prix
+2025,2,150,BOR,Kick Sauber,13.8,Chinese Grand Prix
+2025,2,150,DOO,Alpine,26.6,Chinese Grand Prix
+2025,2,150,GAS,Alpine,77.2,Chinese Grand Prix
+2025,2,150,HAD,Racing Bulls,21.3,Chinese Grand Prix
+2025,2,150,HAM,Ferrari,15.6,Chinese Grand Prix
+2025,2,150,HUL,Kick Sauber,75.5,Chinese Grand Prix
+2025,2,150,LAW,Red Bull Racing,3.7,Chinese Grand Prix
+2025,2,150,LEC,Ferrari,55.1,Chinese Grand Prix
+2025,2,150,NOR,McLaren,62.3,Chinese Grand Prix
+2025,2,150,OCO,Haas F1 Team,33.0,Chinese Grand Prix
+2025,2,150,PIA,McLaren,14.5,Chinese Grand Prix
+2025,2,150,RUS,Mercedes,65.5,Chinese Grand Prix
+2025,2,150,SAI,Williams,29.9,Chinese Grand Prix
+2025,2,150,STR,Aston Martin,21.7,Chinese Grand Prix
+2025,2,150,TSU,Racing Bulls,51.0,Chinese Grand Prix
+2025,2,150,VER,Red Bull Racing,95.8,Chinese Grand Prix
+2025,3,151,ALB,Williams,77.4,Japanese Grand Prix
+2025,3,151,ALO,Aston Martin,68.5,Japanese Grand Prix
+2025,3,151,ANT,Mercedes,9.4,Japanese Grand Prix
+2025,3,151,BEA,Haas F1 Team,55.2,Japanese Grand Prix
+2025,3,151,BOR,Kick Sauber,28.1,Japanese Grand Prix
+2025,3,151,DOO,Alpine,27.2,Japanese Grand Prix
+2025,3,151,GAS,Alpine,78.4,Japanese Grand Prix
+2025,3,151,HAD,Racing Bulls,28.7,Japanese Grand Prix
+2025,3,151,HAM,Ferrari,20.4,Japanese Grand Prix
+2025,3,151,HUL,Kick Sauber,69.7,Japanese Grand Prix
+2025,3,151,LAW,Racing Bulls,0.9,Japanese Grand Prix
+2025,3,151,LEC,Ferrari,54.9,Japanese Grand Prix
+2025,3,151,NOR,McLaren,53.0,Japanese Grand Prix
+2025,3,151,OCO,Haas F1 Team,39.5,Japanese Grand Prix
+2025,3,151,PIA,McLaren,20.2,Japanese Grand Prix
+2025,3,151,RUS,Mercedes,79.2,Japanese Grand Prix
+2025,3,151,SAI,Williams,29.3,Japanese Grand Prix
+2025,3,151,STR,Aston Martin,44.5,Japanese Grand Prix
+2025,3,151,TSU,Red Bull Racing,37.8,Japanese Grand Prix
+2025,3,151,VER,Red Bull Racing,97.5,Japanese Grand Prix
+2025,4,152,ALB,Williams,88.0,Bahrain Grand Prix
+2025,4,152,ALO,Aston Martin,80.5,Bahrain Grand Prix
+2025,4,152,ANT,Mercedes,11.3,Bahrain Grand Prix
+2025,4,152,BEA,Haas F1 Team,78.5,Bahrain Grand Prix
+2025,4,152,BOR,Kick Sauber,20.0,Bahrain Grand Prix
+2025,4,152,DOO,Alpine,13.7,Bahrain Grand Prix
+2025,4,152,GAS,Alpine,80.0,Bahrain Grand Prix
+2025,4,152,HAD,Racing Bulls,57.0,Bahrain Grand Prix
+2025,4,152,HAM,Ferrari,16.2,Bahrain Grand Prix
+2025,4,152,HUL,Kick Sauber,68.2,Bahrain Grand Prix
+2025,4,152,LAW,Racing Bulls,1.1,Bahrain Grand Prix
+2025,4,152,LEC,Ferrari,65.1,Bahrain Grand Prix
+2025,4,152,NOR,McLaren,52.1,Bahrain Grand Prix
+2025,4,152,OCO,Haas F1 Team,27.4,Bahrain Grand Prix
+2025,4,152,PIA,McLaren,22.7,Bahrain Grand Prix
+2025,4,152,RUS,Mercedes,81.8,Bahrain Grand Prix
+2025,4,152,SAI,Williams,28.7,Bahrain Grand Prix
+2025,4,152,STR,Aston Martin,19.2,Bahrain Grand Prix
+2025,4,152,TSU,Red Bull Racing,19.7,Bahrain Grand Prix
+2025,4,152,VER,Red Bull Racing,98.1,Bahrain Grand Prix
+2025,5,153,ALB,Williams,82.8,Saudi Arabian Grand Prix
+2025,5,153,ALO,Aston Martin,89.8,Saudi Arabian Grand Prix
+2025,5,153,ANT,Mercedes,6.4,Saudi Arabian Grand Prix
+2025,5,153,BEA,Haas F1 Team,63.3,Saudi Arabian Grand Prix
+2025,5,153,BOR,Kick Sauber,23.9,Saudi Arabian Grand Prix
+2025,5,153,DOO,Alpine,6.5,Saudi Arabian Grand Prix
+2025,5,153,GAS,Alpine,82.1,Saudi Arabian Grand Prix
+2025,5,153,HAD,Racing Bulls,69.6,Saudi Arabian Grand Prix
+2025,5,153,HAM,Ferrari,12.4,Saudi Arabian Grand Prix
+2025,5,153,HUL,Kick Sauber,68.5,Saudi Arabian Grand Prix
+2025,5,153,LAW,Racing Bulls,1.3,Saudi Arabian Grand Prix
+2025,5,153,LEC,Ferrari,69.1,Saudi Arabian Grand Prix
+2025,5,153,NOR,McLaren,42.8,Saudi Arabian Grand Prix
+2025,5,153,OCO,Haas F1 Team,47.5,Saudi Arabian Grand Prix
+2025,5,153,PIA,McLaren,32.2,Saudi Arabian Grand Prix
+2025,5,153,RUS,Mercedes,85.6,Saudi Arabian Grand Prix
+2025,5,153,SAI,Williams,35.6,Saudi Arabian Grand Prix
+2025,5,153,STR,Aston Martin,10.4,Saudi Arabian Grand Prix
+2025,5,153,TSU,Red Bull Racing,17.5,Saudi Arabian Grand Prix
+2025,5,153,VER,Red Bull Racing,98.0,Saudi Arabian Grand Prix
+2025,6,154,ALB,Williams,78.3,Miami Grand Prix
+2025,6,154,ALO,Aston Martin,93.4,Miami Grand Prix
+2025,6,154,ANT,Mercedes,9.8,Miami Grand Prix
+2025,6,154,BEA,Haas F1 Team,79.5,Miami Grand Prix
+2025,6,154,BOR,Kick Sauber,13.5,Miami Grand Prix
+2025,6,154,DOO,Alpine,8.5,Miami Grand Prix
+2025,6,154,GAS,Alpine,91.2,Miami Grand Prix
+2025,6,154,HAD,Racing Bulls,65.6,Miami Grand Prix
+2025,6,154,HAM,Ferrari,8.1,Miami Grand Prix
+2025,6,154,HUL,Kick Sauber,78.6,Miami Grand Prix
+2025,6,154,LAW,Racing Bulls,2.7,Miami Grand Prix
+2025,6,154,LEC,Ferrari,75.9,Miami Grand Prix
+2025,6,154,NOR,McLaren,33.2,Miami Grand Prix
+2025,6,154,OCO,Haas F1 Team,35.0,Miami Grand Prix
+2025,6,154,PIA,McLaren,45.8,Miami Grand Prix
+2025,6,154,RUS,Mercedes,86.6,Miami Grand Prix
+2025,6,154,SAI,Williams,38.8,Miami Grand Prix
+2025,6,154,STR,Aston Martin,4.3,Miami Grand Prix
+2025,6,154,TSU,Red Bull Racing,8.2,Miami Grand Prix
+2025,6,154,VER,Red Bull Racing,95.8,Miami Grand Prix
+2025,7,155,ALB,Williams,77.3,Emilia Romagna Grand Prix
+2025,7,155,ALO,Aston Martin,90.5,Emilia Romagna Grand Prix
+2025,7,155,ANT,Mercedes,13.6,Emilia Romagna Grand Prix
+2025,7,155,BEA,Haas F1 Team,45.2,Emilia Romagna Grand Prix
+2025,7,155,BOR,Kick Sauber,19.4,Emilia Romagna Grand Prix
+2025,7,155,COL,Alpine,38.3,Emilia Romagna Grand Prix
+2025,7,155,GAS,Alpine,81.5,Emilia Romagna Grand Prix
+2025,7,155,HAD,Racing Bulls,78.7,Emilia Romagna Grand Prix
+2025,7,155,HAM,Ferrari,11.7,Emilia Romagna Grand Prix
+2025,7,155,HUL,Kick Sauber,79.9,Emilia Romagna Grand Prix
+2025,7,155,LAW,Racing Bulls,2.3,Emilia Romagna Grand Prix
+2025,7,155,LEC,Ferrari,75.7,Emilia Romagna Grand Prix
+2025,7,155,NOR,McLaren,34.3,Emilia Romagna Grand Prix
+2025,7,155,OCO,Haas F1 Team,57.7,Emilia Romagna Grand Prix
+2025,7,155,PIA,McLaren,45.6,Emilia Romagna Grand Prix
+2025,7,155,RUS,Mercedes,86.4,Emilia Romagna Grand Prix
+2025,7,155,SAI,Williams,31.9,Emilia Romagna Grand Prix
+2025,7,155,STR,Aston Martin,6.0,Emilia Romagna Grand Prix
+2025,7,155,TSU,Red Bull Racing,3.7,Emilia Romagna Grand Prix
+2025,7,155,VER,Red Bull Racing,96.2,Emilia Romagna Grand Prix
+2025,8,156,ALB,Williams,68.0,Monaco Grand Prix
+2025,8,156,ALO,Aston Martin,90.5,Monaco Grand Prix
+2025,8,156,ANT,Mercedes,12.2,Monaco Grand Prix
+2025,8,156,BEA,Haas F1 Team,59.4,Monaco Grand Prix
+2025,8,156,BOR,Kick Sauber,26.4,Monaco Grand Prix
+2025,8,156,COL,Alpine,11.0,Monaco Grand Prix
+2025,8,156,GAS,Alpine,85.2,Monaco Grand Prix
+2025,8,156,HAD,Racing Bulls,86.4,Monaco Grand Prix
+2025,8,156,HAM,Ferrari,10.4,Monaco Grand Prix
+2025,8,156,HUL,Kick Sauber,78.1,Monaco Grand Prix
+2025,8,156,LAW,Racing Bulls,2.2,Monaco Grand Prix
+2025,8,156,LEC,Ferrari,74.7,Monaco Grand Prix
+2025,8,156,NOR,McLaren,31.2,Monaco Grand Prix
+2025,8,156,OCO,Haas F1 Team,43.2,Monaco Grand Prix
+2025,8,156,PIA,McLaren,47.8,Monaco Grand Prix
+2025,8,156,RUS,Mercedes,87.4,Monaco Grand Prix
+2025,8,156,SAI,Williams,38.5,Monaco Grand Prix
+2025,8,156,STR,Aston Martin,8.5,Monaco Grand Prix
+2025,8,156,TSU,Red Bull Racing,3.6,Monaco Grand Prix
+2025,8,156,VER,Red Bull Racing,97.3,Monaco Grand Prix
+2025,9,157,ALB,Williams,69.0,Spanish Grand Prix
+2025,9,157,ALO,Aston Martin,97.1,Spanish Grand Prix
+2025,9,157,ANT,Mercedes,17.6,Spanish Grand Prix
+2025,9,157,BEA,Haas F1 Team,52.8,Spanish Grand Prix
+2025,9,157,BOR,Kick Sauber,29.6,Spanish Grand Prix
+2025,9,157,COL,Alpine,20.5,Spanish Grand Prix
+2025,9,157,GAS,Alpine,82.6,Spanish Grand Prix
+2025,9,157,HAD,Racing Bulls,80.5,Spanish Grand Prix
+2025,9,157,HAM,Ferrari,11.4,Spanish Grand Prix
+2025,9,157,HUL,Kick Sauber,74.9,Spanish Grand Prix
+2025,9,157,LAW,Racing Bulls,3.8,Spanish Grand Prix
+2025,9,157,LEC,Ferrari,74.4,Spanish Grand Prix
+2025,9,157,NOR,McLaren,34.3,Spanish Grand Prix
+2025,9,157,OCO,Haas F1 Team,54.6,Spanish Grand Prix
+2025,9,157,PIA,McLaren,45.4,Spanish Grand Prix
+2025,9,157,RUS,Mercedes,87.5,Spanish Grand Prix
+2025,9,157,SAI,Williams,35.3,Spanish Grand Prix
+2025,9,157,TSU,Red Bull Racing,1.3,Spanish Grand Prix
+2025,9,157,VER,Red Bull Racing,97.8,Spanish Grand Prix
+2025,10,158,ALB,Williams,62.2,Canadian Grand Prix
+2025,10,158,ALO,Aston Martin,97.4,Canadian Grand Prix
+2025,10,158,ANT,Mercedes,14.5,Canadian Grand Prix
+2025,10,158,BEA,Haas F1 Team,51.6,Canadian Grand Prix
+2025,10,158,BOR,Kick Sauber,32.8,Canadian Grand Prix
+2025,10,158,COL,Alpine,13.6,Canadian Grand Prix
+2025,10,158,GAS,Alpine,91.4,Canadian Grand Prix
+2025,10,158,HAD,Racing Bulls,81.1,Canadian Grand Prix
+2025,10,158,HAM,Ferrari,11.0,Canadian Grand Prix
+2025,10,158,HUL,Kick Sauber,74.2,Canadian Grand Prix
+2025,10,158,LAW,Racing Bulls,4.5,Canadian Grand Prix
+2025,10,158,LEC,Ferrari,73.2,Canadian Grand Prix
+2025,10,158,NOR,McLaren,39.0,Canadian Grand Prix
+2025,10,158,OCO,Haas F1 Team,51.9,Canadian Grand Prix
+2025,10,158,PIA,McLaren,41.4,Canadian Grand Prix
+2025,10,158,RUS,Mercedes,88.3,Canadian Grand Prix
+2025,10,158,SAI,Williams,42.3,Canadian Grand Prix
+2025,10,158,STR,Aston Martin,2.4,Canadian Grand Prix
+2025,10,158,TSU,Red Bull Racing,0.7,Canadian Grand Prix
+2025,10,158,VER,Red Bull Racing,98.6,Canadian Grand Prix
+2025,11,159,ALB,Williams,67.8,Austrian Grand Prix
+2025,11,159,ALO,Aston Martin,98.1,Austrian Grand Prix
+2025,11,159,ANT,Mercedes,15.3,Austrian Grand Prix
+2025,11,159,BEA,Haas F1 Team,52.4,Austrian Grand Prix
+2025,11,159,BOR,Kick Sauber,27.1,Austrian Grand Prix
+2025,11,159,COL,Alpine,28.2,Austrian Grand Prix
+2025,11,159,GAS,Alpine,87.0,Austrian Grand Prix
+2025,11,159,HAD,Racing Bulls,82.8,Austrian Grand Prix
+2025,11,159,HAM,Ferrari,12.7,Austrian Grand Prix
+2025,11,159,HUL,Kick Sauber,80.8,Austrian Grand Prix
+2025,11,159,LAW,Racing Bulls,4.3,Austrian Grand Prix
+2025,11,159,LEC,Ferrari,72.7,Austrian Grand Prix
+2025,11,159,NOR,McLaren,29.5,Austrian Grand Prix
+2025,11,159,OCO,Haas F1 Team,52.1,Austrian Grand Prix
+2025,11,159,PIA,McLaren,41.9,Austrian Grand Prix
+2025,11,159,RUS,Mercedes,87.9,Austrian Grand Prix
+2025,11,159,SAI,Williams,39.8,Austrian Grand Prix
+2025,11,159,STR,Aston Martin,1.5,Austrian Grand Prix
+2025,11,159,TSU,Red Bull Racing,0.4,Austrian Grand Prix
+2025,11,159,VER,Red Bull Racing,99.4,Austrian Grand Prix
+2025,12,160,ALB,Williams,64.6,British Grand Prix
+2025,12,160,ALO,Aston Martin,96.8,British Grand Prix
+2025,12,160,ANT,Mercedes,19.8,British Grand Prix
+2025,12,160,BEA,Haas F1 Team,47.3,British Grand Prix
+2025,12,160,BOR,Kick Sauber,36.4,British Grand Prix
+2025,12,160,COL,Alpine,30.0,British Grand Prix
+2025,12,160,GAS,Alpine,86.7,British Grand Prix
+2025,12,160,HAD,Racing Bulls,70.1,British Grand Prix
+2025,12,160,HAM,Ferrari,11.6,British Grand Prix
+2025,12,160,HUL,Kick Sauber,70.0,British Grand Prix
+2025,12,160,LAW,Racing Bulls,18.1,British Grand Prix
+2025,12,160,LEC,Ferrari,73.4,British Grand Prix
+2025,12,160,NOR,McLaren,35.0,British Grand Prix
+2025,12,160,OCO,Haas F1 Team,55.6,British Grand Prix
+2025,12,160,PIA,McLaren,37.2,British Grand Prix
+2025,12,160,RUS,Mercedes,83.6,British Grand Prix
+2025,12,160,SAI,Williams,42.0,British Grand Prix
+2025,12,160,STR,Aston Martin,2.6,British Grand Prix
+2025,12,160,TSU,Red Bull Racing,0.2,British Grand Prix
+2025,12,160,VER,Red Bull Racing,99.5,British Grand Prix
+2025,13,161,ALB,Williams,63.9,Belgian Grand Prix
+2025,13,161,ALO,Aston Martin,95.6,Belgian Grand Prix
+2025,13,161,ANT,Mercedes,16.3,Belgian Grand Prix
+2025,13,161,BEA,Haas F1 Team,57.6,Belgian Grand Prix
+2025,13,161,BOR,Kick Sauber,33.4,Belgian Grand Prix
+2025,13,161,COL,Alpine,8.8,Belgian Grand Prix
+2025,13,161,GAS,Alpine,91.2,Belgian Grand Prix
+2025,13,161,HAD,Racing Bulls,73.0,Belgian Grand Prix
+2025,13,161,HAM,Ferrari,17.0,Belgian Grand Prix
+2025,13,161,HUL,Kick Sauber,70.7,Belgian Grand Prix
+2025,13,161,LAW,Racing Bulls,16.8,Belgian Grand Prix
+2025,13,161,LEC,Ferrari,58.6,Belgian Grand Prix
+2025,13,161,NOR,McLaren,42.1,Belgian Grand Prix
+2025,13,161,OCO,Haas F1 Team,38.9,Belgian Grand Prix
+2025,13,161,PIA,McLaren,30.7,Belgian Grand Prix
+2025,13,161,RUS,Mercedes,87.3,Belgian Grand Prix
+2025,13,161,SAI,Williams,46.1,Belgian Grand Prix
+2025,13,161,STR,Aston Martin,3.7,Belgian Grand Prix
+2025,13,161,TSU,Red Bull Racing,0.3,Belgian Grand Prix
+2025,13,161,VER,Red Bull Racing,99.7,Belgian Grand Prix
+2025,14,162,ALB,Williams,70.7,Hungarian Grand Prix
+2025,14,162,ALO,Aston Martin,93.9,Hungarian Grand Prix
+2025,14,162,ANT,Mercedes,8.5,Hungarian Grand Prix
+2025,14,162,BEA,Haas F1 Team,60.4,Hungarian Grand Prix
+2025,14,162,BOR,Kick Sauber,44.7,Hungarian Grand Prix
+2025,14,162,COL,Alpine,8.8,Hungarian Grand Prix
+2025,14,162,GAS,Alpine,93.7,Hungarian Grand Prix
+2025,14,162,HAD,Racing Bulls,59.8,Hungarian Grand Prix
+2025,14,162,HAM,Ferrari,10.5,Hungarian Grand Prix
+2025,14,162,HUL,Kick Sauber,62.1,Hungarian Grand Prix
+2025,14,162,LAW,Racing Bulls,29.5,Hungarian Grand Prix
+2025,14,162,LEC,Ferrari,69.3,Hungarian Grand Prix
+2025,14,162,NOR,McLaren,43.9,Hungarian Grand Prix
+2025,14,162,OCO,Haas F1 Team,40.8,Hungarian Grand Prix
+2025,14,162,PIA,McLaren,32.7,Hungarian Grand Prix
+2025,14,162,RUS,Mercedes,90.8,Hungarian Grand Prix
+2025,14,162,SAI,Williams,32.9,Hungarian Grand Prix
+2025,14,162,STR,Aston Martin,6.4,Hungarian Grand Prix
+2025,14,162,TSU,Red Bull Racing,0.3,Hungarian Grand Prix
+2025,14,162,VER,Red Bull Racing,99.6,Hungarian Grand Prix
+2025,15,163,ALB,Williams,66.0,Dutch Grand Prix
+2025,15,163,ALO,Aston Martin,93.7,Dutch Grand Prix
+2025,15,163,ANT,Mercedes,6.9,Dutch Grand Prix
+2025,15,163,BEA,Haas F1 Team,60.0,Dutch Grand Prix
+2025,15,163,BOR,Kick Sauber,44.2,Dutch Grand Prix
+2025,15,163,COL,Alpine,16.4,Dutch Grand Prix
+2025,15,163,GAS,Alpine,87.3,Dutch Grand Prix
+2025,15,163,HAD,Racing Bulls,64.1,Dutch Grand Prix
+2025,15,163,HAM,Ferrari,6.8,Dutch Grand Prix
+2025,15,163,HUL,Kick Sauber,61.6,Dutch Grand Prix
+2025,15,163,LAW,Racing Bulls,36.0,Dutch Grand Prix
+2025,15,163,LEC,Ferrari,78.2,Dutch Grand Prix
+2025,15,163,NOR,McLaren,50.7,Dutch Grand Prix
+2025,15,163,OCO,Haas F1 Team,43.7,Dutch Grand Prix
+2025,15,163,PIA,McLaren,29.1,Dutch Grand Prix
+2025,15,163,RUS,Mercedes,90.8,Dutch Grand Prix
+2025,15,163,SAI,Williams,34.8,Dutch Grand Prix
+2025,15,163,STR,Aston Martin,11.1,Dutch Grand Prix
+2025,15,163,TSU,Red Bull Racing,0.3,Dutch Grand Prix
+2025,15,163,VER,Red Bull Racing,99.4,Dutch Grand Prix
+2025,16,164,ALB,Williams,67.4,Italian Grand Prix
+2025,16,164,ALO,Aston Martin,92.4,Italian Grand Prix
+2025,16,164,ANT,Mercedes,6.6,Italian Grand Prix
+2025,16,164,BEA,Haas F1 Team,64.5,Italian Grand Prix
+2025,16,164,BOR,Kick Sauber,48.5,Italian Grand Prix
+2025,16,164,COL,Alpine,18.9,Italian Grand Prix
+2025,16,164,GAS,Alpine,86.7,Italian Grand Prix
+2025,16,164,HAD,Racing Bulls,70.3,Italian Grand Prix
+2025,16,164,HAM,Ferrari,6.5,Italian Grand Prix
+2025,16,164,HUL,Kick Sauber,60.7,Italian Grand Prix
+2025,16,164,LAW,Racing Bulls,25.6,Italian Grand Prix
+2025,16,164,LEC,Ferrari,80.7,Italian Grand Prix
+2025,16,164,NOR,McLaren,46.3,Italian Grand Prix
+2025,16,164,OCO,Haas F1 Team,46.7,Italian Grand Prix
+2025,16,164,PIA,McLaren,27.9,Italian Grand Prix
+2025,16,164,RUS,Mercedes,87.0,Italian Grand Prix
+2025,16,164,SAI,Williams,34.8,Italian Grand Prix
+2025,16,164,STR,Aston Martin,17.6,Italian Grand Prix
+2025,16,164,TSU,Red Bull Racing,0.2,Italian Grand Prix
+2025,16,164,VER,Red Bull Racing,99.6,Italian Grand Prix
+2025,17,165,ALB,Williams,70.9,Azerbaijan Grand Prix
+2025,17,165,ALO,Aston Martin,89.7,Azerbaijan Grand Prix
+2025,17,165,ANT,Mercedes,7.8,Azerbaijan Grand Prix
+2025,17,165,BEA,Haas F1 Team,61.7,Azerbaijan Grand Prix
+2025,17,165,BOR,Kick Sauber,53.7,Azerbaijan Grand Prix
+2025,17,165,COL,Alpine,22.1,Azerbaijan Grand Prix
+2025,17,165,GAS,Alpine,85.9,Azerbaijan Grand Prix
+2025,17,165,HAD,Racing Bulls,74.6,Azerbaijan Grand Prix
+2025,17,165,HAM,Ferrari,6.7,Azerbaijan Grand Prix
+2025,17,165,HUL,Kick Sauber,52.9,Azerbaijan Grand Prix
+2025,17,165,LAW,Racing Bulls,25.9,Azerbaijan Grand Prix
+2025,17,165,LEC,Ferrari,79.4,Azerbaijan Grand Prix
+2025,17,165,NOR,McLaren,48.3,Azerbaijan Grand Prix
+2025,17,165,OCO,Haas F1 Team,43.3,Azerbaijan Grand Prix
+2025,17,165,PIA,McLaren,26.5,Azerbaijan Grand Prix
+2025,17,165,RUS,Mercedes,85.7,Azerbaijan Grand Prix
+2025,17,165,SAI,Williams,37.0,Azerbaijan Grand Prix
+2025,17,165,STR,Aston Martin,20.4,Azerbaijan Grand Prix
+2025,17,165,TSU,Red Bull Racing,0.1,Azerbaijan Grand Prix
+2025,17,165,VER,Red Bull Racing,99.8,Azerbaijan Grand Prix
+2025,18,166,ALB,Williams,43.5,Singapore Grand Prix
+2025,18,166,ALO,Aston Martin,90.9,Singapore Grand Prix
+2025,18,166,ANT,Mercedes,8.9,Singapore Grand Prix
+2025,18,166,BEA,Haas F1 Team,70.7,Singapore Grand Prix
+2025,18,166,BOR,Kick Sauber,66.0,Singapore Grand Prix
+2025,18,166,COL,Alpine,30.2,Singapore Grand Prix
+2025,18,166,GAS,Alpine,81.1,Singapore Grand Prix
+2025,18,166,HAD,Racing Bulls,69.9,Singapore Grand Prix
+2025,18,166,HAM,Ferrari,9.4,Singapore Grand Prix
+2025,18,166,HUL,Kick Sauber,44.1,Singapore Grand Prix
+2025,18,166,LAW,Racing Bulls,35.2,Singapore Grand Prix
+2025,18,166,LEC,Ferrari,81.3,Singapore Grand Prix
+2025,18,166,NOR,McLaren,48.9,Singapore Grand Prix
+2025,18,166,OCO,Haas F1 Team,32.9,Singapore Grand Prix
+2025,18,166,PIA,McLaren,27.6,Singapore Grand Prix
+2025,18,166,RUS,Mercedes,81.4,Singapore Grand Prix
+2025,18,166,SAI,Williams,54.5,Singapore Grand Prix
+2025,18,166,STR,Aston Martin,18.6,Singapore Grand Prix
+2025,18,166,TSU,Red Bull Racing,0.2,Singapore Grand Prix
+2025,18,166,VER,Red Bull Racing,99.8,Singapore Grand Prix
+2025,19,167,ALB,Williams,43.8,United States Grand Prix
+2025,19,167,ALO,Aston Martin,93.1,United States Grand Prix
+2025,19,167,ANT,Mercedes,8.9,United States Grand Prix
+2025,19,167,BEA,Haas F1 Team,78.3,United States Grand Prix
+2025,19,167,BOR,Kick Sauber,59.6,United States Grand Prix
+2025,19,167,COL,Alpine,39.7,United States Grand Prix
+2025,19,167,GAS,Alpine,77.5,United States Grand Prix
+2025,19,167,HAD,Racing Bulls,75.7,United States Grand Prix
+2025,19,167,HAM,Ferrari,13.2,United States Grand Prix
+2025,19,167,HUL,Kick Sauber,47.0,United States Grand Prix
+2025,19,167,LAW,Racing Bulls,33.7,United States Grand Prix
+2025,19,167,LEC,Ferrari,74.7,United States Grand Prix
+2025,19,167,NOR,McLaren,46.1,United States Grand Prix
+2025,19,167,OCO,Haas F1 Team,19.6,United States Grand Prix
+2025,19,167,PIA,McLaren,28.1,United States Grand Prix
+2025,19,167,RUS,Mercedes,83.1,United States Grand Prix
+2025,19,167,SAI,Williams,59.0,United States Grand Prix
+2025,19,167,STR,Aston Martin,11.6,United States Grand Prix
+2025,19,167,TSU,Red Bull Racing,0.1,United States Grand Prix
+2025,19,167,VER,Red Bull Racing,99.9,United States Grand Prix
+2025,20,168,ALB,Williams,43.8,Mexico City Grand Prix
+2025,20,168,ALO,Aston Martin,92.2,Mexico City Grand Prix
+2025,20,168,ANT,Mercedes,7.7,Mexico City Grand Prix
+2025,20,168,BEA,Haas F1 Team,76.1,Mexico City Grand Prix
+2025,20,168,BOR,Kick Sauber,48.8,Mexico City Grand Prix
+2025,20,168,COL,Alpine,41.2,Mexico City Grand Prix
+2025,20,168,GAS,Alpine,76.5,Mexico City Grand Prix
+2025,20,168,HAD,Racing Bulls,74.3,Mexico City Grand Prix
+2025,20,168,HAM,Ferrari,12.3,Mexico City Grand Prix
+2025,20,168,HUL,Kick Sauber,62.1,Mexico City Grand Prix
+2025,20,168,LAW,Racing Bulls,42.0,Mexico City Grand Prix
+2025,20,168,LEC,Ferrari,76.1,Mexico City Grand Prix
+2025,20,168,NOR,McLaren,45.7,Mexico City Grand Prix
+2025,20,168,OCO,Haas F1 Team,16.7,Mexico City Grand Prix
+2025,20,168,PIA,McLaren,26.3,Mexico City Grand Prix
+2025,20,168,RUS,Mercedes,82.9,Mexico City Grand Prix
+2025,20,168,SAI,Williams,57.3,Mexico City Grand Prix
+2025,20,168,STR,Aston Martin,12.3,Mexico City Grand Prix
+2025,20,168,TSU,Red Bull Racing,0.1,Mexico City Grand Prix
+2025,20,168,VER,Red Bull Racing,99.9,Mexico City Grand Prix
+2025,21,169,ALB,Williams,34.5,São Paulo Grand Prix
+2025,21,169,ALO,Aston Martin,90.7,São Paulo Grand Prix
+2025,21,169,ANT,Mercedes,10.2,São Paulo Grand Prix
+2025,21,169,BEA,Haas F1 Team,77.4,São Paulo Grand Prix
+2025,21,169,BOR,Kick Sauber,58.0,São Paulo Grand Prix
+2025,21,169,COL,Alpine,44.6,São Paulo Grand Prix
+2025,21,169,GAS,Alpine,74.1,São Paulo Grand Prix
+2025,21,169,HAD,Racing Bulls,82.3,São Paulo Grand Prix
+2025,21,169,HAM,Ferrari,13.9,São Paulo Grand Prix
+2025,21,169,HUL,Kick Sauber,54.3,São Paulo Grand Prix
+2025,21,169,LAW,Racing Bulls,30.7,São Paulo Grand Prix
+2025,21,169,LEC,Ferrari,72.6,São Paulo Grand Prix
+2025,21,169,NOR,McLaren,54.1,São Paulo Grand Prix
+2025,21,169,OCO,Haas F1 Team,16.8,São Paulo Grand Prix
+2025,21,169,PIA,McLaren,18.8,São Paulo Grand Prix
+2025,21,169,RUS,Mercedes,78.8,São Paulo Grand Prix
+2025,21,169,SAI,Williams,64.3,São Paulo Grand Prix
+2025,21,169,STR,Aston Martin,13.1,São Paulo Grand Prix
+2025,21,169,TSU,Red Bull Racing,0.2,São Paulo Grand Prix
+2025,21,169,VER,Red Bull Racing,99.9,São Paulo Grand Prix
+2025,22,170,ALB,Williams,36.0,Las Vegas Grand Prix
+2025,22,170,ALO,Aston Martin,87.2,Las Vegas Grand Prix
+2025,22,170,ANT,Mercedes,11.5,Las Vegas Grand Prix
+2025,22,170,BEA,Haas F1 Team,80.5,Las Vegas Grand Prix
+2025,22,170,BOR,Kick Sauber,49.6,Las Vegas Grand Prix
+2025,22,170,COL,Alpine,34.4,Las Vegas Grand Prix
+2025,22,170,GAS,Alpine,76.0,Las Vegas Grand Prix
+2025,22,170,HAD,Racing Bulls,83.2,Las Vegas Grand Prix
+2025,22,170,HAM,Ferrari,12.8,Las Vegas Grand Prix
+2025,22,170,HUL,Kick Sauber,66.5,Las Vegas Grand Prix
+2025,22,170,LAW,Racing Bulls,35.6,Las Vegas Grand Prix
+2025,22,170,LEC,Ferrari,75.6,Las Vegas Grand Prix
+2025,22,170,NOR,McLaren,51.7,Las Vegas Grand Prix
+2025,22,170,OCO,Haas F1 Team,15.7,Las Vegas Grand Prix
+2025,22,170,PIA,McLaren,23.8,Las Vegas Grand Prix
+2025,22,170,RUS,Mercedes,77.0,Las Vegas Grand Prix
+2025,22,170,SAI,Williams,64.4,Las Vegas Grand Prix
+2025,22,170,STR,Aston Martin,12.0,Las Vegas Grand Prix
+2025,22,170,TSU,Red Bull Racing,0.1,Las Vegas Grand Prix
+2025,22,170,VER,Red Bull Racing,99.8,Las Vegas Grand Prix
+2025,23,171,ALB,Williams,27.0,Qatar Grand Prix
+2025,23,171,ALO,Aston Martin,89.4,Qatar Grand Prix
+2025,23,171,ANT,Mercedes,11.2,Qatar Grand Prix
+2025,23,171,BEA,Haas F1 Team,75.4,Qatar Grand Prix
+2025,23,171,BOR,Kick Sauber,49.2,Qatar Grand Prix
+2025,23,171,COL,Alpine,29.9,Qatar Grand Prix
+2025,23,171,GAS,Alpine,81.3,Qatar Grand Prix
+2025,23,171,HAD,Racing Bulls,87.6,Qatar Grand Prix
+2025,23,171,HAM,Ferrari,8.1,Qatar Grand Prix
+2025,23,171,HUL,Kick Sauber,68.3,Qatar Grand Prix
+2025,23,171,LAW,Racing Bulls,30.3,Qatar Grand Prix
+2025,23,171,LEC,Ferrari,75.1,Qatar Grand Prix
+2025,23,171,NOR,McLaren,53.3,Qatar Grand Prix
+2025,23,171,OCO,Haas F1 Team,22.5,Qatar Grand Prix
+2025,23,171,PIA,McLaren,25.1,Qatar Grand Prix
+2025,23,171,RUS,Mercedes,72.9,Qatar Grand Prix
+2025,23,171,SAI,Williams,69.5,Qatar Grand Prix
+2025,23,171,STR,Aston Martin,12.8,Qatar Grand Prix
+2025,23,171,TSU,Red Bull Racing,0.0,Qatar Grand Prix
+2025,23,171,VER,Red Bull Racing,99.9,Qatar Grand Prix
+2025,24,172,ALB,Williams,23.4,Abu Dhabi Grand Prix
+2025,24,172,ALO,Aston Martin,90.2,Abu Dhabi Grand Prix
+2025,24,172,ANT,Mercedes,17.3,Abu Dhabi Grand Prix
+2025,24,172,BEA,Haas F1 Team,75.3,Abu Dhabi Grand Prix
+2025,24,172,BOR,Kick Sauber,60.9,Abu Dhabi Grand Prix
+2025,24,172,COL,Alpine,27.4,Abu Dhabi Grand Prix
+2025,24,172,GAS,Alpine,82.0,Abu Dhabi Grand Prix
+2025,24,172,HAD,Racing Bulls,81.1,Abu Dhabi Grand Prix
+2025,24,172,HAM,Ferrari,9.1,Abu Dhabi Grand Prix
+2025,24,172,HUL,Kick Sauber,59.2,Abu Dhabi Grand Prix
+2025,24,172,LAW,Racing Bulls,35.7,Abu Dhabi Grand Prix
+2025,24,172,LEC,Ferrari,79.8,Abu Dhabi Grand Prix
+2025,24,172,NOR,McLaren,48.2,Abu Dhabi Grand Prix
+2025,24,172,OCO,Haas F1 Team,25.3,Abu Dhabi Grand Prix
+2025,24,172,PIA,McLaren,30.2,Abu Dhabi Grand Prix
+2025,24,172,RUS,Mercedes,71.2,Abu Dhabi Grand Prix
+2025,24,172,SAI,Williams,70.6,Abu Dhabi Grand Prix
+2025,24,172,STR,Aston Martin,7.5,Abu Dhabi Grand Prix
+2025,24,172,TSU,Red Bull Racing,0.0,Abu Dhabi Grand Prix
+2025,24,172,VER,Red Bull Racing,100.0,Abu Dhabi Grand Prix
+2026,1,173,ALB,Williams,27.9,Australian Grand Prix
+2026,1,173,ALO,Aston Martin,77.3,Australian Grand Prix
+2026,1,173,ANT,Mercedes,20.7,Australian Grand Prix
+2026,1,173,BEA,Haas F1 Team,55.7,Australian Grand Prix
+2026,1,173,BOR,Audi,44.7,Australian Grand Prix
+2026,1,173,BOT,Cadillac,39.1,Australian Grand Prix
+2026,1,173,COL,Alpine,28.6,Australian Grand Prix
+2026,1,173,GAS,Alpine,66.4,Australian Grand Prix
+2026,1,173,HAD,Red Bull Racing,65.7,Australian Grand Prix
+2026,1,173,HAM,Ferrari,14.4,Australian Grand Prix
+2026,1,173,HUL,Audi,49.4,Australian Grand Prix
+2026,1,173,LAW,Racing Bulls,33.5,Australian Grand Prix
+2026,1,173,LEC,Ferrari,67.1,Australian Grand Prix
+2026,1,173,LIN,Racing Bulls,34.5,Australian Grand Prix
+2026,1,173,NOR,McLaren,47.5,Australian Grand Prix
+2026,1,173,OCO,Haas F1 Team,30.7,Australian Grand Prix
+2026,1,173,PER,Cadillac,28.7,Australian Grand Prix
+2026,1,173,PIA,McLaren,28.4,Australian Grand Prix
+2026,1,173,RUS,Mercedes,62.2,Australian Grand Prix
+2026,1,173,SAI,Williams,56.5,Australian Grand Prix
+2026,1,173,STR,Aston Martin,19.5,Australian Grand Prix
+2026,1,173,VER,Red Bull Racing,95.7,Australian Grand Prix
+2026,2,174,ALB,Williams,50.9,Chinese Grand Prix
+2026,2,174,ALO,Aston Martin,71.9,Chinese Grand Prix
+2026,2,174,ANT,Mercedes,13.7,Chinese Grand Prix
+2026,2,174,BEA,Haas F1 Team,70.8,Chinese Grand Prix
+2026,2,174,BOR,Audi,41.2,Chinese Grand Prix
+2026,2,174,BOT,Cadillac,14.9,Chinese Grand Prix
+2026,2,174,COL,Alpine,15.7,Chinese Grand Prix
+2026,2,174,GAS,Alpine,84.3,Chinese Grand Prix
+2026,2,174,HAD,Red Bull Racing,13.0,Chinese Grand Prix
+2026,2,174,HAM,Ferrari,12.2,Chinese Grand Prix
+2026,2,174,HUL,Audi,45.0,Chinese Grand Prix
+2026,2,174,LAW,Racing Bulls,30.6,Chinese Grand Prix
+2026,2,174,LEC,Ferrari,63.3,Chinese Grand Prix
+2026,2,174,LIN,Racing Bulls,54.8,Chinese Grand Prix
+2026,2,174,NOR,McLaren,38.5,Chinese Grand Prix
+2026,2,174,OCO,Haas F1 Team,21.7,Chinese Grand Prix
+2026,2,174,PER,Cadillac,70.4,Chinese Grand Prix
+2026,2,174,PIA,McLaren,37.8,Chinese Grand Prix
+2026,2,174,RUS,Mercedes,66.7,Chinese Grand Prix
+2026,2,174,SAI,Williams,53.2,Chinese Grand Prix
+2026,2,174,STR,Aston Martin,26.2,Chinese Grand Prix
+2026,2,174,VER,Red Bull Racing,98.2,Chinese Grand Prix
+2026,3,175,ALB,Williams,45.2,Japanese Grand Prix
+2026,3,175,ALO,Aston Martin,86.2,Japanese Grand Prix
+2026,3,175,ANT,Mercedes,20.0,Japanese Grand Prix
+2026,3,175,BEA,Haas F1 Team,80.2,Japanese Grand Prix
+2026,3,175,BOR,Audi,36.7,Japanese Grand Prix
+2026,3,175,BOT,Cadillac,55.1,Japanese Grand Prix
+2026,3,175,COL,Alpine,10.5,Japanese Grand Prix
+2026,3,175,GAS,Alpine,89.3,Japanese Grand Prix
+2026,3,175,HAD,Red Bull Racing,8.2,Japanese Grand Prix
+2026,3,175,HAM,Ferrari,15.9,Japanese Grand Prix
+2026,3,175,HUL,Audi,53.3,Japanese Grand Prix
+2026,3,175,LAW,Racing Bulls,46.9,Japanese Grand Prix
+2026,3,175,LEC,Ferrari,58.4,Japanese Grand Prix
+2026,3,175,LIN,Racing Bulls,40.5,Japanese Grand Prix
+2026,3,175,NOR,McLaren,38.7,Japanese Grand Prix
+2026,3,175,OCO,Haas F1 Team,7.8,Japanese Grand Prix
+2026,3,175,PER,Cadillac,44.1,Japanese Grand Prix
+2026,3,175,PIA,McLaren,41.8,Japanese Grand Prix
+2026,3,175,RUS,Mercedes,59.1,Japanese Grand Prix
+2026,3,175,SAI,Williams,66.8,Japanese Grand Prix
+2026,3,175,STR,Aston Martin,10.8,Japanese Grand Prix
+2026,3,175,VER,Red Bull Racing,98.3,Japanese Grand Prix
+2026,4,176,ALB,Williams,42.0,Miami Grand Prix
+2026,4,176,ALO,Aston Martin,89.1,Miami Grand Prix
+2026,4,176,ANT,Mercedes,32.3,Miami Grand Prix
+2026,4,176,BEA,Haas F1 Team,58.9,Miami Grand Prix
+2026,4,176,BOR,Audi,42.3,Miami Grand Prix
+2026,4,176,BOT,Cadillac,46.2,Miami Grand Prix
+2026,4,176,COL,Alpine,2.9,Miami Grand Prix
+2026,4,176,GAS,Alpine,94.8,Miami Grand Prix
+2026,4,176,HAD,Red Bull Racing,7.0,Miami Grand Prix
+2026,4,176,HAM,Ferrari,13.7,Miami Grand Prix
+2026,4,176,HUL,Audi,53.6,Miami Grand Prix
+2026,4,176,LAW,Racing Bulls,49.7,Miami Grand Prix
+2026,4,176,LEC,Ferrari,69.2,Miami Grand Prix
+2026,4,176,LIN,Racing Bulls,38.6,Miami Grand Prix
+2026,4,176,NOR,McLaren,30.9,Miami Grand Prix
+2026,4,176,OCO,Haas F1 Team,29.3,Miami Grand Prix
+2026,4,176,PER,Cadillac,60.0,Miami Grand Prix
+2026,4,176,PIA,McLaren,51.9,Miami Grand Prix
+2026,4,176,RUS,Mercedes,43.4,Miami Grand Prix
+2026,4,176,SAI,Williams,67.0,Miami Grand Prix
+2026,4,176,STR,Aston Martin,10.0,Miami Grand Prix
+2026,4,176,VER,Red Bull Racing,95.8,Miami Grand Prix
+2026,5,177,ALB,Williams,31.9,Canadian Grand Prix
+2026,5,177,ALO,Aston Martin,86.2,Canadian Grand Prix
+2026,5,177,ANT,Mercedes,43.2,Canadian Grand Prix
+2026,5,177,BEA,Haas F1 Team,64.0,Canadian Grand Prix
+2026,5,177,BOR,Audi,48.0,Canadian Grand Prix
+2026,5,177,BOT,Cadillac,40.9,Canadian Grand Prix
+2026,5,177,COL,Alpine,11.3,Canadian Grand Prix
+2026,5,177,GAS,Alpine,86.0,Canadian Grand Prix
+2026,5,177,HAD,Red Bull Racing,2.0,Canadian Grand Prix
+2026,5,177,HAM,Ferrari,11.8,Canadian Grand Prix
+2026,5,177,HUL,Audi,57.0,Canadian Grand Prix
+2026,5,177,LAW,Racing Bulls,63.7,Canadian Grand Prix
+2026,5,177,LEC,Ferrari,66.5,Canadian Grand Prix
+2026,5,177,LIN,Racing Bulls,31.7,Canadian Grand Prix
+2026,5,177,NOR,McLaren,35.1,Canadian Grand Prix
+2026,5,177,OCO,Haas F1 Team,25.9,Canadian Grand Prix
+2026,5,177,PER,Cadillac,73.2,Canadian Grand Prix
+2026,5,177,PIA,McLaren,40.0,Canadian Grand Prix
+2026,5,177,RUS,Mercedes,34.8,Canadian Grand Prix
+2026,5,177,SAI,Williams,61.2,Canadian Grand Prix
+2026,5,177,STR,Aston Martin,17.6,Canadian Grand Prix
+2026,5,177,VER,Red Bull Racing,98.9,Canadian Grand Prix
+2026,6,178,ALB,Williams,14.3,Monaco Grand Prix
+2026,6,178,ALO,Aston Martin,90.1,Monaco Grand Prix
+2026,6,178,ANT,Mercedes,46.8,Monaco Grand Prix
+2026,6,178,BEA,Haas F1 Team,69.3,Monaco Grand Prix
+2026,6,178,BOR,Audi,38.2,Monaco Grand Prix
+2026,6,178,BOT,Cadillac,32.2,Monaco Grand Prix
+2026,6,178,COL,Alpine,22.2,Monaco Grand Prix
+2026,6,178,GAS,Alpine,76.9,Monaco Grand Prix
+2026,6,178,HAD,Red Bull Racing,2.5,Monaco Grand Prix
+2026,6,178,HAM,Ferrari,18.6,Monaco Grand Prix
+2026,6,178,HUL,Audi,55.8,Monaco Grand Prix
+2026,6,178,LAW,Racing Bulls,63.1,Monaco Grand Prix
+2026,6,178,LEC,Ferrari,54.8,Monaco Grand Prix
+2026,6,178,LIN,Racing Bulls,58.1,Monaco Grand Prix
+2026,6,178,NOR,McLaren,39.5,Monaco Grand Prix
+2026,6,178,OCO,Haas F1 Team,25.1,Monaco Grand Prix
+2026,6,178,PER,Cadillac,82.5,Monaco Grand Prix
+2026,6,178,PIA,McLaren,31.5,Monaco Grand Prix
+2026,6,178,RUS,Mercedes,30.2,Monaco Grand Prix
+2026,6,178,SAI,Williams,81.6,Monaco Grand Prix
+2026,6,178,STR,Aston Martin,20.2,Monaco Grand Prix
+2026,6,178,VER,Red Bull Racing,98.1,Monaco Grand Prix
+2026,7,179,ALB,Williams,20.9,Barcelona Grand Prix
+2026,7,179,ALO,Aston Martin,91.2,Barcelona Grand Prix
+2026,7,179,ANT,Mercedes,58.4,Barcelona Grand Prix
+2026,7,179,BEA,Haas F1 Team,55.1,Barcelona Grand Prix
+2026,7,179,BOR,Audi,37.0,Barcelona Grand Prix
+2026,7,179,BOT,Cadillac,13.9,Barcelona Grand Prix
+2026,7,179,COL,Alpine,10.9,Barcelona Grand Prix
+2026,7,179,GAS,Alpine,82.7,Barcelona Grand Prix
+2026,7,179,HAD,Red Bull Racing,3.6,Barcelona Grand Prix
+2026,7,179,HAM,Ferrari,20.4,Barcelona Grand Prix
+2026,7,179,HUL,Audi,64.0,Barcelona Grand Prix
+2026,7,179,LAW,Racing Bulls,73.7,Barcelona Grand Prix
+2026,7,179,LEC,Ferrari,53.3,Barcelona Grand Prix
+2026,7,179,LIN,Racing Bulls,46.9,Barcelona Grand Prix
+2026,7,179,NOR,McLaren,37.5,Barcelona Grand Prix
+2026,7,179,OCO,Haas F1 Team,43.8,Barcelona Grand Prix
+2026,7,179,PER,Cadillac,90.4,Barcelona Grand Prix
+2026,7,179,PIA,McLaren,37.3,Barcelona Grand Prix
+2026,7,179,RUS,Mercedes,14.3,Barcelona Grand Prix
+2026,7,179,SAI,Williams,73.1,Barcelona Grand Prix
+2026,7,179,STR,Aston Martin,15.6,Barcelona Grand Prix
+2026,7,179,VER,Red Bull Racing,97.5,Barcelona Grand Prix
+2026,8,180,ALB,Williams,14.0,Austrian Grand Prix
+2026,8,180,ALO,Aston Martin,86.9,Austrian Grand Prix
+2026,8,180,ANT,Mercedes,40.3,Austrian Grand Prix
+2026,8,180,BEA,Haas F1 Team,62.3,Austrian Grand Prix
+2026,8,180,BOR,Audi,37.2,Austrian Grand Prix
+2026,8,180,BOT,Cadillac,7.1,Austrian Grand Prix
+2026,8,180,COL,Alpine,12.1,Austrian Grand Prix
+2026,8,180,GAS,Alpine,82.6,Austrian Grand Prix
+2026,8,180,HAD,Red Bull Racing,4.3,Austrian Grand Prix
+2026,8,180,HAM,Ferrari,39.6,Austrian Grand Prix
+2026,8,180,HUL,Audi,66.3,Austrian Grand Prix
+2026,8,180,LAW,Racing Bulls,75.2,Austrian Grand Prix
+2026,8,180,LEC,Ferrari,24.7,Austrian Grand Prix
+2026,8,180,LIN,Racing Bulls,46.5,Austrian Grand Prix
+2026,8,180,NOR,McLaren,40.8,Austrian Grand Prix
+2026,8,180,OCO,Haas F1 Team,38.0,Austrian Grand Prix
+2026,8,180,PER,Cadillac,93.8,Austrian Grand Prix
+2026,8,180,PIA,McLaren,41.5,Austrian Grand Prix
+2026,8,180,RUS,Mercedes,25.0,Austrian Grand Prix
+2026,8,180,SAI,Williams,81.0,Austrian Grand Prix
+2026,8,180,STR,Aston Martin,20.8,Austrian Grand Prix
+2026,8,180,VER,Red Bull Racing,96.6,Austrian Grand Prix
+2026,9,181,ALB,Williams,17.0,British Grand Prix
+2026,9,181,ALO,Aston Martin,90.1,British Grand Prix
+2026,9,181,ANT,Mercedes,32.2,British Grand Prix
+2026,9,181,BEA,Haas F1 Team,73.3,British Grand Prix
+2026,9,181,BOR,Audi,33.0,British Grand Prix
+2026,9,181,BOT,Cadillac,8.9,British Grand Prix
+2026,9,181,COL,Alpine,7.1,British Grand Prix
+2026,9,181,GAS,Alpine,87.6,British Grand Prix
+2026,9,181,HAD,Red Bull Racing,3.0,British Grand Prix
+2026,9,181,HAM,Ferrari,48.4,British Grand Prix
+2026,9,181,HUL,Audi,68.8,British Grand Prix
+2026,9,181,LAW,Racing Bulls,70.6,British Grand Prix
+2026,9,181,LEC,Ferrari,25.8,British Grand Prix
+2026,9,181,LIN,Racing Bulls,48.7,British Grand Prix
+2026,9,181,NOR,McLaren,40.4,British Grand Prix
+2026,9,181,OCO,Haas F1 Team,26.9,British Grand Prix
+2026,9,181,PER,Cadillac,92.1,British Grand Prix
+2026,9,181,PIA,McLaren,43.1,British Grand Prix
+2026,9,181,RUS,Mercedes,33.3,British Grand Prix
+2026,9,181,SAI,Williams,79.2,British Grand Prix
+2026,9,181,STR,Aston Martin,18.4,British Grand Prix
+2026,9,181,VER,Red Bull Racing,96.8,British Grand Prix
+2026,10,182,ALB,Williams,18.4,Belgian Grand Prix
+2026,10,182,ALO,Aston Martin,88.3,Belgian Grand Prix
+2026,10,182,ANT,Mercedes,33.9,Belgian Grand Prix
+2026,10,182,BEA,Haas F1 Team,72.3,Belgian Grand Prix
+2026,10,182,BOR,Audi,42.7,Belgian Grand Prix
+2026,10,182,BOT,Cadillac,10.2,Belgian Grand Prix
+2026,10,182,COL,Alpine,5.1,Belgian Grand Prix
+2026,10,182,GAS,Alpine,90.5,Belgian Grand Prix
+2026,10,182,HAD,Red Bull Racing,3.7,Belgian Grand Prix
+2026,10,182,HAM,Ferrari,42.0,Belgian Grand Prix
+2026,10,182,HUL,Audi,60.9,Belgian Grand Prix
+2026,10,182,LAW,Racing Bulls,71.1,Belgian Grand Prix
+2026,10,182,LEC,Ferrari,33.1,Belgian Grand Prix
+2026,10,182,LIN,Racing Bulls,53.0,Belgian Grand Prix
+2026,10,182,NOR,McLaren,50.1,Belgian Grand Prix
+2026,10,182,OCO,Haas F1 Team,35.0,Belgian Grand Prix
+2026,10,182,PER,Cadillac,93.1,Belgian Grand Prix
+2026,10,182,PIA,McLaren,35.3,Belgian Grand Prix
+2026,10,182,RUS,Mercedes,27.1,Belgian Grand Prix
+2026,10,182,SAI,Williams,76.0,Belgian Grand Prix
+2026,10,182,STR,Aston Martin,22.4,Belgian Grand Prix
+2026,10,182,VER,Red Bull Racing,92.1,Belgian Grand Prix
+2026,11,183,ALB,Williams,19.0,Hungarian Grand Prix
+2026,11,183,ALO,Aston Martin,88.6,Hungarian Grand Prix
+2026,11,183,ANT,Mercedes,38.6,Hungarian Grand Prix
+2026,11,183,BEA,Haas F1 Team,78.9,Hungarian Grand Prix
+2026,11,183,BOR,Audi,64.8,Hungarian Grand Prix
+2026,11,183,BOT,Cadillac,15.5,Hungarian Grand Prix
+2026,11,183,COL,Alpine,10.1,Hungarian Grand Prix
+2026,11,183,GAS,Alpine,89.3,Hungarian Grand Prix
+2026,11,183,HAD,Red Bull Racing,3.2,Hungarian Grand Prix
+2026,11,183,HAM,Ferrari,39.4,Hungarian Grand Prix
+2026,11,183,HUL,Audi,38.4,Hungarian Grand Prix
+2026,11,183,LAW,Racing Bulls,44.5,Hungarian Grand Prix
+2026,11,183,LEC,Ferrari,36.5,Hungarian Grand Prix
+2026,11,183,LIN,Racing Bulls,67.7,Hungarian Grand Prix
+2026,11,183,NOR,McLaren,48.8,Hungarian Grand Prix
+2026,11,183,OCO,Haas F1 Team,21.3,Hungarian Grand Prix
+2026,11,183,PER,Cadillac,89.1,Hungarian Grand Prix
+2026,11,183,PIA,McLaren,40.4,Hungarian Grand Prix
+2026,11,183,RUS,Mercedes,21.4,Hungarian Grand Prix
+2026,11,183,SAI,Williams,79.4,Hungarian Grand Prix
+2026,11,183,STR,Aston Martin,21.6,Hungarian Grand Prix
+2026,11,183,VER,Red Bull Racing,93.2,Hungarian Grand Prix
+2026,12,184,ALB,Williams,22.9,Dutch Grand Prix
+2026,12,184,ALO,Aston Martin,88.7,Dutch Grand Prix
+2026,12,184,ANT,Mercedes,40.5,Dutch Grand Prix
+2026,12,184,BEA,Haas F1 Team,66.1,Dutch Grand Prix
+2026,12,184,BOR,Audi,50.8,Dutch Grand Prix
+2026,12,184,BOT,Cadillac,23.9,Dutch Grand Prix
+2026,12,184,COL,Alpine,6.6,Dutch Grand Prix
+2026,12,184,GAS,Alpine,91.0,Dutch Grand Prix
+2026,12,184,HAM,Ferrari,44.7,Dutch Grand Prix
+2026,12,184,HUL,Audi,54.2,Dutch Grand Prix
+2026,12,184,LAW,Red Bull Racing,45.5,Dutch Grand Prix
+2026,12,184,LEC,Ferrari,27.1,Dutch Grand Prix
+2026,12,184,LIN,Racing Bulls,63.7,Dutch Grand Prix
+2026,12,184,NOR,McLaren,57.5,Dutch Grand Prix
+2026,12,184,OCO,Haas F1 Team,33.0,Dutch Grand Prix
+2026,12,184,PER,Cadillac,82.1,Dutch Grand Prix
+2026,12,184,PIA,McLaren,28.0,Dutch Grand Prix
+2026,12,184,RUS,Mercedes,22.4,Dutch Grand Prix
+2026,12,184,SAI,Williams,78.7,Dutch Grand Prix
+2026,12,184,STR,Aston Martin,23.5,Dutch Grand Prix
+2026,12,184,TSU,Racing Bulls,10.6,Dutch Grand Prix
+2026,12,184,VER,Red Bull Racing,95.3,Dutch Grand Prix
+2026,13,185,ALB,Williams,33.7,Italian Grand Prix
+2026,13,185,ALO,Aston Martin,92.2,Italian Grand Prix
+2026,13,185,ANT,Mercedes,41.1,Italian Grand Prix
+2026,13,185,BEA,Haas F1 Team,44.9,Italian Grand Prix
+2026,13,185,BOR,Audi,52.7,Italian Grand Prix
+2026,13,185,BOT,Cadillac,25.3,Italian Grand Prix
+2026,13,185,COL,Alpine,6.9,Italian Grand Prix
+2026,13,185,GAS,Alpine,90.8,Italian Grand Prix
+2026,13,185,HAM,Ferrari,40.3,Italian Grand Prix
+2026,13,185,HUL,Audi,45.6,Italian Grand Prix
+2026,13,185,LAW,Red Bull Racing,42.2,Italian Grand Prix
+2026,13,185,LEC,Ferrari,24.2,Italian Grand Prix
+2026,13,185,LIN,Racing Bulls,57.8,Italian Grand Prix
+2026,13,185,NOR,McLaren,67.2,Italian Grand Prix
+2026,13,185,OCO,Haas F1 Team,53.6,Italian Grand Prix
+2026,13,185,PER,Cadillac,84.3,Italian Grand Prix
+2026,13,185,PIA,McLaren,22.3,Italian Grand Prix
+2026,13,185,RUS,Mercedes,25.5,Italian Grand Prix
+2026,13,185,SAI,Williams,72.8,Italian Grand Prix
+2026,13,185,STR,Aston Martin,19.1,Italian Grand Prix
+2026,13,185,TSU,Racing Bulls,21.1,Italian Grand Prix
+2026,13,185,VER,Red Bull Racing,94.4,Italian Grand Prix
+2026,14,186,ALB,Williams,22.2,Spanish Grand Prix
+2026,14,186,ALO,Aston Martin,93.7,Spanish Grand Prix
+2026,14,186,ANT,Mercedes,44.5,Spanish Grand Prix
+2026,14,186,BEA,Haas F1 Team,51.1,Spanish Grand Prix
+2026,14,186,BOR,Audi,50.7,Spanish Grand Prix
+2026,14,186,BOT,Cadillac,28.2,Spanish Grand Prix
+2026,14,186,COL,Alpine,7.4,Spanish Grand Prix
+2026,14,186,GAS,Alpine,91.4,Spanish Grand Prix
+2026,14,186,HAM,Ferrari,41.1,Spanish Grand Prix
+2026,14,186,HUL,Audi,45.9,Spanish Grand Prix
+2026,14,186,LAW,Red Bull Racing,19.9,Spanish Grand Prix
+2026,14,186,LEC,Ferrari,25.4,Spanish Grand Prix
+2026,14,186,LIN,Racing Bulls,74.6,Spanish Grand Prix
+2026,14,186,NOR,McLaren,68.3,Spanish Grand Prix
+2026,14,186,OCO,Haas F1 Team,51.1,Spanish Grand Prix
+2026,14,186,PER,Cadillac,81.7,Spanish Grand Prix
+2026,14,186,PIA,McLaren,27.6,Spanish Grand Prix
+2026,14,186,RUS,Mercedes,24.9,Spanish Grand Prix
+2026,14,186,SAI,Williams,81.0,Spanish Grand Prix
+2026,14,186,STR,Aston Martin,14.1,Spanish Grand Prix
+2026,14,186,TSU,Racing Bulls,11.2,Spanish Grand Prix
+2026,14,186,VER,Red Bull Racing,94.9,Spanish Grand Prix
+2026,15,187,ALB,Williams,32.1,Azerbaijan Grand Prix
+2026,15,187,ALO,Aston Martin,93.6,Azerbaijan Grand Prix
+2026,15,187,ANT,Mercedes,46.7,Azerbaijan Grand Prix
+2026,15,187,BEA,Haas F1 Team,46.0,Azerbaijan Grand Prix
+2026,15,187,BOR,Audi,46.4,Azerbaijan Grand Prix
+2026,15,187,BOT,Cadillac,21.9,Azerbaijan Grand Prix
+2026,15,187,COL,Alpine,13.0,Azerbaijan Grand Prix
+2026,15,187,GAS,Alpine,84.1,Azerbaijan Grand Prix
+2026,15,187,HAD,Red Bull Racing,5.8,Azerbaijan Grand Prix
+2026,15,187,HAM,Ferrari,28.5,Azerbaijan Grand Prix
+2026,15,187,HUL,Audi,48.1,Azerbaijan Grand Prix
+2026,15,187,LAW,Racing Bulls,16.1,Azerbaijan Grand Prix
+2026,15,187,LEC,Ferrari,41.5,Azerbaijan Grand Prix
+2026,15,187,LIN,Racing Bulls,80.4,Azerbaijan Grand Prix
+2026,15,187,NOR,McLaren,71.5,Azerbaijan Grand Prix
+2026,15,187,OCO,Haas F1 Team,61.2,Azerbaijan Grand Prix
+2026,15,187,PER,Cadillac,88.8,Azerbaijan Grand Prix
+2026,15,187,PIA,McLaren,17.4,Azerbaijan Grand Prix
+2026,15,187,RUS,Mercedes,21.8,Azerbaijan Grand Prix
+2026,15,187,SAI,Williams,72.3,Azerbaijan Grand Prix
+2026,15,187,STR,Aston Martin,14.6,Azerbaijan Grand Prix
+2026,15,187,VER,Red Bull Racing,95.3,Azerbaijan Grand Prix
+2026,16,188,ALB,Williams,33.2,Bahrain Grand Prix in Malaysia
+2026,16,188,ALO,Aston Martin,92.4,Bahrain Grand Prix in Malaysia
+2026,16,188,ANT,Mercedes,27.2,Bahrain Grand Prix in Malaysia
+2026,16,188,BEA,Haas F1 Team,48.1,Bahrain Grand Prix in Malaysia
+2026,16,188,BOR,Audi,49.9,Bahrain Grand Prix in Malaysia
+2026,16,188,BOT,Cadillac,13.1,Bahrain Grand Prix in Malaysia
+2026,16,188,COL,Alpine,11.8,Bahrain Grand Prix in Malaysia
+2026,16,188,GAS,Alpine,85.3,Bahrain Grand Prix in Malaysia
+2026,16,188,HAD,Red Bull Racing,8.0,Bahrain Grand Prix in Malaysia
+2026,16,188,HAM,Ferrari,24.9,Bahrain Grand Prix in Malaysia
+2026,16,188,HUL,Audi,51.5,Bahrain Grand Prix in Malaysia
+2026,16,188,LAW,Racing Bulls,21.3,Bahrain Grand Prix in Malaysia
+2026,16,188,LEC,Ferrari,45.1,Bahrain Grand Prix in Malaysia
+2026,16,188,LIN,Racing Bulls,79.5,Bahrain Grand Prix in Malaysia
+2026,16,188,NOR,McLaren,63.5,Bahrain Grand Prix in Malaysia
+2026,16,188,OCO,Haas F1 Team,61.0,Bahrain Grand Prix in Malaysia
+2026,16,188,PER,Cadillac,94.7,Bahrain Grand Prix in Malaysia
+2026,16,188,PIA,McLaren,17.0,Bahrain Grand Prix in Malaysia
+2026,16,188,RUS,Mercedes,35.9,Bahrain Grand Prix in Malaysia
+2026,16,188,SAI,Williams,74.5,Bahrain Grand Prix in Malaysia
+2026,16,188,STR,Aston Martin,15.0,Bahrain Grand Prix in Malaysia
+2026,16,188,VER,Red Bull Racing,93.0,Bahrain Grand Prix in Malaysia
+2026,17,189,ALB,Williams,21.1,Singapore Grand Prix
+2026,17,189,ALO,Aston Martin,93.3,Singapore Grand Prix
+2026,17,189,ANT,Mercedes,36.6,Singapore Grand Prix
+2026,17,189,BEA,Haas F1 Team,57.0,Singapore Grand Prix
+2026,17,189,BOR,Audi,49.7,Singapore Grand Prix
+2026,17,189,BOT,Cadillac,23.8,Singapore Grand Prix
+2026,17,189,COL,Alpine,13.7,Singapore Grand Prix
+2026,17,189,GAS,Alpine,79.5,Singapore Grand Prix
+2026,17,189,HAD,Red Bull Racing,5.5,Singapore Grand Prix
+2026,17,189,HAM,Ferrari,28.0,Singapore Grand Prix
+2026,17,189,HUL,Audi,55.2,Singapore Grand Prix
+2026,17,189,LAW,Racing Bulls,32.9,Singapore Grand Prix
+2026,17,189,LEC,Ferrari,45.6,Singapore Grand Prix
+2026,17,189,LIN,Racing Bulls,73.2,Singapore Grand Prix
+2026,17,189,NOR,McLaren,62.8,Singapore Grand Prix
+2026,17,189,OCO,Haas F1 Team,52.4,Singapore Grand Prix
+2026,17,189,PER,Cadillac,90.7,Singapore Grand Prix
+2026,17,189,PIA,McLaren,19.7,Singapore Grand Prix
+2026,17,189,RUS,Mercedes,24.0,Singapore Grand Prix
+2026,17,189,SAI,Williams,81.6,Singapore Grand Prix
+2026,17,189,STR,Aston Martin,15.8,Singapore Grand Prix
+2026,17,189,VER,Red Bull Racing,94.1,Singapore Grand Prix
+2026,18,190,ALB,Williams,18.1,United States Grand Prix
+2026,18,190,ALO,Aston Martin,94.5,United States Grand Prix
+2026,18,190,ANT,Mercedes,44.8,United States Grand Prix
+2026,18,190,BEA,Haas F1 Team,57.9,United States Grand Prix
+2026,18,190,BOR,Audi,33.8,United States Grand Prix
+2026,18,190,BOT,Cadillac,18.7,United States Grand Prix
+2026,18,190,COL,Alpine,8.6,United States Grand Prix
+2026,18,190,GAS,Alpine,84.4,United States Grand Prix
+2026,18,190,HAD,Red Bull Racing,3.2,United States Grand Prix
+2026,18,190,HAM,Ferrari,22.1,United States Grand Prix
+2026,18,190,HUL,Audi,75.0,United States Grand Prix
+2026,18,190,LAW,Racing Bulls,42.7,United States Grand Prix
+2026,18,190,LEC,Ferrari,48.8,United States Grand Prix
+2026,18,190,LIN,Racing Bulls,59.3,United States Grand Prix
+2026,18,190,NOR,McLaren,61.1,United States Grand Prix
+2026,18,190,OCO,Haas F1 Team,46.9,United States Grand Prix
+2026,18,190,PER,Cadillac,93.8,United States Grand Prix
+2026,18,190,PIA,McLaren,20.1,United States Grand Prix
+2026,18,190,RUS,Mercedes,19.1,United States Grand Prix
+2026,18,190,SAI,Williams,81.8,United States Grand Prix
+2026,18,190,STR,Aston Martin,11.1,United States Grand Prix
+2026,18,190,VER,Red Bull Racing,96.9,United States Grand Prix
+2026,19,191,ALB,Williams,18.7,Mexico City Grand Prix
+2026,19,191,ALO,Aston Martin,94.2,Mexico City Grand Prix
+2026,19,191,ANT,Mercedes,55.3,Mexico City Grand Prix
+2026,19,191,BEA,Haas F1 Team,53.9,Mexico City Grand Prix
+2026,19,191,BOR,Audi,28.0,Mexico City Grand Prix
+2026,19,191,BOT,Cadillac,19.8,Mexico City Grand Prix
+2026,19,191,COL,Alpine,3.5,Mexico City Grand Prix
+2026,19,191,GAS,Alpine,91.8,Mexico City Grand Prix
+2026,19,191,HAD,Red Bull Racing,4.9,Mexico City Grand Prix
+2026,19,191,HAM,Ferrari,20.3,Mexico City Grand Prix
+2026,19,191,HIR,Haas F1 Team,35.3,Mexico City Grand Prix
+2026,19,191,HUL,Audi,76.2,Mexico City Grand Prix
+2026,19,191,LAW,Racing Bulls,48.2,Mexico City Grand Prix
+2026,19,191,LEC,Ferrari,49.0,Mexico City Grand Prix
+2026,19,191,LIN,Racing Bulls,50.1,Mexico City Grand Prix
+2026,19,191,NOR,McLaren,65.4,Mexico City Grand Prix
+2026,19,191,PER,Cadillac,92.9,Mexico City Grand Prix
+2026,19,191,PIA,McLaren,16.2,Mexico City Grand Prix
+2026,19,191,RUS,Mercedes,12.2,Mexico City Grand Prix
+2026,19,191,SAI,Williams,80.5,Mexico City Grand Prix
+2026,19,191,STR,Aston Martin,10.1,Mexico City Grand Prix
+2026,19,191,VER,Red Bull Racing,97.2,Mexico City Grand Prix
+2026,20,192,ALB,Williams,28.0,Brazilian Grand Prix
+2026,20,192,ALO,Aston Martin,93.8,Brazilian Grand Prix
+2026,20,192,ANT,Mercedes,56.5,Brazilian Grand Prix
+2026,20,192,BEA,Haas F1 Team,69.2,Brazilian Grand Prix
+2026,20,192,BOR,Audi,29.8,Brazilian Grand Prix
+2026,20,192,BOT,Cadillac,12.3,Brazilian Grand Prix
+2026,20,192,CAM,Haas F1 Team,34.9,Brazilian Grand Prix
+2026,20,192,COL,Alpine,2.6,Brazilian Grand Prix
+2026,20,192,GAS,Alpine,91.3,Brazilian Grand Prix
+2026,20,192,HAD,Red Bull Racing,3.4,Brazilian Grand Prix
+2026,20,192,HAM,Ferrari,21.0,Brazilian Grand Prix
+2026,20,192,HUL,Audi,76.4,Brazilian Grand Prix
+2026,20,192,LAW,Racing Bulls,49.5,Brazilian Grand Prix
+2026,20,192,LEC,Ferrari,47.1,Brazilian Grand Prix
+2026,20,192,LIN,Racing Bulls,49.2,Brazilian Grand Prix
+2026,20,192,NOR,McLaren,70.4,Brazilian Grand Prix
+2026,20,192,PER,Cadillac,95.0,Brazilian Grand Prix
+2026,20,192,PIA,McLaren,10.6,Brazilian Grand Prix
+2026,20,192,RUS,Mercedes,12.7,Brazilian Grand Prix
+2026,20,192,SAI,Williams,77.3,Brazilian Grand Prix
+2026,20,192,STR,Aston Martin,9.5,Brazilian Grand Prix
+2026,20,192,VER,Red Bull Racing,98.5,Brazilian Grand Prix
+2026,21,193,ALB,Williams,34.7,Las Vegas Grand Prix
+2026,21,193,ALO,Aston Martin,94.5,Las Vegas Grand Prix
+2026,21,193,ANT,Mercedes,58.2,Las Vegas Grand Prix
+2026,21,193,BEA,Haas F1 Team,74.9,Las Vegas Grand Prix
+2026,21,193,BOR,Audi,17.9,Las Vegas Grand Prix
+2026,21,193,BOT,Cadillac,16.2,Las Vegas Grand Prix
+2026,21,193,CAM,Haas F1 Team,7.5,Las Vegas Grand Prix
+2026,21,193,COL,Alpine,3.5,Las Vegas Grand Prix
+2026,21,193,GAS,Alpine,88.0,Las Vegas Grand Prix
+2026,21,193,HAD,Red Bull Racing,4.6,Las Vegas Grand Prix
+2026,21,193,HAM,Ferrari,21.8,Las Vegas Grand Prix
+2026,21,193,HUL,Audi,85.6,Las Vegas Grand Prix
+2026,21,193,LAW,Racing Bulls,56.9,Las Vegas Grand Prix
+2026,21,193,LEC,Ferrari,47.2,Las Vegas Grand Prix
+2026,21,193,LIN,Racing Bulls,42.1,Las Vegas Grand Prix
+2026,21,193,NOR,McLaren,77.9,Las Vegas Grand Prix
+2026,21,193,PER,Cadillac,92.7,Las Vegas Grand Prix
+2026,21,193,PIA,McLaren,5.7,Las Vegas Grand Prix
+2026,21,193,RUS,Mercedes,14.9,Las Vegas Grand Prix
+2026,21,193,SAI,Williams,71.6,Las Vegas Grand Prix
+2026,21,193,STR,Aston Martin,24.5,Las Vegas Grand Prix
+2026,21,193,VER,Red Bull Racing,97.8,Las Vegas Grand Prix
+2026,22,194,ALB,Williams,28.2,Qatar Grand Prix
+2026,22,194,ALO,Aston Martin,94.8,Qatar Grand Prix
+2026,22,194,ANT,Mercedes,61.5,Qatar Grand Prix
+2026,22,194,BEA,Haas F1 Team,79.9,Qatar Grand Prix
+2026,22,194,BOR,Audi,14.8,Qatar Grand Prix
+2026,22,194,BOT,Cadillac,17.3,Qatar Grand Prix
+2026,22,194,CAM,Haas F1 Team,10.9,Qatar Grand Prix
+2026,22,194,COL,Alpine,4.7,Qatar Grand Prix
+2026,22,194,GAS,Alpine,89.8,Qatar Grand Prix
+2026,22,194,HAD,Red Bull Racing,3.6,Qatar Grand Prix
+2026,22,194,HAM,Ferrari,23.3,Qatar Grand Prix
+2026,22,194,HUL,Audi,88.6,Qatar Grand Prix
+2026,22,194,LAW,Racing Bulls,57.1,Qatar Grand Prix
+2026,22,194,LEC,Ferrari,45.3,Qatar Grand Prix
+2026,22,194,LIN,Racing Bulls,42.9,Qatar Grand Prix
+2026,22,194,NOR,McLaren,76.7,Qatar Grand Prix
+2026,22,194,PER,Cadillac,93.5,Qatar Grand Prix
+2026,22,194,PIA,McLaren,6.0,Qatar Grand Prix
+2026,22,194,RUS,Mercedes,10.3,Qatar Grand Prix
+2026,22,194,SAI,Williams,76.3,Qatar Grand Prix
+2026,22,194,STR,Aston Martin,21.1,Qatar Grand Prix
+2026,22,194,VER,Red Bull Racing,96.3,Qatar Grand Prix
+2026,23,195,ALB,Williams,25.2,Abu Dhabi Grand Prix
+2026,23,195,ALO,Aston Martin,97.5,Abu Dhabi Grand Prix
+2026,23,195,ANT,Mercedes,60.2,Abu Dhabi Grand Prix
+2026,23,195,BEA,Haas F1 Team,87.1,Abu Dhabi Grand Prix
+2026,23,195,BOR,Audi,19.2,Abu Dhabi Grand Prix
+2026,23,195,BOT,Cadillac,28.1,Abu Dhabi Grand Prix
+2026,23,195,CAM,Haas F1 Team,3.1,Abu Dhabi Grand Prix
+2026,23,195,COL,Alpine,5.7,Abu Dhabi Grand Prix
+2026,23,195,GAS,Alpine,85.4,Abu Dhabi Grand Prix
+2026,23,195,HAD,Red Bull Racing,4.4,Abu Dhabi Grand Prix
+2026,23,195,HAM,Ferrari,24.7,Abu Dhabi Grand Prix
+2026,23,195,HUL,Audi,81.6,Abu Dhabi Grand Prix
+2026,23,195,LAW,Racing Bulls,70.9,Abu Dhabi Grand Prix
+2026,23,195,LEC,Ferrari,48.9,Abu Dhabi Grand Prix
+2026,23,195,LIN,Racing Bulls,33.5,Abu Dhabi Grand Prix
+2026,23,195,NOR,McLaren,73.2,Abu Dhabi Grand Prix
+2026,23,195,PER,Cadillac,90.3,Abu Dhabi Grand Prix
+2026,23,195,PIA,McLaren,9.8,Abu Dhabi Grand Prix
+2026,23,195,RUS,Mercedes,12.6,Abu Dhabi Grand Prix
+2026,23,195,SAI,Williams,76.6,Abu Dhabi Grand Prix
+2026,23,195,STR,Aston Martin,10.3,Abu Dhabi Grand Prix
+2026,23,195,VER,Red Bull Racing,94.0,Abu Dhabi Grand Prix

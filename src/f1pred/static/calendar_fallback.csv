@@ -1,0 +1,2 @@
+season,round,race_name,circuit_id,circuit_name,lat,lon,locality,country,race_date,race_time,FirstPractice_date,FirstPractice_time,SprintQualifying_date,SprintQualifying_time,Sprint_date,Sprint_time,Qualifying_date,Qualifying_time,source
+2027,1,Bahrain Grand Prix,bahrain,Bahrain International Circuit,26.0325,50.5106,Sakhir,Bahrain,2027-03-14,15:00:00Z,2027-03-12,11:30:00Z,2027-03-12,15:30:00Z,2027-03-13,12:00:00Z,2027-03-13,16:00:00Z,"dates: published 2027 calendar (sprint weekend); session times estimated from earlier Bahrain weekends"

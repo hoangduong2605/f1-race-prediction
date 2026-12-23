@@ -1,0 +1,4 @@
+# Streamlit Community Cloud: the app only reads precomputed CSV/JSON files
+streamlit==1.69.0
+pandas==3.1.2
+altair==6.4.0

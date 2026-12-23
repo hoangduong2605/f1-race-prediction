@@ -1,0 +1,10 @@
+[Unit]
+Description=F1 Race Prediction: live update (download, predict, refresh app files)
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/projects/f1-race-prediction
+# runs in tmux session f1-download (watch: tmux attach -t f1-download), sleep inhibited
+Environment=SCRIPT=scripts/update.py AUTOCLOSE=1
+ExecStart=%h/projects/f1-race-prediction/scripts/run_in_tmux.sh
+KillMode=process

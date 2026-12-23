@@ -1,0 +1,745 @@
+year,round,race_name,checkpoint,method,spearman,ndcg10,winner,podium_hits,top10_hits,mae,period
+2023,1,Bahrain Grand Prix,pre_weekend,model,0.323,0.729,1.0,1,6,5.2,validation 2023-2024
+2023,1,Bahrain Grand Prix,pre_weekend,elo,0.307,0.755,1.0,1,6,5.1,validation 2023-2024
+2023,2,Saudi Arabian Grand Prix,pre_weekend,model,0.612,0.939,0.0,2,9,4.1,validation 2023-2024
+2023,2,Saudi Arabian Grand Prix,pre_weekend,elo,0.647,0.941,0.0,1,9,3.9,validation 2023-2024
+2023,3,Australian Grand Prix,pre_weekend,model,0.319,0.768,1.0,1,5,5.4,validation 2023-2024
+2023,3,Australian Grand Prix,pre_weekend,elo,0.356,0.795,1.0,2,5,5.0,validation 2023-2024
+2023,4,Azerbaijan Grand Prix,pre_weekend,model,0.854,0.968,0.0,2,9,2.5,validation 2023-2024
+2023,4,Azerbaijan Grand Prix,pre_weekend,elo,0.725,0.931,0.0,2,8,3.6,validation 2023-2024
+2023,5,Miami Grand Prix,pre_weekend,model,0.797,0.943,1.0,2,8,2.7,validation 2023-2024
+2023,5,Miami Grand Prix,pre_weekend,elo,0.753,0.955,1.0,2,9,3.0,validation 2023-2024
+2023,6,Monaco Grand Prix,pre_weekend,model,0.598,0.854,1.0,1,8,3.4,validation 2023-2024
+2023,6,Monaco Grand Prix,pre_weekend,elo,0.713,0.93,1.0,1,9,3.1,validation 2023-2024
+2023,7,Spanish Grand Prix,pre_weekend,model,0.794,0.959,1.0,2,8,2.4,validation 2023-2024
+2023,7,Spanish Grand Prix,pre_weekend,elo,0.826,0.979,1.0,2,9,2.3,validation 2023-2024
+2023,8,Canadian Grand Prix,pre_weekend,model,0.728,0.914,1.0,2,8,2.6,validation 2023-2024
+2023,8,Canadian Grand Prix,pre_weekend,elo,0.716,0.924,1.0,2,8,2.7,validation 2023-2024
+2023,9,Austrian Grand Prix,pre_weekend,model,0.82,0.959,1.0,2,9,2.7,validation 2023-2024
+2023,9,Austrian Grand Prix,pre_weekend,elo,0.782,0.935,1.0,2,9,3.0,validation 2023-2024
+2023,10,British Grand Prix,pre_weekend,model,0.573,0.882,1.0,2,8,4.3,validation 2023-2024
+2023,10,British Grand Prix,pre_weekend,elo,0.556,0.821,1.0,2,7,4.2,validation 2023-2024
+2023,11,Hungarian Grand Prix,pre_weekend,model,0.806,0.983,1.0,1,10,2.6,validation 2023-2024
+2023,11,Hungarian Grand Prix,pre_weekend,elo,0.708,0.924,1.0,2,9,3.3,validation 2023-2024
+2023,12,Belgian Grand Prix,pre_weekend,model,0.672,0.9,1.0,2,8,3.2,validation 2023-2024
+2023,12,Belgian Grand Prix,pre_weekend,elo,0.704,0.945,1.0,2,9,2.6,validation 2023-2024
+2023,13,Dutch Grand Prix,pre_weekend,model,0.574,0.84,1.0,1,7,3.5,validation 2023-2024
+2023,13,Dutch Grand Prix,pre_weekend,elo,0.553,0.841,1.0,1,7,3.8,validation 2023-2024
+2023,14,Italian Grand Prix,pre_weekend,model,0.74,0.932,1.0,2,8,3.158,validation 2023-2024
+2023,14,Italian Grand Prix,pre_weekend,elo,0.754,0.916,1.0,2,8,2.737,validation 2023-2024
+2023,15,Singapore Grand Prix,pre_weekend,model,0.54,0.887,0.0,1,8,4.632,validation 2023-2024
+2023,15,Singapore Grand Prix,pre_weekend,elo,0.511,0.839,0.0,1,7,4.632,validation 2023-2024
+2023,16,Japanese Grand Prix,pre_weekend,model,0.608,0.886,1.0,1,8,3.7,validation 2023-2024
+2023,16,Japanese Grand Prix,pre_weekend,elo,0.532,0.855,1.0,1,9,3.8,validation 2023-2024
+2023,17,Qatar Grand Prix,pre_weekend,model,0.568,0.892,1.0,2,7,3.474,validation 2023-2024
+2023,17,Qatar Grand Prix,pre_weekend,elo,0.537,0.869,1.0,1,8,3.579,validation 2023-2024
+2023,18,United States Grand Prix,pre_weekend,model,0.183,0.767,1.0,2,6,5.8,validation 2023-2024
+2023,18,United States Grand Prix,pre_weekend,elo,0.167,0.701,1.0,1,5,5.9,validation 2023-2024
+2023,19,Mexico City Grand Prix,pre_weekend,model,0.556,0.865,1.0,2,7,3.9,validation 2023-2024
+2023,19,Mexico City Grand Prix,pre_weekend,elo,0.526,0.837,1.0,2,8,3.5,validation 2023-2024
+2023,20,São Paulo Grand Prix,pre_weekend,model,0.704,0.937,1.0,2,8,3.158,validation 2023-2024
+2023,20,São Paulo Grand Prix,pre_weekend,elo,0.658,0.906,1.0,1,8,3.684,validation 2023-2024
+2023,21,Las Vegas Grand Prix,pre_weekend,model,0.579,0.854,1.0,1,9,3.8,validation 2023-2024
+2023,21,Las Vegas Grand Prix,pre_weekend,elo,0.719,0.917,1.0,2,9,2.9,validation 2023-2024
+2023,22,Abu Dhabi Grand Prix,pre_weekend,model,0.681,0.922,1.0,2,8,3.3,validation 2023-2024
+2023,22,Abu Dhabi Grand Prix,pre_weekend,elo,0.681,0.91,1.0,1,8,3.2,validation 2023-2024
+2024,1,Bahrain Grand Prix,pre_weekend,model,0.779,0.954,1.0,1,9,2.9,validation 2023-2024
+2024,1,Bahrain Grand Prix,pre_weekend,elo,0.774,0.966,1.0,2,9,2.8,validation 2023-2024
+2024,2,Saudi Arabian Grand Prix,pre_weekend,model,0.805,0.978,1.0,3,9,2.8,validation 2023-2024
+2024,2,Saudi Arabian Grand Prix,pre_weekend,elo,0.695,0.972,1.0,2,9,3.4,validation 2023-2024
+2024,3,Australian Grand Prix,pre_weekend,model,0.298,0.712,0.0,1,7,4.737,validation 2023-2024
+2024,3,Australian Grand Prix,pre_weekend,elo,0.123,0.674,0.0,0,7,5.474,validation 2023-2024
+2024,4,Japanese Grand Prix,pre_weekend,model,0.905,0.986,1.0,2,9,1.8,validation 2023-2024
+2024,4,Japanese Grand Prix,pre_weekend,elo,0.8,0.988,1.0,2,9,2.7,validation 2023-2024
+2024,5,Chinese Grand Prix,pre_weekend,model,0.892,0.974,1.0,2,9,2.2,validation 2023-2024
+2024,5,Chinese Grand Prix,pre_weekend,elo,0.835,0.971,1.0,2,9,2.6,validation 2023-2024
+2024,6,Miami Grand Prix,pre_weekend,model,0.758,0.938,0.0,2,8,2.9,validation 2023-2024
+2024,6,Miami Grand Prix,pre_weekend,elo,0.797,0.931,0.0,2,8,2.7,validation 2023-2024
+2024,7,Emilia Romagna Grand Prix,pre_weekend,model,0.788,0.952,1.0,2,9,2.5,validation 2023-2024
+2024,7,Emilia Romagna Grand Prix,pre_weekend,elo,0.708,0.936,1.0,2,9,3.3,validation 2023-2024
+2024,8,Monaco Grand Prix,pre_weekend,model,0.568,0.869,0.0,1,7,4.5,validation 2023-2024
+2024,8,Monaco Grand Prix,pre_weekend,elo,0.626,0.829,0.0,1,7,3.7,validation 2023-2024
+2024,9,Canadian Grand Prix,pre_weekend,model,0.377,0.763,0.0,2,6,4.8,validation 2023-2024
+2024,9,Canadian Grand Prix,pre_weekend,elo,0.34,0.769,1.0,1,7,4.8,validation 2023-2024
+2024,10,Spanish Grand Prix,pre_weekend,model,0.845,0.961,1.0,2,8,2.6,validation 2023-2024
+2024,10,Spanish Grand Prix,pre_weekend,elo,0.827,0.944,1.0,1,8,2.9,validation 2023-2024
+2024,11,Austrian Grand Prix,pre_weekend,model,0.423,0.754,0.0,0,6,4.5,validation 2023-2024
+2024,11,Austrian Grand Prix,pre_weekend,elo,0.49,0.801,0.0,0,6,4.4,validation 2023-2024
+2024,12,British Grand Prix,pre_weekend,model,0.414,0.845,0.0,2,7,4.526,validation 2023-2024
+2024,12,British Grand Prix,pre_weekend,elo,0.33,0.762,0.0,1,6,4.947,validation 2023-2024
+2024,13,Hungarian Grand Prix,pre_weekend,model,0.877,0.972,0.0,2,9,2.2,validation 2023-2024
+2024,13,Hungarian Grand Prix,pre_weekend,elo,0.782,0.933,0.0,0,9,3.0,validation 2023-2024
+2024,14,Belgian Grand Prix,pre_weekend,model,0.678,0.906,0.0,1,8,3.3,validation 2023-2024
+2024,14,Belgian Grand Prix,pre_weekend,elo,0.758,0.903,0.0,1,8,2.9,validation 2023-2024
+2024,15,Dutch Grand Prix,pre_weekend,model,0.856,0.974,1.0,2,9,2.4,validation 2023-2024
+2024,15,Dutch Grand Prix,pre_weekend,elo,0.908,0.963,0.0,2,9,2.1,validation 2023-2024
+2024,16,Italian Grand Prix,pre_weekend,model,0.716,0.911,0.0,1,8,3.4,validation 2023-2024
+2024,16,Italian Grand Prix,pre_weekend,elo,0.714,0.907,0.0,1,8,3.5,validation 2023-2024
+2024,17,Azerbaijan Grand Prix,pre_weekend,model,0.463,0.834,0.0,1,7,4.9,validation 2023-2024
+2024,17,Azerbaijan Grand Prix,pre_weekend,elo,0.356,0.797,0.0,1,7,5.1,validation 2023-2024
+2024,18,Singapore Grand Prix,pre_weekend,model,0.78,0.978,1.0,3,9,2.8,validation 2023-2024
+2024,18,Singapore Grand Prix,pre_weekend,elo,0.806,0.957,0.0,2,9,3.3,validation 2023-2024
+2024,19,United States Grand Prix,pre_weekend,model,0.635,0.897,0.0,1,8,3.3,validation 2023-2024
+2024,19,United States Grand Prix,pre_weekend,elo,0.614,0.871,0.0,2,7,3.7,validation 2023-2024
+2024,20,Mexico City Grand Prix,pre_weekend,model,0.672,0.899,0.0,2,8,3.9,validation 2023-2024
+2024,20,Mexico City Grand Prix,pre_weekend,elo,0.618,0.871,0.0,2,7,4.0,validation 2023-2024
+2024,21,São Paulo Grand Prix,pre_weekend,model,0.214,0.766,0.0,1,6,5.222,validation 2023-2024
+2024,21,São Paulo Grand Prix,pre_weekend,elo,0.342,0.823,1.0,1,6,5.0,validation 2023-2024
+2024,22,Las Vegas Grand Prix,pre_weekend,model,0.747,0.927,0.0,0,9,3.5,validation 2023-2024
+2024,22,Las Vegas Grand Prix,pre_weekend,elo,0.665,0.908,0.0,0,8,4.0,validation 2023-2024
+2024,23,Qatar Grand Prix,pre_weekend,model,0.612,0.802,0.0,0,7,4.1,validation 2023-2024
+2024,23,Qatar Grand Prix,pre_weekend,elo,0.471,0.92,1.0,2,8,4.8,validation 2023-2024
+2024,24,Abu Dhabi Grand Prix,pre_weekend,model,0.759,0.917,0.0,2,9,2.9,validation 2023-2024
+2024,24,Abu Dhabi Grand Prix,pre_weekend,elo,0.675,0.871,0.0,2,8,3.7,validation 2023-2024
+2025,1,Australian Grand Prix,pre_weekend,model,0.511,0.825,0.0,1,7,4.8,test 2025-2026
+2025,1,Australian Grand Prix,pre_weekend,elo,0.346,0.822,0.0,1,7,5.6,test 2025-2026
+2025,2,Chinese Grand Prix,pre_weekend,model,0.269,0.784,0.0,3,5,5.3,test 2025-2026
+2025,2,Chinese Grand Prix,pre_weekend,elo,0.239,0.738,0.0,1,6,5.6,test 2025-2026
+2025,3,Japanese Grand Prix,pre_weekend,model,0.823,0.951,0.0,2,7,2.7,test 2025-2026
+2025,3,Japanese Grand Prix,pre_weekend,elo,0.802,0.956,1.0,2,7,2.7,test 2025-2026
+2025,4,Bahrain Grand Prix,pre_weekend,model,0.749,0.921,0.0,2,7,3.3,test 2025-2026
+2025,4,Bahrain Grand Prix,pre_weekend,elo,0.746,0.872,0.0,1,7,3.2,test 2025-2026
+2025,5,Saudi Arabian Grand Prix,pre_weekend,model,0.713,0.875,0.0,1,7,3.4,test 2025-2026
+2025,5,Saudi Arabian Grand Prix,pre_weekend,elo,0.731,0.937,0.0,2,8,3.2,test 2025-2026
+2025,6,Miami Grand Prix,pre_weekend,model,0.859,0.956,1.0,2,9,2.3,test 2025-2026
+2025,6,Miami Grand Prix,pre_weekend,elo,0.756,0.922,0.0,1,9,3.3,test 2025-2026
+2025,7,Emilia Romagna Grand Prix,pre_weekend,model,0.779,0.936,0.0,3,9,2.8,test 2025-2026
+2025,7,Emilia Romagna Grand Prix,pre_weekend,elo,0.732,0.924,1.0,2,8,3.1,test 2025-2026
+2025,8,Monaco Grand Prix,pre_weekend,model,0.456,0.869,0.0,2,7,4.9,test 2025-2026
+2025,8,Monaco Grand Prix,pre_weekend,elo,0.531,0.831,0.0,2,6,4.5,test 2025-2026
+2025,9,Spanish Grand Prix,pre_weekend,model,0.547,0.86,0.0,3,7,4.105,test 2025-2026
+2025,9,Spanish Grand Prix,pre_weekend,elo,0.409,0.816,0.0,2,7,4.632,test 2025-2026
+2025,10,Canadian Grand Prix,pre_weekend,model,0.424,0.731,0.0,0,7,4.8,test 2025-2026
+2025,10,Canadian Grand Prix,pre_weekend,elo,0.496,0.867,0.0,1,8,4.2,test 2025-2026
+2025,11,Austrian Grand Prix,pre_weekend,model,0.233,0.773,0.0,2,6,5.053,test 2025-2026
+2025,11,Austrian Grand Prix,pre_weekend,elo,0.204,0.699,0.0,2,6,5.053,test 2025-2026
+2025,12,British Grand Prix,pre_weekend,model,0.526,0.85,0.0,2,7,4.105,test 2025-2026
+2025,12,British Grand Prix,pre_weekend,elo,0.321,0.803,0.0,1,6,4.947,test 2025-2026
+2025,13,Belgian Grand Prix,pre_weekend,model,0.617,0.915,0.0,3,7,3.7,test 2025-2026
+2025,13,Belgian Grand Prix,pre_weekend,elo,0.505,0.858,0.0,2,6,4.8,test 2025-2026
+2025,14,Hungarian Grand Prix,pre_weekend,model,0.543,0.885,0.0,2,7,4.3,test 2025-2026
+2025,14,Hungarian Grand Prix,pre_weekend,elo,0.421,0.875,1.0,2,7,5.0,test 2025-2026
+2025,15,Dutch Grand Prix,pre_weekend,model,0.03,0.622,0.0,2,6,6.1,test 2025-2026
+2025,15,Dutch Grand Prix,pre_weekend,elo,0.014,0.583,0.0,2,5,6.3,test 2025-2026
+2025,16,Italian Grand Prix,pre_weekend,model,0.761,0.93,0.0,3,8,2.632,test 2025-2026
+2025,16,Italian Grand Prix,pre_weekend,elo,0.751,0.922,0.0,3,7,2.526,test 2025-2026
+2025,17,Azerbaijan Grand Prix,pre_weekend,model,0.466,0.79,1.0,1,7,4.5,test 2025-2026
+2025,17,Azerbaijan Grand Prix,pre_weekend,elo,0.562,0.817,0.0,1,8,4.0,test 2025-2026
+2025,18,Singapore Grand Prix,pre_weekend,model,0.86,0.966,0.0,2,9,2.7,test 2025-2026
+2025,18,Singapore Grand Prix,pre_weekend,elo,0.866,0.964,0.0,2,9,2.5,test 2025-2026
+2025,19,United States Grand Prix,pre_weekend,model,0.707,0.924,1.0,2,8,3.5,test 2025-2026
+2025,19,United States Grand Prix,pre_weekend,elo,0.741,0.924,0.0,2,8,2.8,test 2025-2026
+2025,20,Mexico City Grand Prix,pre_weekend,model,0.663,0.886,0.0,2,7,3.9,test 2025-2026
+2025,20,Mexico City Grand Prix,pre_weekend,elo,0.645,0.898,1.0,2,7,3.8,test 2025-2026
+2025,21,São Paulo Grand Prix,pre_weekend,model,0.444,0.817,1.0,2,6,4.7,test 2025-2026
+2025,21,São Paulo Grand Prix,pre_weekend,elo,0.367,0.789,1.0,2,5,5.1,test 2025-2026
+2025,22,Las Vegas Grand Prix,pre_weekend,model,0.34,0.699,0.0,2,7,4.3,test 2025-2026
+2025,22,Las Vegas Grand Prix,pre_weekend,elo,0.331,0.675,0.0,1,6,4.5,test 2025-2026
+2025,23,Qatar Grand Prix,pre_weekend,model,0.717,0.924,1.0,1,8,3.5,test 2025-2026
+2025,23,Qatar Grand Prix,pre_weekend,elo,0.773,0.956,0.0,2,9,3.3,test 2025-2026
+2025,24,Abu Dhabi Grand Prix,pre_weekend,model,0.583,0.925,1.0,3,7,4.1,test 2025-2026
+2025,24,Abu Dhabi Grand Prix,pre_weekend,elo,0.681,0.918,0.0,3,7,3.6,test 2025-2026
+2026,1,Australian Grand Prix,pre_weekend,model,0.29,0.769,0.0,1,6,5.8,test 2025-2026
+2026,1,Australian Grand Prix,pre_weekend,elo,0.481,0.799,0.0,1,6,5.1,test 2025-2026
+2026,2,Chinese Grand Prix,pre_weekend,model,0.498,0.864,0.0,1,8,3.889,test 2025-2026
+2026,2,Chinese Grand Prix,pre_weekend,elo,0.373,0.755,0.0,1,7,4.0,test 2025-2026
+2026,3,Japanese Grand Prix,pre_weekend,model,0.747,0.92,0.0,2,8,3.636,test 2025-2026
+2026,3,Japanese Grand Prix,pre_weekend,elo,0.579,0.853,0.0,1,7,4.636,test 2025-2026
+2026,4,Miami Grand Prix,pre_weekend,model,0.615,0.868,0.0,2,7,4.182,test 2025-2026
+2026,4,Miami Grand Prix,pre_weekend,elo,0.624,0.892,0.0,1,8,4.0,test 2025-2026
+2026,5,Canadian Grand Prix,pre_weekend,model,0.455,0.811,1.0,1,7,4.857,test 2025-2026
+2026,5,Canadian Grand Prix,pre_weekend,elo,0.23,0.757,0.0,1,7,5.905,test 2025-2026
+2026,6,Monaco Grand Prix,pre_weekend,model,0.19,0.684,1.0,1,5,6.364,test 2025-2026
+2026,6,Monaco Grand Prix,pre_weekend,elo,0.063,0.464,0.0,0,4,7.0,test 2025-2026
+2026,7,Barcelona Grand Prix,pre_weekend,model,0.619,0.757,0.0,0,8,4.0,test 2025-2026
+2026,7,Barcelona Grand Prix,pre_weekend,elo,0.604,0.837,0.0,1,6,4.545,test 2025-2026
+2026,8,Austrian Grand Prix,pre_weekend,model,0.813,0.9,0.0,1,8,3.0,test 2025-2026
+2026,8,Austrian Grand Prix,pre_weekend,elo,0.809,0.927,0.0,2,9,3.182,test 2025-2026
+2026,9,British Grand Prix,pre_weekend,model,0.516,0.762,0.0,2,7,4.636,test 2025-2026
+2026,9,British Grand Prix,pre_weekend,elo,0.418,0.689,0.0,1,6,5.636,test 2025-2026
+2026,10,Belgian Grand Prix,pre_weekend,model,0.665,0.845,0.0,1,7,3.182,test 2025-2026
+2026,10,Belgian Grand Prix,pre_weekend,elo,0.65,0.861,0.0,1,8,3.636,test 2025-2026
+2026,11,Hungarian Grand Prix,pre_weekend,model,0.794,0.917,0.0,1,9,2.909,test 2025-2026
+2026,11,Hungarian Grand Prix,pre_weekend,elo,0.722,0.922,0.0,2,9,3.455,test 2025-2026
+2026,12,Dutch Grand Prix,pre_weekend,model,0.615,0.76,0.0,2,8,3.636,test 2025-2026
+2026,12,Dutch Grand Prix,pre_weekend,elo,0.615,0.765,0.0,2,8,3.364,test 2025-2026
+2026,13,Italian Grand Prix,pre_weekend,model,0.689,0.901,1.0,2,8,3.273,test 2025-2026
+2026,13,Italian Grand Prix,pre_weekend,elo,0.665,0.864,0.0,2,7,3.545,test 2025-2026
+2026,14,Spanish Grand Prix,pre_weekend,model,0.713,0.906,1.0,3,8,3.0,test 2025-2026
+2026,14,Spanish Grand Prix,pre_weekend,elo,0.71,0.905,0.0,2,9,3.091,test 2025-2026
+2026,15,Azerbaijan Grand Prix,pre_weekend,model,0.552,0.795,0.0,1,6,4.545,test 2025-2026
+2026,15,Azerbaijan Grand Prix,pre_weekend,elo,0.636,0.881,0.0,2,7,3.818,test 2025-2026
+2026,16,Bahrain Grand Prix in Malaysia,pre_weekend,model,0.6,0.829,0.0,2,8,4.182,test 2025-2026
+2026,16,Bahrain Grand Prix in Malaysia,pre_weekend,elo,0.647,0.863,1.0,1,9,3.364,test 2025-2026
+2026,17,Singapore Grand Prix,pre_weekend,model,0.781,0.945,1.0,2,8,3.182,test 2025-2026
+2026,17,Singapore Grand Prix,pre_weekend,elo,0.819,0.945,1.0,2,9,2.909,test 2025-2026
+2026,18,United States Grand Prix,pre_weekend,model,0.86,0.985,0.0,3,10,2.545,test 2025-2026
+2026,18,United States Grand Prix,pre_weekend,elo,0.864,0.954,0.0,2,9,2.364,test 2025-2026
+2026,19,Mexico City Grand Prix,pre_weekend,model,0.717,0.935,0.0,2,8,3.727,test 2025-2026
+2026,19,Mexico City Grand Prix,pre_weekend,elo,0.778,0.934,1.0,1,8,3.545,test 2025-2026
+2026,20,Brazilian Grand Prix,pre_weekend,model,0.887,0.95,0.0,1,9,2.286,test 2025-2026
+2026,20,Brazilian Grand Prix,pre_weekend,elo,0.857,0.956,0.0,1,9,2.667,test 2025-2026
+2026,21,Las Vegas Grand Prix,pre_weekend,model,0.696,0.864,1.0,2,7,3.905,test 2025-2026
+2026,21,Las Vegas Grand Prix,pre_weekend,elo,0.643,0.836,1.0,1,7,4.095,test 2025-2026
+2026,22,Qatar Grand Prix,pre_weekend,model,0.771,0.921,0.0,1,9,3.091,test 2025-2026
+2026,22,Qatar Grand Prix,pre_weekend,elo,0.839,0.919,0.0,1,9,2.545,test 2025-2026
+2026,23,Abu Dhabi Grand Prix,pre_weekend,model,0.851,0.979,1.0,2,9,2.182,test 2025-2026
+2026,23,Abu Dhabi Grand Prix,pre_weekend,elo,0.805,0.926,1.0,1,8,2.909,test 2025-2026
+2023,1,Bahrain Grand Prix,post_practice,model,0.367,0.796,1.0,2,7,4.6,validation 2023-2024
+2023,1,Bahrain Grand Prix,post_practice,elo,0.307,0.755,1.0,1,6,5.1,validation 2023-2024
+2023,2,Saudi Arabian Grand Prix,post_practice,model,0.632,0.952,0.0,2,9,3.9,validation 2023-2024
+2023,2,Saudi Arabian Grand Prix,post_practice,elo,0.647,0.941,0.0,1,9,3.9,validation 2023-2024
+2023,3,Australian Grand Prix,post_practice,model,0.412,0.809,1.0,1,6,4.7,validation 2023-2024
+2023,3,Australian Grand Prix,post_practice,elo,0.356,0.795,1.0,2,5,5.0,validation 2023-2024
+2023,4,Azerbaijan Grand Prix,post_practice,model,0.82,0.985,0.0,3,9,2.7,validation 2023-2024
+2023,4,Azerbaijan Grand Prix,post_practice,elo,0.725,0.931,0.0,2,8,3.6,validation 2023-2024
+2023,5,Miami Grand Prix,post_practice,model,0.74,0.937,1.0,2,8,3.1,validation 2023-2024
+2023,5,Miami Grand Prix,post_practice,elo,0.753,0.955,1.0,2,9,3.0,validation 2023-2024
+2023,6,Monaco Grand Prix,post_practice,model,0.608,0.87,1.0,1,8,4.0,validation 2023-2024
+2023,6,Monaco Grand Prix,post_practice,elo,0.713,0.93,1.0,1,9,3.1,validation 2023-2024
+2023,7,Spanish Grand Prix,post_practice,model,0.773,0.942,1.0,3,8,2.5,validation 2023-2024
+2023,7,Spanish Grand Prix,post_practice,elo,0.826,0.979,1.0,2,9,2.3,validation 2023-2024
+2023,8,Canadian Grand Prix,post_practice,model,0.761,0.924,1.0,1,8,2.6,validation 2023-2024
+2023,8,Canadian Grand Prix,post_practice,elo,0.716,0.924,1.0,2,8,2.7,validation 2023-2024
+2023,9,Austrian Grand Prix,post_practice,model,0.809,0.961,1.0,2,9,2.8,validation 2023-2024
+2023,9,Austrian Grand Prix,post_practice,elo,0.782,0.935,1.0,2,9,3.0,validation 2023-2024
+2023,10,British Grand Prix,post_practice,model,0.642,0.917,1.0,1,9,3.8,validation 2023-2024
+2023,10,British Grand Prix,post_practice,elo,0.556,0.821,1.0,2,7,4.2,validation 2023-2024
+2023,11,Hungarian Grand Prix,post_practice,model,0.714,0.916,1.0,2,9,3.3,validation 2023-2024
+2023,11,Hungarian Grand Prix,post_practice,elo,0.708,0.924,1.0,2,9,3.3,validation 2023-2024
+2023,12,Belgian Grand Prix,post_practice,model,0.544,0.829,0.0,1,8,3.7,validation 2023-2024
+2023,12,Belgian Grand Prix,post_practice,elo,0.704,0.945,1.0,2,9,2.6,validation 2023-2024
+2023,13,Dutch Grand Prix,post_practice,model,0.567,0.867,1.0,1,7,3.9,validation 2023-2024
+2023,13,Dutch Grand Prix,post_practice,elo,0.553,0.841,1.0,1,7,3.8,validation 2023-2024
+2023,14,Italian Grand Prix,post_practice,model,0.732,0.947,1.0,1,8,3.368,validation 2023-2024
+2023,14,Italian Grand Prix,post_practice,elo,0.754,0.916,1.0,2,8,2.737,validation 2023-2024
+2023,15,Singapore Grand Prix,post_practice,model,0.468,0.829,0.0,1,7,5.053,validation 2023-2024
+2023,15,Singapore Grand Prix,post_practice,elo,0.511,0.839,0.0,1,7,4.632,validation 2023-2024
+2023,16,Japanese Grand Prix,post_practice,model,0.737,0.916,1.0,2,8,3.2,validation 2023-2024
+2023,16,Japanese Grand Prix,post_practice,elo,0.532,0.855,1.0,1,9,3.8,validation 2023-2024
+2023,17,Qatar Grand Prix,post_practice,model,0.579,0.901,1.0,2,7,3.579,validation 2023-2024
+2023,17,Qatar Grand Prix,post_practice,elo,0.537,0.869,1.0,1,8,3.579,validation 2023-2024
+2023,18,United States Grand Prix,post_practice,model,0.186,0.758,0.0,2,6,5.9,validation 2023-2024
+2023,18,United States Grand Prix,post_practice,elo,0.167,0.701,1.0,1,5,5.9,validation 2023-2024
+2023,19,Mexico City Grand Prix,post_practice,model,0.583,0.87,1.0,1,7,4.0,validation 2023-2024
+2023,19,Mexico City Grand Prix,post_practice,elo,0.526,0.837,1.0,2,8,3.5,validation 2023-2024
+2023,20,São Paulo Grand Prix,post_practice,model,0.672,0.923,1.0,2,8,3.579,validation 2023-2024
+2023,20,São Paulo Grand Prix,post_practice,elo,0.658,0.906,1.0,1,8,3.684,validation 2023-2024
+2023,21,Las Vegas Grand Prix,post_practice,model,0.657,0.897,1.0,2,9,3.0,validation 2023-2024
+2023,21,Las Vegas Grand Prix,post_practice,elo,0.719,0.917,1.0,2,9,2.9,validation 2023-2024
+2023,22,Abu Dhabi Grand Prix,post_practice,model,0.839,0.94,1.0,2,8,2.4,validation 2023-2024
+2023,22,Abu Dhabi Grand Prix,post_practice,elo,0.681,0.91,1.0,1,8,3.2,validation 2023-2024
+2024,1,Bahrain Grand Prix,post_practice,model,0.803,0.982,1.0,1,10,2.6,validation 2023-2024
+2024,1,Bahrain Grand Prix,post_practice,elo,0.774,0.966,1.0,2,9,2.8,validation 2023-2024
+2024,2,Saudi Arabian Grand Prix,post_practice,model,0.774,0.956,1.0,3,9,2.9,validation 2023-2024
+2024,2,Saudi Arabian Grand Prix,post_practice,elo,0.695,0.972,1.0,2,9,3.4,validation 2023-2024
+2024,3,Australian Grand Prix,post_practice,model,0.365,0.721,0.0,1,7,4.632,validation 2023-2024
+2024,3,Australian Grand Prix,post_practice,elo,0.123,0.674,0.0,0,7,5.474,validation 2023-2024
+2024,4,Japanese Grand Prix,post_practice,model,0.854,0.978,1.0,1,9,2.6,validation 2023-2024
+2024,4,Japanese Grand Prix,post_practice,elo,0.8,0.988,1.0,2,9,2.7,validation 2023-2024
+2024,5,Chinese Grand Prix,post_practice,model,0.845,0.971,1.0,2,9,2.7,validation 2023-2024
+2024,5,Chinese Grand Prix,post_practice,elo,0.835,0.971,1.0,2,9,2.6,validation 2023-2024
+2024,6,Miami Grand Prix,post_practice,model,0.704,0.926,0.0,2,8,3.2,validation 2023-2024
+2024,6,Miami Grand Prix,post_practice,elo,0.797,0.931,0.0,2,8,2.7,validation 2023-2024
+2024,7,Emilia Romagna Grand Prix,post_practice,model,0.832,0.954,1.0,2,9,2.3,validation 2023-2024
+2024,7,Emilia Romagna Grand Prix,post_practice,elo,0.708,0.936,1.0,2,9,3.3,validation 2023-2024
+2024,8,Monaco Grand Prix,post_practice,model,0.547,0.86,0.0,1,7,4.5,validation 2023-2024
+2024,8,Monaco Grand Prix,post_practice,elo,0.626,0.829,0.0,1,7,3.7,validation 2023-2024
+2024,9,Canadian Grand Prix,post_practice,model,0.386,0.714,0.0,2,7,4.7,validation 2023-2024
+2024,9,Canadian Grand Prix,post_practice,elo,0.34,0.769,1.0,1,7,4.8,validation 2023-2024
+2024,10,Spanish Grand Prix,post_practice,model,0.895,0.989,1.0,2,10,2.0,validation 2023-2024
+2024,10,Spanish Grand Prix,post_practice,elo,0.827,0.944,1.0,1,8,2.9,validation 2023-2024
+2024,11,Austrian Grand Prix,post_practice,model,0.444,0.764,0.0,1,6,4.4,validation 2023-2024
+2024,11,Austrian Grand Prix,post_practice,elo,0.49,0.801,0.0,0,6,4.4,validation 2023-2024
+2024,12,British Grand Prix,post_practice,model,0.477,0.847,0.0,2,7,4.211,validation 2023-2024
+2024,12,British Grand Prix,post_practice,elo,0.33,0.762,0.0,1,6,4.947,validation 2023-2024
+2024,13,Hungarian Grand Prix,post_practice,model,0.889,0.964,0.0,2,8,2.4,validation 2023-2024
+2024,13,Hungarian Grand Prix,post_practice,elo,0.782,0.933,0.0,0,9,3.0,validation 2023-2024
+2024,14,Belgian Grand Prix,post_practice,model,0.737,0.91,0.0,1,8,2.9,validation 2023-2024
+2024,14,Belgian Grand Prix,post_practice,elo,0.758,0.903,0.0,1,8,2.9,validation 2023-2024
+2024,15,Dutch Grand Prix,post_practice,model,0.829,0.961,1.0,2,9,2.6,validation 2023-2024
+2024,15,Dutch Grand Prix,post_practice,elo,0.908,0.963,0.0,2,9,2.1,validation 2023-2024
+2024,16,Italian Grand Prix,post_practice,model,0.753,0.907,0.0,1,8,3.2,validation 2023-2024
+2024,16,Italian Grand Prix,post_practice,elo,0.714,0.907,0.0,1,8,3.5,validation 2023-2024
+2024,17,Azerbaijan Grand Prix,post_practice,model,0.412,0.818,0.0,1,7,5.1,validation 2023-2024
+2024,17,Azerbaijan Grand Prix,post_practice,elo,0.356,0.797,0.0,1,7,5.1,validation 2023-2024
+2024,18,Singapore Grand Prix,post_practice,model,0.851,0.996,1.0,3,10,2.4,validation 2023-2024
+2024,18,Singapore Grand Prix,post_practice,elo,0.806,0.957,0.0,2,9,3.3,validation 2023-2024
+2024,19,United States Grand Prix,post_practice,model,0.653,0.874,0.0,2,7,3.3,validation 2023-2024
+2024,19,United States Grand Prix,post_practice,elo,0.614,0.871,0.0,2,7,3.7,validation 2023-2024
+2024,20,Mexico City Grand Prix,post_practice,model,0.588,0.871,0.0,3,7,4.4,validation 2023-2024
+2024,20,Mexico City Grand Prix,post_practice,elo,0.618,0.871,0.0,2,7,4.0,validation 2023-2024
+2024,21,São Paulo Grand Prix,post_practice,model,0.245,0.793,0.0,1,6,5.333,validation 2023-2024
+2024,21,São Paulo Grand Prix,post_practice,elo,0.342,0.823,1.0,1,6,5.0,validation 2023-2024
+2024,22,Las Vegas Grand Prix,post_practice,model,0.731,0.884,0.0,0,8,3.6,validation 2023-2024
+2024,22,Las Vegas Grand Prix,post_practice,elo,0.665,0.908,0.0,0,8,4.0,validation 2023-2024
+2024,23,Qatar Grand Prix,post_practice,model,0.623,0.898,0.0,2,7,3.9,validation 2023-2024
+2024,23,Qatar Grand Prix,post_practice,elo,0.471,0.92,1.0,2,8,4.8,validation 2023-2024
+2024,24,Abu Dhabi Grand Prix,post_practice,model,0.707,0.903,0.0,2,9,3.5,validation 2023-2024
+2024,24,Abu Dhabi Grand Prix,post_practice,elo,0.675,0.871,0.0,2,8,3.7,validation 2023-2024
+2025,1,Australian Grand Prix,post_practice,model,0.427,0.803,0.0,2,7,5.3,test 2025-2026
+2025,1,Australian Grand Prix,post_practice,elo,0.346,0.822,0.0,1,7,5.6,test 2025-2026
+2025,2,Chinese Grand Prix,post_practice,model,0.23,0.792,0.0,3,6,5.5,test 2025-2026
+2025,2,Chinese Grand Prix,post_practice,elo,0.239,0.738,0.0,1,6,5.6,test 2025-2026
+2025,3,Japanese Grand Prix,post_practice,model,0.871,0.966,0.0,2,8,2.3,test 2025-2026
+2025,3,Japanese Grand Prix,post_practice,elo,0.802,0.956,1.0,2,7,2.7,test 2025-2026
+2025,4,Bahrain Grand Prix,post_practice,model,0.723,0.891,0.0,2,7,3.0,test 2025-2026
+2025,4,Bahrain Grand Prix,post_practice,elo,0.746,0.872,0.0,1,7,3.2,test 2025-2026
+2025,5,Saudi Arabian Grand Prix,post_practice,model,0.767,0.899,0.0,2,8,2.6,test 2025-2026
+2025,5,Saudi Arabian Grand Prix,post_practice,elo,0.731,0.937,0.0,2,8,3.2,test 2025-2026
+2025,6,Miami Grand Prix,post_practice,model,0.92,0.993,1.0,2,10,1.7,test 2025-2026
+2025,6,Miami Grand Prix,post_practice,elo,0.756,0.922,0.0,1,9,3.3,test 2025-2026
+2025,7,Emilia Romagna Grand Prix,post_practice,model,0.737,0.938,0.0,3,9,3.0,test 2025-2026
+2025,7,Emilia Romagna Grand Prix,post_practice,elo,0.732,0.924,1.0,2,8,3.1,test 2025-2026
+2025,8,Monaco Grand Prix,post_practice,model,0.519,0.871,0.0,2,7,4.6,test 2025-2026
+2025,8,Monaco Grand Prix,post_practice,elo,0.531,0.831,0.0,2,6,4.5,test 2025-2026
+2025,9,Spanish Grand Prix,post_practice,model,0.516,0.834,0.0,2,6,4.316,test 2025-2026
+2025,9,Spanish Grand Prix,post_practice,elo,0.409,0.816,0.0,2,7,4.632,test 2025-2026
+2025,10,Canadian Grand Prix,post_practice,model,0.4,0.716,0.0,1,7,4.7,test 2025-2026
+2025,10,Canadian Grand Prix,post_practice,elo,0.496,0.867,0.0,1,8,4.2,test 2025-2026
+2025,11,Austrian Grand Prix,post_practice,model,0.347,0.793,0.0,2,6,4.526,test 2025-2026
+2025,11,Austrian Grand Prix,post_practice,elo,0.204,0.699,0.0,2,6,5.053,test 2025-2026
+2025,12,British Grand Prix,post_practice,model,0.463,0.838,1.0,1,7,4.0,test 2025-2026
+2025,12,British Grand Prix,post_practice,elo,0.321,0.803,0.0,1,6,4.947,test 2025-2026
+2025,13,Belgian Grand Prix,post_practice,model,0.591,0.894,0.0,2,7,3.8,test 2025-2026
+2025,13,Belgian Grand Prix,post_practice,elo,0.505,0.858,0.0,2,6,4.8,test 2025-2026
+2025,14,Hungarian Grand Prix,post_practice,model,0.495,0.88,1.0,2,7,4.3,test 2025-2026
+2025,14,Hungarian Grand Prix,post_practice,elo,0.421,0.875,1.0,2,7,5.0,test 2025-2026
+2025,15,Dutch Grand Prix,post_practice,model,0.147,0.624,0.0,2,6,5.8,test 2025-2026
+2025,15,Dutch Grand Prix,post_practice,elo,0.014,0.583,0.0,2,5,6.3,test 2025-2026
+2025,16,Italian Grand Prix,post_practice,model,0.914,0.97,0.0,3,8,1.789,test 2025-2026
+2025,16,Italian Grand Prix,post_practice,elo,0.751,0.922,0.0,3,7,2.526,test 2025-2026
+2025,17,Azerbaijan Grand Prix,post_practice,model,0.519,0.813,1.0,1,8,4.1,test 2025-2026
+2025,17,Azerbaijan Grand Prix,post_practice,elo,0.562,0.817,0.0,1,8,4.0,test 2025-2026
+2025,18,Singapore Grand Prix,post_practice,model,0.932,0.964,0.0,2,8,1.8,test 2025-2026
+2025,18,Singapore Grand Prix,post_practice,elo,0.866,0.964,0.0,2,9,2.5,test 2025-2026
+2025,19,United States Grand Prix,post_practice,model,0.689,0.875,0.0,2,7,3.7,test 2025-2026
+2025,19,United States Grand Prix,post_practice,elo,0.741,0.924,0.0,2,8,2.8,test 2025-2026
+2025,20,Mexico City Grand Prix,post_practice,model,0.589,0.886,0.0,2,7,4.3,test 2025-2026
+2025,20,Mexico City Grand Prix,post_practice,elo,0.645,0.898,1.0,2,7,3.8,test 2025-2026
+2025,21,São Paulo Grand Prix,post_practice,model,0.534,0.855,0.0,2,7,4.2,test 2025-2026
+2025,21,São Paulo Grand Prix,post_practice,elo,0.367,0.789,1.0,2,5,5.1,test 2025-2026
+2025,22,Las Vegas Grand Prix,post_practice,model,0.417,0.793,1.0,2,6,4.2,test 2025-2026
+2025,22,Las Vegas Grand Prix,post_practice,elo,0.331,0.675,0.0,1,6,4.5,test 2025-2026
+2025,23,Qatar Grand Prix,post_practice,model,0.633,0.903,0.0,2,7,4.0,test 2025-2026
+2025,23,Qatar Grand Prix,post_practice,elo,0.773,0.956,0.0,2,9,3.3,test 2025-2026
+2025,24,Abu Dhabi Grand Prix,post_practice,model,0.707,0.925,1.0,2,7,3.3,test 2025-2026
+2025,24,Abu Dhabi Grand Prix,post_practice,elo,0.681,0.918,0.0,3,7,3.6,test 2025-2026
+2026,1,Australian Grand Prix,post_practice,model,0.441,0.811,0.0,1,6,5.1,test 2025-2026
+2026,1,Australian Grand Prix,post_practice,elo,0.481,0.799,0.0,1,6,5.1,test 2025-2026
+2026,2,Chinese Grand Prix,post_practice,model,0.608,0.896,0.0,2,7,3.556,test 2025-2026
+2026,2,Chinese Grand Prix,post_practice,elo,0.373,0.755,0.0,1,7,4.0,test 2025-2026
+2026,3,Japanese Grand Prix,post_practice,model,0.765,0.919,0.0,2,8,3.0,test 2025-2026
+2026,3,Japanese Grand Prix,post_practice,elo,0.579,0.853,0.0,1,7,4.636,test 2025-2026
+2026,4,Miami Grand Prix,post_practice,model,0.617,0.835,0.0,1,7,4.364,test 2025-2026
+2026,4,Miami Grand Prix,post_practice,elo,0.624,0.892,0.0,1,8,4.0,test 2025-2026
+2026,5,Canadian Grand Prix,post_practice,model,0.439,0.792,1.0,1,7,4.952,test 2025-2026
+2026,5,Canadian Grand Prix,post_practice,elo,0.23,0.757,0.0,1,7,5.905,test 2025-2026
+2026,6,Monaco Grand Prix,post_practice,model,0.248,0.72,1.0,2,4,6.182,test 2025-2026
+2026,6,Monaco Grand Prix,post_practice,elo,0.063,0.464,0.0,0,4,7.0,test 2025-2026
+2026,7,Barcelona Grand Prix,post_practice,model,0.657,0.761,0.0,0,8,3.727,test 2025-2026
+2026,7,Barcelona Grand Prix,post_practice,elo,0.604,0.837,0.0,1,6,4.545,test 2025-2026
+2026,8,Austrian Grand Prix,post_practice,model,0.896,0.951,0.0,2,9,2.455,test 2025-2026
+2026,8,Austrian Grand Prix,post_practice,elo,0.809,0.927,0.0,2,9,3.182,test 2025-2026
+2026,9,British Grand Prix,post_practice,model,0.56,0.761,0.0,2,7,4.091,test 2025-2026
+2026,9,British Grand Prix,post_practice,elo,0.418,0.689,0.0,1,6,5.636,test 2025-2026
+2026,10,Belgian Grand Prix,post_practice,model,0.682,0.751,0.0,1,7,2.727,test 2025-2026
+2026,10,Belgian Grand Prix,post_practice,elo,0.65,0.861,0.0,1,8,3.636,test 2025-2026
+2026,11,Hungarian Grand Prix,post_practice,model,0.783,0.904,0.0,1,9,2.818,test 2025-2026
+2026,11,Hungarian Grand Prix,post_practice,elo,0.722,0.922,0.0,2,9,3.455,test 2025-2026
+2026,12,Dutch Grand Prix,post_practice,model,0.779,0.94,0.0,3,9,2.818,test 2025-2026
+2026,12,Dutch Grand Prix,post_practice,elo,0.615,0.765,0.0,2,8,3.364,test 2025-2026
+2026,13,Italian Grand Prix,post_practice,model,0.75,0.9,1.0,3,8,2.545,test 2025-2026
+2026,13,Italian Grand Prix,post_practice,elo,0.665,0.864,0.0,2,7,3.545,test 2025-2026
+2026,14,Spanish Grand Prix,post_practice,model,0.735,0.918,1.0,2,8,2.636,test 2025-2026
+2026,14,Spanish Grand Prix,post_practice,elo,0.71,0.905,0.0,2,9,3.091,test 2025-2026
+2026,15,Azerbaijan Grand Prix,post_practice,model,0.587,0.858,0.0,1,7,4.545,test 2025-2026
+2026,15,Azerbaijan Grand Prix,post_practice,elo,0.636,0.881,0.0,2,7,3.818,test 2025-2026
+2026,16,Bahrain Grand Prix in Malaysia,post_practice,model,0.658,0.884,1.0,1,9,3.455,test 2025-2026
+2026,16,Bahrain Grand Prix in Malaysia,post_practice,elo,0.647,0.863,1.0,1,9,3.364,test 2025-2026
+2026,17,Singapore Grand Prix,post_practice,model,0.808,0.969,1.0,1,9,3.182,test 2025-2026
+2026,17,Singapore Grand Prix,post_practice,elo,0.819,0.945,1.0,2,9,2.909,test 2025-2026
+2026,18,United States Grand Prix,post_practice,model,0.877,0.983,0.0,3,10,2.273,test 2025-2026
+2026,18,United States Grand Prix,post_practice,elo,0.864,0.954,0.0,2,9,2.364,test 2025-2026
+2026,19,Mexico City Grand Prix,post_practice,model,0.722,0.942,1.0,2,8,3.636,test 2025-2026
+2026,19,Mexico City Grand Prix,post_practice,elo,0.778,0.934,1.0,1,8,3.545,test 2025-2026
+2026,20,Brazilian Grand Prix,post_practice,model,0.87,0.947,0.0,1,9,2.667,test 2025-2026
+2026,20,Brazilian Grand Prix,post_practice,elo,0.857,0.956,0.0,1,9,2.667,test 2025-2026
+2026,21,Las Vegas Grand Prix,post_practice,model,0.692,0.899,1.0,2,8,3.905,test 2025-2026
+2026,21,Las Vegas Grand Prix,post_practice,elo,0.643,0.836,1.0,1,7,4.095,test 2025-2026
+2026,22,Qatar Grand Prix,post_practice,model,0.836,0.933,0.0,1,9,2.545,test 2025-2026
+2026,22,Qatar Grand Prix,post_practice,elo,0.839,0.919,0.0,1,9,2.545,test 2025-2026
+2026,23,Abu Dhabi Grand Prix,post_practice,model,0.899,0.987,1.0,2,9,1.818,test 2025-2026
+2026,23,Abu Dhabi Grand Prix,post_practice,elo,0.805,0.926,1.0,1,8,2.909,test 2025-2026
+2023,1,Bahrain Grand Prix,post_quali,model,0.463,0.823,1.0,2,7,4.5,validation 2023-2024
+2023,1,Bahrain Grand Prix,post_quali,elo,0.307,0.755,1.0,1,6,5.1,validation 2023-2024
+2023,1,Bahrain Grand Prix,post_quali,grid,0.51,0.862,1.0,2,7,4.2,validation 2023-2024
+2023,1,Bahrain Grand Prix,post_quali,quali,0.51,0.862,1.0,2,7,4.2,validation 2023-2024
+2023,2,Saudi Arabian Grand Prix,post_quali,model,0.714,0.943,1.0,1,9,3.3,validation 2023-2024
+2023,2,Saudi Arabian Grand Prix,post_quali,elo,0.647,0.941,0.0,1,9,3.9,validation 2023-2024
+2023,2,Saudi Arabian Grand Prix,post_quali,grid,0.564,0.859,1.0,2,7,3.8,validation 2023-2024
+2023,2,Saudi Arabian Grand Prix,post_quali,quali,0.602,0.875,1.0,2,8,3.5,validation 2023-2024
+2023,3,Australian Grand Prix,post_quali,model,0.28,0.759,1.0,2,5,5.4,validation 2023-2024
+2023,3,Australian Grand Prix,post_quali,elo,0.356,0.795,1.0,2,5,5.0,validation 2023-2024
+2023,3,Australian Grand Prix,post_quali,grid,0.159,0.744,1.0,2,5,5.7,validation 2023-2024
+2023,3,Australian Grand Prix,post_quali,quali,0.159,0.744,1.0,2,5,5.7,validation 2023-2024
+2023,4,Azerbaijan Grand Prix,post_quali,model,0.914,0.981,0.0,3,9,1.8,validation 2023-2024
+2023,4,Azerbaijan Grand Prix,post_quali,elo,0.725,0.931,0.0,2,8,3.6,validation 2023-2024
+2023,4,Azerbaijan Grand Prix,post_quali,grid,0.904,0.972,0.0,3,9,2.2,validation 2023-2024
+2023,4,Azerbaijan Grand Prix,post_quali,quali,0.908,0.972,0.0,3,9,2.0,validation 2023-2024
+2023,5,Miami Grand Prix,post_quali,model,0.916,0.981,0.0,2,10,1.8,validation 2023-2024
+2023,5,Miami Grand Prix,post_quali,elo,0.753,0.955,1.0,2,9,3.0,validation 2023-2024
+2023,5,Miami Grand Prix,post_quali,grid,0.788,0.941,0.0,2,9,2.9,validation 2023-2024
+2023,5,Miami Grand Prix,post_quali,quali,0.788,0.941,0.0,2,9,2.9,validation 2023-2024
+2023,6,Monaco Grand Prix,post_quali,model,0.806,0.959,1.0,2,9,2.9,validation 2023-2024
+2023,6,Monaco Grand Prix,post_quali,elo,0.713,0.93,1.0,1,9,3.1,validation 2023-2024
+2023,6,Monaco Grand Prix,post_quali,grid,0.866,0.975,1.0,3,9,2.1,validation 2023-2024
+2023,6,Monaco Grand Prix,post_quali,quali,0.862,0.972,1.0,2,9,2.3,validation 2023-2024
+2023,7,Spanish Grand Prix,post_quali,model,0.689,0.907,1.0,1,8,3.4,validation 2023-2024
+2023,7,Spanish Grand Prix,post_quali,elo,0.826,0.979,1.0,2,9,2.3,validation 2023-2024
+2023,7,Spanish Grand Prix,post_quali,grid,0.603,0.832,1.0,1,7,3.6,validation 2023-2024
+2023,7,Spanish Grand Prix,post_quali,quali,0.589,0.826,1.0,1,7,3.8,validation 2023-2024
+2023,8,Canadian Grand Prix,post_quali,model,0.702,0.902,1.0,3,7,3.0,validation 2023-2024
+2023,8,Canadian Grand Prix,post_quali,elo,0.716,0.924,1.0,2,8,2.7,validation 2023-2024
+2023,8,Canadian Grand Prix,post_quali,grid,0.532,0.845,1.0,3,6,4.3,validation 2023-2024
+2023,8,Canadian Grand Prix,post_quali,quali,0.541,0.812,1.0,2,6,4.1,validation 2023-2024
+2023,9,Austrian Grand Prix,post_quali,model,0.817,0.986,1.0,2,10,2.6,validation 2023-2024
+2023,9,Austrian Grand Prix,post_quali,elo,0.782,0.935,1.0,2,9,3.0,validation 2023-2024
+2023,9,Austrian Grand Prix,post_quali,grid,0.684,0.901,1.0,2,8,3.2,validation 2023-2024
+2023,9,Austrian Grand Prix,post_quali,quali,0.684,0.901,1.0,2,8,3.2,validation 2023-2024
+2023,10,British Grand Prix,post_quali,model,0.78,0.928,1.0,2,9,3.1,validation 2023-2024
+2023,10,British Grand Prix,post_quali,elo,0.556,0.821,1.0,2,7,4.2,validation 2023-2024
+2023,10,British Grand Prix,post_quali,grid,0.735,0.939,1.0,2,9,3.0,validation 2023-2024
+2023,10,British Grand Prix,post_quali,quali,0.755,0.939,1.0,2,9,3.0,validation 2023-2024
+2023,11,Hungarian Grand Prix,post_quali,model,0.806,0.926,0.0,2,8,2.9,validation 2023-2024
+2023,11,Hungarian Grand Prix,post_quali,elo,0.708,0.924,1.0,2,9,3.3,validation 2023-2024
+2023,11,Hungarian Grand Prix,post_quali,grid,0.63,0.891,0.0,2,7,3.8,validation 2023-2024
+2023,11,Hungarian Grand Prix,post_quali,quali,0.63,0.891,0.0,2,7,3.8,validation 2023-2024
+2023,12,Belgian Grand Prix,post_quali,model,0.647,0.881,0.0,2,8,3.2,validation 2023-2024
+2023,12,Belgian Grand Prix,post_quali,elo,0.704,0.945,1.0,2,9,2.6,validation 2023-2024
+2023,12,Belgian Grand Prix,post_quali,grid,0.57,0.856,0.0,2,8,3.3,validation 2023-2024
+2023,12,Belgian Grand Prix,post_quali,quali,0.618,0.888,1.0,3,8,3.1,validation 2023-2024
+2023,13,Dutch Grand Prix,post_quali,model,0.553,0.841,1.0,1,7,3.8,validation 2023-2024
+2023,13,Dutch Grand Prix,post_quali,elo,0.553,0.841,1.0,1,7,3.8,validation 2023-2024
+2023,13,Dutch Grand Prix,post_quali,grid,0.468,0.793,1.0,1,7,4.7,validation 2023-2024
+2023,13,Dutch Grand Prix,post_quali,quali,0.453,0.793,1.0,1,7,4.7,validation 2023-2024
+2023,14,Italian Grand Prix,post_quali,model,0.832,0.987,1.0,2,9,2.421,validation 2023-2024
+2023,14,Italian Grand Prix,post_quali,elo,0.754,0.916,1.0,2,8,2.737,validation 2023-2024
+2023,14,Italian Grand Prix,post_quali,grid,0.914,0.974,0.0,2,9,1.789,validation 2023-2024
+2023,14,Italian Grand Prix,post_quali,quali,0.914,0.974,0.0,2,9,1.789,validation 2023-2024
+2023,15,Singapore Grand Prix,post_quali,model,0.509,0.831,1.0,1,7,4.0,validation 2023-2024
+2023,15,Singapore Grand Prix,post_quali,elo,0.511,0.839,0.0,1,7,4.632,validation 2023-2024
+2023,15,Singapore Grand Prix,post_quali,grid,0.395,0.79,1.0,1,6,4.842,validation 2023-2024
+2023,15,Singapore Grand Prix,post_quali,quali,0.395,0.79,1.0,1,6,4.842,validation 2023-2024
+2023,16,Japanese Grand Prix,post_quali,model,0.776,0.955,1.0,3,9,2.4,validation 2023-2024
+2023,16,Japanese Grand Prix,post_quali,elo,0.532,0.855,1.0,1,9,3.8,validation 2023-2024
+2023,16,Japanese Grand Prix,post_quali,grid,0.75,0.935,1.0,3,8,2.6,validation 2023-2024
+2023,16,Japanese Grand Prix,post_quali,quali,0.75,0.935,1.0,3,8,2.6,validation 2023-2024
+2023,17,Qatar Grand Prix,post_quali,model,0.556,0.867,1.0,1,8,3.368,validation 2023-2024
+2023,17,Qatar Grand Prix,post_quali,elo,0.537,0.869,1.0,1,8,3.579,validation 2023-2024
+2023,17,Qatar Grand Prix,post_quali,grid,0.486,0.898,1.0,1,8,4.0,validation 2023-2024
+2023,17,Qatar Grand Prix,post_quali,quali,0.535,0.898,1.0,1,8,3.579,validation 2023-2024
+2023,18,United States Grand Prix,post_quali,model,0.17,0.721,0.0,1,6,5.8,validation 2023-2024
+2023,18,United States Grand Prix,post_quali,elo,0.167,0.701,1.0,1,5,5.9,validation 2023-2024
+2023,18,United States Grand Prix,post_quali,grid,0.144,0.627,0.0,1,6,5.4,validation 2023-2024
+2023,18,United States Grand Prix,post_quali,quali,0.113,0.627,0.0,1,6,5.3,validation 2023-2024
+2023,19,Mexico City Grand Prix,post_quali,model,0.618,0.894,1.0,2,8,3.5,validation 2023-2024
+2023,19,Mexico City Grand Prix,post_quali,elo,0.526,0.837,1.0,2,8,3.5,validation 2023-2024
+2023,19,Mexico City Grand Prix,post_quali,grid,0.547,0.859,0.0,2,7,4.2,validation 2023-2024
+2023,19,Mexico City Grand Prix,post_quali,quali,0.525,0.859,0.0,2,7,4.1,validation 2023-2024
+2023,20,São Paulo Grand Prix,post_quali,model,0.774,0.948,1.0,2,8,2.842,validation 2023-2024
+2023,20,São Paulo Grand Prix,post_quali,elo,0.658,0.906,1.0,1,8,3.684,validation 2023-2024
+2023,20,São Paulo Grand Prix,post_quali,grid,0.651,0.921,1.0,2,7,3.789,validation 2023-2024
+2023,20,São Paulo Grand Prix,post_quali,quali,0.682,0.913,1.0,2,7,3.579,validation 2023-2024
+2023,21,Las Vegas Grand Prix,post_quali,model,0.605,0.886,1.0,2,7,3.6,validation 2023-2024
+2023,21,Las Vegas Grand Prix,post_quali,elo,0.719,0.917,1.0,2,9,2.9,validation 2023-2024
+2023,21,Las Vegas Grand Prix,post_quali,grid,0.299,0.785,0.0,2,5,5.6,validation 2023-2024
+2023,21,Las Vegas Grand Prix,post_quali,quali,0.412,0.795,0.0,2,5,5.3,validation 2023-2024
+2023,22,Abu Dhabi Grand Prix,post_quali,model,0.874,0.977,1.0,2,9,2.2,validation 2023-2024
+2023,22,Abu Dhabi Grand Prix,post_quali,elo,0.681,0.91,1.0,1,8,3.2,validation 2023-2024
+2023,22,Abu Dhabi Grand Prix,post_quali,grid,0.88,0.956,1.0,2,8,2.1,validation 2023-2024
+2023,22,Abu Dhabi Grand Prix,post_quali,quali,0.88,0.956,1.0,2,8,2.1,validation 2023-2024
+2024,1,Bahrain Grand Prix,post_quali,model,0.836,0.991,1.0,2,10,2.5,validation 2023-2024
+2024,1,Bahrain Grand Prix,post_quali,elo,0.774,0.966,1.0,2,9,2.8,validation 2023-2024
+2024,1,Bahrain Grand Prix,post_quali,grid,0.886,0.966,1.0,1,9,2.3,validation 2023-2024
+2024,1,Bahrain Grand Prix,post_quali,quali,0.886,0.966,1.0,1,9,2.3,validation 2023-2024
+2024,2,Saudi Arabian Grand Prix,post_quali,model,0.771,0.961,1.0,3,9,2.6,validation 2023-2024
+2024,2,Saudi Arabian Grand Prix,post_quali,elo,0.695,0.972,1.0,2,9,3.4,validation 2023-2024
+2024,2,Saudi Arabian Grand Prix,post_quali,grid,0.832,0.93,1.0,3,8,2.5,validation 2023-2024
+2024,2,Saudi Arabian Grand Prix,post_quali,quali,0.832,0.93,1.0,3,8,2.5,validation 2023-2024
+2024,3,Australian Grand Prix,post_quali,model,0.382,0.719,0.0,1,7,4.421,validation 2023-2024
+2024,3,Australian Grand Prix,post_quali,elo,0.123,0.674,0.0,0,7,5.474,validation 2023-2024
+2024,3,Australian Grand Prix,post_quali,grid,0.447,0.771,0.0,2,8,3.895,validation 2023-2024
+2024,3,Australian Grand Prix,post_quali,quali,0.437,0.767,0.0,1,8,4.105,validation 2023-2024
+2024,4,Japanese Grand Prix,post_quali,model,0.886,0.997,1.0,2,10,1.9,validation 2023-2024
+2024,4,Japanese Grand Prix,post_quali,elo,0.8,0.988,1.0,2,9,2.7,validation 2023-2024
+2024,4,Japanese Grand Prix,post_quali,grid,0.86,0.994,1.0,2,10,2.2,validation 2023-2024
+2024,4,Japanese Grand Prix,post_quali,quali,0.86,0.994,1.0,2,10,2.2,validation 2023-2024
+2024,5,Chinese Grand Prix,post_quali,model,0.86,0.974,1.0,3,9,2.3,validation 2023-2024
+2024,5,Chinese Grand Prix,post_quali,elo,0.835,0.971,1.0,2,9,2.6,validation 2023-2024
+2024,5,Chinese Grand Prix,post_quali,grid,0.773,0.945,1.0,2,9,2.9,validation 2023-2024
+2024,5,Chinese Grand Prix,post_quali,quali,0.773,0.945,1.0,2,9,2.9,validation 2023-2024
+2024,6,Miami Grand Prix,post_quali,model,0.806,0.932,0.0,2,8,2.7,validation 2023-2024
+2024,6,Miami Grand Prix,post_quali,elo,0.797,0.931,0.0,2,8,2.7,validation 2023-2024
+2024,6,Miami Grand Prix,post_quali,grid,0.815,0.96,0.0,2,8,2.8,validation 2023-2024
+2024,6,Miami Grand Prix,post_quali,quali,0.82,0.96,0.0,2,8,2.7,validation 2023-2024
+2024,7,Emilia Romagna Grand Prix,post_quali,model,0.857,0.96,1.0,3,9,2.1,validation 2023-2024
+2024,7,Emilia Romagna Grand Prix,post_quali,elo,0.708,0.936,1.0,2,9,3.3,validation 2023-2024
+2024,7,Emilia Romagna Grand Prix,post_quali,grid,0.889,0.97,1.0,3,8,2.1,validation 2023-2024
+2024,7,Emilia Romagna Grand Prix,post_quali,quali,0.883,0.966,1.0,2,8,2.2,validation 2023-2024
+2024,8,Monaco Grand Prix,post_quali,model,0.805,0.952,1.0,1,9,2.7,validation 2023-2024
+2024,8,Monaco Grand Prix,post_quali,elo,0.626,0.829,0.0,1,7,3.7,validation 2023-2024
+2024,8,Monaco Grand Prix,post_quali,grid,0.947,1.0,1.0,3,10,0.9,validation 2023-2024
+2024,8,Monaco Grand Prix,post_quali,quali,0.899,1.0,1.0,3,10,1.5,validation 2023-2024
+2024,9,Canadian Grand Prix,post_quali,model,0.585,0.878,1.0,3,7,4.0,validation 2023-2024
+2024,9,Canadian Grand Prix,post_quali,elo,0.34,0.769,1.0,1,7,4.8,validation 2023-2024
+2024,9,Canadian Grand Prix,post_quali,grid,0.663,0.937,0.0,3,8,4.0,validation 2023-2024
+2024,9,Canadian Grand Prix,post_quali,quali,0.657,0.937,0.0,3,8,4.0,validation 2023-2024
+2024,10,Spanish Grand Prix,post_quali,model,0.938,1.0,1.0,3,10,1.2,validation 2023-2024
+2024,10,Spanish Grand Prix,post_quali,elo,0.827,0.944,1.0,1,8,2.9,validation 2023-2024
+2024,10,Spanish Grand Prix,post_quali,grid,0.947,0.978,0.0,3,9,1.5,validation 2023-2024
+2024,10,Spanish Grand Prix,post_quali,quali,0.958,0.994,0.0,3,10,1.2,validation 2023-2024
+2024,11,Austrian Grand Prix,post_quali,model,0.579,0.822,0.0,1,7,3.8,validation 2023-2024
+2024,11,Austrian Grand Prix,post_quali,elo,0.49,0.801,0.0,0,6,4.4,validation 2023-2024
+2024,11,Austrian Grand Prix,post_quali,grid,0.641,0.827,0.0,1,7,3.2,validation 2023-2024
+2024,11,Austrian Grand Prix,post_quali,quali,0.641,0.827,0.0,1,7,3.2,validation 2023-2024
+2024,12,British Grand Prix,post_quali,model,0.551,0.853,0.0,2,7,3.684,validation 2023-2024
+2024,12,British Grand Prix,post_quali,elo,0.33,0.762,0.0,1,6,4.947,validation 2023-2024
+2024,12,British Grand Prix,post_quali,grid,0.639,0.807,0.0,2,9,2.632,validation 2023-2024
+2024,12,British Grand Prix,post_quali,quali,0.639,0.807,0.0,2,9,2.632,validation 2023-2024
+2024,13,Hungarian Grand Prix,post_quali,model,0.94,0.974,0.0,2,9,1.7,validation 2023-2024
+2024,13,Hungarian Grand Prix,post_quali,elo,0.782,0.933,0.0,0,9,3.0,validation 2023-2024
+2024,13,Hungarian Grand Prix,post_quali,grid,0.818,0.956,0.0,2,8,2.5,validation 2023-2024
+2024,13,Hungarian Grand Prix,post_quali,quali,0.818,0.956,0.0,2,8,2.5,validation 2023-2024
+2024,14,Belgian Grand Prix,post_quali,model,0.794,0.921,0.0,1,9,2.6,validation 2023-2024
+2024,14,Belgian Grand Prix,post_quali,elo,0.758,0.903,0.0,1,8,2.9,validation 2023-2024
+2024,14,Belgian Grand Prix,post_quali,grid,0.737,0.885,0.0,2,8,2.8,validation 2023-2024
+2024,14,Belgian Grand Prix,post_quali,quali,0.792,0.92,0.0,1,9,2.6,validation 2023-2024
+2024,15,Dutch Grand Prix,post_quali,model,0.926,0.981,1.0,2,9,1.7,validation 2023-2024
+2024,15,Dutch Grand Prix,post_quali,elo,0.908,0.963,0.0,2,9,2.1,validation 2023-2024
+2024,15,Dutch Grand Prix,post_quali,grid,0.847,0.97,1.0,2,9,2.5,validation 2023-2024
+2024,15,Dutch Grand Prix,post_quali,quali,0.854,0.936,1.0,2,8,2.6,validation 2023-2024
+2024,16,Italian Grand Prix,post_quali,model,0.836,0.975,0.0,2,9,2.7,validation 2023-2024
+2024,16,Italian Grand Prix,post_quali,elo,0.714,0.907,0.0,1,8,3.5,validation 2023-2024
+2024,16,Italian Grand Prix,post_quali,grid,0.878,0.952,0.0,2,9,2.1,validation 2023-2024
+2024,16,Italian Grand Prix,post_quali,quali,0.878,0.952,0.0,2,9,2.1,validation 2023-2024
+2024,17,Azerbaijan Grand Prix,post_quali,model,0.409,0.795,0.0,1,7,5.1,validation 2023-2024
+2024,17,Azerbaijan Grand Prix,post_quali,elo,0.356,0.797,0.0,1,7,5.1,validation 2023-2024
+2024,17,Azerbaijan Grand Prix,post_quali,grid,0.386,0.849,0.0,2,8,4.4,validation 2023-2024
+2024,17,Azerbaijan Grand Prix,post_quali,quali,0.433,0.851,0.0,2,8,4.4,validation 2023-2024
+2024,18,Singapore Grand Prix,post_quali,model,0.896,0.996,1.0,2,10,1.7,validation 2023-2024
+2024,18,Singapore Grand Prix,post_quali,elo,0.806,0.957,0.0,2,9,3.3,validation 2023-2024
+2024,18,Singapore Grand Prix,post_quali,grid,0.826,0.983,1.0,2,9,2.7,validation 2023-2024
+2024,18,Singapore Grand Prix,post_quali,quali,0.826,0.983,1.0,2,9,2.7,validation 2023-2024
+2024,19,United States Grand Prix,post_quali,model,0.714,0.9,0.0,2,7,2.9,validation 2023-2024
+2024,19,United States Grand Prix,post_quali,elo,0.614,0.871,0.0,2,7,3.7,validation 2023-2024
+2024,19,United States Grand Prix,post_quali,grid,0.62,0.901,0.0,2,6,3.8,validation 2023-2024
+2024,19,United States Grand Prix,post_quali,quali,0.833,0.936,0.0,2,7,2.6,validation 2023-2024
+2024,20,Mexico City Grand Prix,post_quali,model,0.731,0.948,0.0,2,9,3.4,validation 2023-2024
+2024,20,Mexico City Grand Prix,post_quali,elo,0.618,0.871,0.0,2,7,4.0,validation 2023-2024
+2024,20,Mexico City Grand Prix,post_quali,grid,0.683,0.944,1.0,2,9,3.4,validation 2023-2024
+2024,20,Mexico City Grand Prix,post_quali,quali,0.686,0.944,1.0,2,9,3.4,validation 2023-2024
+2024,21,São Paulo Grand Prix,post_quali,model,0.664,0.879,0.0,0,9,3.333,validation 2023-2024
+2024,21,São Paulo Grand Prix,post_quali,elo,0.342,0.823,1.0,1,6,5.0,validation 2023-2024
+2024,21,São Paulo Grand Prix,post_quali,grid,0.581,0.837,0.0,0,7,3.556,validation 2023-2024
+2024,21,São Paulo Grand Prix,post_quali,quali,0.637,0.875,0.0,0,8,3.556,validation 2023-2024
+2024,22,Las Vegas Grand Prix,post_quali,model,0.794,0.937,1.0,2,9,2.2,validation 2023-2024
+2024,22,Las Vegas Grand Prix,post_quali,elo,0.665,0.908,0.0,0,8,4.0,validation 2023-2024
+2024,22,Las Vegas Grand Prix,post_quali,grid,0.624,0.909,1.0,2,9,3.0,validation 2023-2024
+2024,22,Las Vegas Grand Prix,post_quali,quali,0.627,0.909,1.0,2,9,2.8,validation 2023-2024
+2024,23,Qatar Grand Prix,post_quali,model,0.782,0.911,0.0,1,8,3.1,validation 2023-2024
+2024,23,Qatar Grand Prix,post_quali,elo,0.471,0.92,1.0,2,8,4.8,validation 2023-2024
+2024,23,Qatar Grand Prix,post_quali,grid,0.811,0.895,0.0,1,8,2.7,validation 2023-2024
+2024,23,Qatar Grand Prix,post_quali,quali,0.815,0.91,1.0,1,8,2.6,validation 2023-2024
+2024,24,Abu Dhabi Grand Prix,post_quali,model,0.708,0.937,1.0,2,9,3.2,validation 2023-2024
+2024,24,Abu Dhabi Grand Prix,post_quali,elo,0.675,0.871,0.0,2,8,3.7,validation 2023-2024
+2024,24,Abu Dhabi Grand Prix,post_quali,grid,0.439,0.84,1.0,2,8,4.2,validation 2023-2024
+2024,24,Abu Dhabi Grand Prix,post_quali,quali,0.489,0.837,1.0,2,8,4.2,validation 2023-2024
+2025,1,Australian Grand Prix,post_quali,model,0.579,0.903,1.0,2,8,4.5,test 2025-2026
+2025,1,Australian Grand Prix,post_quali,elo,0.346,0.822,0.0,1,7,5.6,test 2025-2026
+2025,1,Australian Grand Prix,post_quali,grid,0.489,0.871,1.0,2,7,4.7,test 2025-2026
+2025,1,Australian Grand Prix,post_quali,quali,0.489,0.871,1.0,2,7,4.7,test 2025-2026
+2025,2,Chinese Grand Prix,post_quali,model,0.382,0.804,0.0,3,5,5.0,test 2025-2026
+2025,2,Chinese Grand Prix,post_quali,elo,0.239,0.738,0.0,1,6,5.6,test 2025-2026
+2025,2,Chinese Grand Prix,post_quali,grid,0.442,0.844,1.0,3,6,4.9,test 2025-2026
+2025,2,Chinese Grand Prix,post_quali,quali,0.442,0.844,1.0,3,6,4.9,test 2025-2026
+2025,3,Japanese Grand Prix,post_quali,model,0.968,0.987,0.0,3,9,0.9,test 2025-2026
+2025,3,Japanese Grand Prix,post_quali,elo,0.802,0.956,1.0,2,7,2.7,test 2025-2026
+2025,3,Japanese Grand Prix,post_quali,grid,0.964,1.0,1.0,3,10,0.9,test 2025-2026
+2025,3,Japanese Grand Prix,post_quali,quali,0.961,1.0,1.0,3,10,1.0,test 2025-2026
+2025,4,Bahrain Grand Prix,post_quali,model,0.777,0.945,1.0,2,8,2.6,test 2025-2026
+2025,4,Bahrain Grand Prix,post_quali,elo,0.746,0.872,0.0,1,7,3.2,test 2025-2026
+2025,4,Bahrain Grand Prix,post_quali,grid,0.716,0.934,1.0,2,8,3.2,test 2025-2026
+2025,4,Bahrain Grand Prix,post_quali,quali,0.713,0.935,1.0,2,8,3.1,test 2025-2026
+2025,5,Saudi Arabian Grand Prix,post_quali,model,0.774,0.912,0.0,2,8,2.4,test 2025-2026
+2025,5,Saudi Arabian Grand Prix,post_quali,elo,0.731,0.937,0.0,2,8,3.2,test 2025-2026
+2025,5,Saudi Arabian Grand Prix,post_quali,grid,0.732,0.906,0.0,2,8,2.8,test 2025-2026
+2025,5,Saudi Arabian Grand Prix,post_quali,quali,0.732,0.906,0.0,2,8,2.8,test 2025-2026
+2025,6,Miami Grand Prix,post_quali,model,0.893,0.977,0.0,2,10,2.1,test 2025-2026
+2025,6,Miami Grand Prix,post_quali,elo,0.756,0.922,0.0,1,9,3.3,test 2025-2026
+2025,6,Miami Grand Prix,post_quali,grid,0.853,0.955,0.0,1,9,2.5,test 2025-2026
+2025,6,Miami Grand Prix,post_quali,quali,0.866,0.955,0.0,1,9,2.5,test 2025-2026
+2025,7,Emilia Romagna Grand Prix,post_quali,model,0.785,0.934,0.0,3,8,2.9,test 2025-2026
+2025,7,Emilia Romagna Grand Prix,post_quali,elo,0.732,0.924,1.0,2,8,3.1,test 2025-2026
+2025,7,Emilia Romagna Grand Prix,post_quali,grid,0.698,0.895,0.0,2,7,3.6,test 2025-2026
+2025,7,Emilia Romagna Grand Prix,post_quali,quali,0.687,0.895,0.0,2,7,3.7,test 2025-2026
+2025,8,Monaco Grand Prix,post_quali,model,0.615,0.867,1.0,3,6,3.9,test 2025-2026
+2025,8,Monaco Grand Prix,post_quali,elo,0.531,0.831,0.0,2,6,4.5,test 2025-2026
+2025,8,Monaco Grand Prix,post_quali,grid,0.738,0.954,1.0,3,9,2.8,test 2025-2026
+2025,8,Monaco Grand Prix,post_quali,quali,0.774,0.958,1.0,3,9,2.6,test 2025-2026
+2025,9,Spanish Grand Prix,post_quali,model,0.623,0.925,1.0,2,9,3.053,test 2025-2026
+2025,9,Spanish Grand Prix,post_quali,elo,0.409,0.816,0.0,2,7,4.632,test 2025-2026
+2025,9,Spanish Grand Prix,post_quali,grid,0.609,0.921,1.0,2,9,3.263,test 2025-2026
+2025,9,Spanish Grand Prix,post_quali,quali,0.609,0.921,1.0,2,9,3.263,test 2025-2026
+2025,10,Canadian Grand Prix,post_quali,model,0.583,0.864,1.0,2,7,3.6,test 2025-2026
+2025,10,Canadian Grand Prix,post_quali,elo,0.496,0.867,0.0,1,8,4.2,test 2025-2026
+2025,10,Canadian Grand Prix,post_quali,grid,0.687,0.898,1.0,2,7,3.2,test 2025-2026
+2025,10,Canadian Grand Prix,post_quali,quali,0.674,0.887,1.0,2,7,3.3,test 2025-2026
+2025,11,Austrian Grand Prix,post_quali,model,0.565,0.912,1.0,3,8,3.579,test 2025-2026
+2025,11,Austrian Grand Prix,post_quali,elo,0.204,0.699,0.0,2,6,5.053,test 2025-2026
+2025,11,Austrian Grand Prix,post_quali,grid,0.607,0.898,1.0,3,7,3.263,test 2025-2026
+2025,11,Austrian Grand Prix,post_quali,quali,0.607,0.898,1.0,3,7,3.263,test 2025-2026
+2025,12,British Grand Prix,post_quali,model,0.418,0.814,0.0,2,6,4.526,test 2025-2026
+2025,12,British Grand Prix,post_quali,elo,0.321,0.803,0.0,1,6,4.947,test 2025-2026
+2025,12,British Grand Prix,post_quali,grid,0.416,0.858,0.0,2,7,4.632,test 2025-2026
+2025,12,British Grand Prix,post_quali,quali,0.404,0.856,0.0,2,7,4.421,test 2025-2026
+2025,13,Belgian Grand Prix,post_quali,model,0.743,0.907,0.0,3,7,2.9,test 2025-2026
+2025,13,Belgian Grand Prix,post_quali,elo,0.505,0.858,0.0,2,6,4.8,test 2025-2026
+2025,13,Belgian Grand Prix,post_quali,grid,0.717,0.926,0.0,3,8,2.9,test 2025-2026
+2025,13,Belgian Grand Prix,post_quali,quali,0.734,0.926,0.0,3,8,2.9,test 2025-2026
+2025,14,Hungarian Grand Prix,post_quali,model,0.881,0.985,1.0,2,9,2.3,test 2025-2026
+2025,14,Hungarian Grand Prix,post_quali,elo,0.421,0.875,1.0,2,7,5.0,test 2025-2026
+2025,14,Hungarian Grand Prix,post_quali,grid,0.848,0.975,0.0,2,9,2.3,test 2025-2026
+2025,14,Hungarian Grand Prix,post_quali,quali,0.841,0.975,0.0,2,9,2.3,test 2025-2026
+2025,15,Dutch Grand Prix,post_quali,model,0.086,0.648,0.0,2,6,5.7,test 2025-2026
+2025,15,Dutch Grand Prix,post_quali,elo,0.014,0.583,0.0,2,5,6.3,test 2025-2026
+2025,15,Dutch Grand Prix,post_quali,grid,0.084,0.74,1.0,2,5,6.0,test 2025-2026
+2025,15,Dutch Grand Prix,post_quali,quali,0.086,0.74,1.0,2,5,6.0,test 2025-2026
+2025,16,Italian Grand Prix,post_quali,model,0.839,0.938,1.0,3,8,1.789,test 2025-2026
+2025,16,Italian Grand Prix,post_quali,elo,0.751,0.922,0.0,3,7,2.526,test 2025-2026
+2025,16,Italian Grand Prix,post_quali,grid,0.742,0.935,1.0,3,8,2.632,test 2025-2026
+2025,16,Italian Grand Prix,post_quali,quali,0.814,0.939,1.0,3,8,2.105,test 2025-2026
+2025,17,Azerbaijan Grand Prix,post_quali,model,0.704,0.915,1.0,2,9,2.8,test 2025-2026
+2025,17,Azerbaijan Grand Prix,post_quali,elo,0.562,0.817,0.0,1,8,4.0,test 2025-2026
+2025,17,Azerbaijan Grand Prix,post_quali,grid,0.792,0.945,1.0,2,9,2.6,test 2025-2026
+2025,17,Azerbaijan Grand Prix,post_quali,quali,0.792,0.945,1.0,2,9,2.6,test 2025-2026
+2025,18,Singapore Grand Prix,post_quali,model,0.914,0.994,1.0,2,9,1.5,test 2025-2026
+2025,18,Singapore Grand Prix,post_quali,elo,0.866,0.964,0.0,2,9,2.5,test 2025-2026
+2025,18,Singapore Grand Prix,post_quali,grid,0.824,0.992,1.0,2,9,2.3,test 2025-2026
+2025,18,Singapore Grand Prix,post_quali,quali,0.805,0.992,1.0,2,9,2.4,test 2025-2026
+2025,19,United States Grand Prix,post_quali,model,0.762,0.918,1.0,2,8,2.7,test 2025-2026
+2025,19,United States Grand Prix,post_quali,elo,0.741,0.924,0.0,2,8,2.8,test 2025-2026
+2025,19,United States Grand Prix,post_quali,grid,0.753,0.924,1.0,3,8,2.9,test 2025-2026
+2025,19,United States Grand Prix,post_quali,quali,0.756,0.924,1.0,3,8,2.9,test 2025-2026
+2025,20,Mexico City Grand Prix,post_quali,model,0.698,0.912,1.0,2,7,3.7,test 2025-2026
+2025,20,Mexico City Grand Prix,post_quali,elo,0.645,0.898,1.0,2,7,3.8,test 2025-2026
+2025,20,Mexico City Grand Prix,post_quali,grid,0.767,0.964,1.0,2,8,3.4,test 2025-2026
+2025,20,Mexico City Grand Prix,post_quali,quali,0.702,0.935,1.0,2,8,3.7,test 2025-2026
+2025,21,São Paulo Grand Prix,post_quali,model,0.597,0.838,1.0,1,8,3.4,test 2025-2026
+2025,21,São Paulo Grand Prix,post_quali,elo,0.367,0.789,1.0,2,5,5.1,test 2025-2026
+2025,21,São Paulo Grand Prix,post_quali,grid,0.516,0.89,1.0,2,9,3.3,test 2025-2026
+2025,21,São Paulo Grand Prix,post_quali,quali,0.539,0.89,1.0,2,9,3.263,test 2025-2026
+2025,22,Las Vegas Grand Prix,post_quali,model,0.365,0.679,0.0,2,6,4.5,test 2025-2026
+2025,22,Las Vegas Grand Prix,post_quali,elo,0.331,0.675,0.0,1,6,4.5,test 2025-2026
+2025,22,Las Vegas Grand Prix,post_quali,grid,0.141,0.652,0.0,1,5,5.6,test 2025-2026
+2025,22,Las Vegas Grand Prix,post_quali,quali,0.135,0.652,0.0,1,5,5.6,test 2025-2026
+2025,23,Qatar Grand Prix,post_quali,model,0.674,0.934,0.0,2,8,3.9,test 2025-2026
+2025,23,Qatar Grand Prix,post_quali,elo,0.773,0.956,0.0,2,9,3.3,test 2025-2026
+2025,23,Qatar Grand Prix,post_quali,grid,0.635,0.917,0.0,2,8,3.9,test 2025-2026
+2025,23,Qatar Grand Prix,post_quali,quali,0.635,0.917,0.0,2,8,3.9,test 2025-2026
+2025,24,Abu Dhabi Grand Prix,post_quali,model,0.713,0.891,1.0,3,6,3.1,test 2025-2026
+2025,24,Abu Dhabi Grand Prix,post_quali,elo,0.681,0.918,0.0,3,7,3.6,test 2025-2026
+2025,24,Abu Dhabi Grand Prix,post_quali,grid,0.774,0.937,1.0,3,7,2.6,test 2025-2026
+2025,24,Abu Dhabi Grand Prix,post_quali,quali,0.774,0.937,1.0,3,7,2.6,test 2025-2026
+2026,1,Australian Grand Prix,post_quali,model,0.647,0.891,1.0,2,7,3.4,test 2025-2026
+2026,1,Australian Grand Prix,post_quali,elo,0.481,0.799,0.0,1,6,5.1,test 2025-2026
+2026,1,Australian Grand Prix,post_quali,grid,0.605,0.887,1.0,2,8,2.8,test 2025-2026
+2026,1,Australian Grand Prix,post_quali,quali,0.676,0.907,1.0,2,8,2.235,test 2025-2026
+2026,2,Chinese Grand Prix,post_quali,model,0.69,0.927,1.0,2,7,2.889,test 2025-2026
+2026,2,Chinese Grand Prix,post_quali,elo,0.373,0.755,0.0,1,7,4.0,test 2025-2026
+2026,2,Chinese Grand Prix,post_quali,grid,0.796,0.948,1.0,3,8,2.222,test 2025-2026
+2026,2,Chinese Grand Prix,post_quali,quali,0.796,0.948,1.0,3,8,2.222,test 2025-2026
+2026,3,Japanese Grand Prix,post_quali,model,0.889,0.968,1.0,2,8,2.182,test 2025-2026
+2026,3,Japanese Grand Prix,post_quali,elo,0.579,0.853,0.0,1,7,4.636,test 2025-2026
+2026,3,Japanese Grand Prix,post_quali,grid,0.922,0.948,1.0,2,7,2.0,test 2025-2026
+2026,3,Japanese Grand Prix,post_quali,quali,0.922,0.948,1.0,2,7,2.0,test 2025-2026
+2026,4,Miami Grand Prix,post_quali,model,0.636,0.927,1.0,1,8,4.273,test 2025-2026
+2026,4,Miami Grand Prix,post_quali,elo,0.624,0.892,0.0,1,8,4.0,test 2025-2026
+2026,4,Miami Grand Prix,post_quali,grid,0.711,0.898,1.0,1,8,3.455,test 2025-2026
+2026,4,Miami Grand Prix,post_quali,quali,0.711,0.898,1.0,1,8,3.455,test 2025-2026
+2026,5,Canadian Grand Prix,post_quali,model,0.481,0.69,0.0,1,6,4.381,test 2025-2026
+2026,5,Canadian Grand Prix,post_quali,elo,0.23,0.757,0.0,1,7,5.905,test 2025-2026
+2026,5,Canadian Grand Prix,post_quali,grid,0.466,0.69,0.0,1,6,4.667,test 2025-2026
+2026,5,Canadian Grand Prix,post_quali,quali,0.468,0.69,0.0,1,6,4.667,test 2025-2026
+2026,6,Monaco Grand Prix,post_quali,model,0.343,0.746,1.0,2,6,5.545,test 2025-2026
+2026,6,Monaco Grand Prix,post_quali,elo,0.063,0.464,0.0,0,4,7.0,test 2025-2026
+2026,6,Monaco Grand Prix,post_quali,grid,0.372,0.75,1.0,2,6,5.091,test 2025-2026
+2026,6,Monaco Grand Prix,post_quali,quali,0.372,0.75,1.0,2,6,5.091,test 2025-2026
+2026,7,Barcelona Grand Prix,post_quali,model,0.731,0.879,0.0,2,8,3.273,test 2025-2026
+2026,7,Barcelona Grand Prix,post_quali,elo,0.604,0.837,0.0,1,6,4.545,test 2025-2026
+2026,7,Barcelona Grand Prix,post_quali,grid,0.741,0.866,0.0,2,7,3.091,test 2025-2026
+2026,7,Barcelona Grand Prix,post_quali,quali,0.741,0.866,0.0,2,7,3.091,test 2025-2026
+2026,8,Austrian Grand Prix,post_quali,model,0.935,0.964,1.0,1,9,1.818,test 2025-2026
+2026,8,Austrian Grand Prix,post_quali,elo,0.809,0.927,0.0,2,9,3.182,test 2025-2026
+2026,8,Austrian Grand Prix,post_quali,grid,0.937,0.975,1.0,1,10,1.818,test 2025-2026
+2026,8,Austrian Grand Prix,post_quali,quali,0.937,0.975,1.0,1,10,1.818,test 2025-2026
+2026,9,British Grand Prix,post_quali,model,0.6,0.793,0.0,2,7,4.091,test 2025-2026
+2026,9,British Grand Prix,post_quali,elo,0.418,0.689,0.0,1,6,5.636,test 2025-2026
+2026,9,British Grand Prix,post_quali,grid,0.579,0.797,0.0,2,7,4.364,test 2025-2026
+2026,9,British Grand Prix,post_quali,quali,0.601,0.797,0.0,2,7,4.182,test 2025-2026
+2026,10,Belgian Grand Prix,post_quali,model,0.724,0.86,0.0,2,7,2.727,test 2025-2026
+2026,10,Belgian Grand Prix,post_quali,elo,0.65,0.861,0.0,1,8,3.636,test 2025-2026
+2026,10,Belgian Grand Prix,post_quali,grid,0.619,0.869,1.0,2,7,2.909,test 2025-2026
+2026,10,Belgian Grand Prix,post_quali,quali,0.77,0.917,1.0,2,9,2.455,test 2025-2026
+2026,11,Hungarian Grand Prix,post_quali,model,0.804,0.929,1.0,1,9,2.455,test 2025-2026
+2026,11,Hungarian Grand Prix,post_quali,elo,0.722,0.922,0.0,2,9,3.455,test 2025-2026
+2026,11,Hungarian Grand Prix,post_quali,grid,0.771,0.903,1.0,1,9,2.455,test 2025-2026
+2026,11,Hungarian Grand Prix,post_quali,quali,0.806,0.924,1.0,1,9,2.364,test 2025-2026
+2026,12,Dutch Grand Prix,post_quali,model,0.762,0.915,1.0,3,7,2.909,test 2025-2026
+2026,12,Dutch Grand Prix,post_quali,elo,0.615,0.765,0.0,2,8,3.364,test 2025-2026
+2026,12,Dutch Grand Prix,post_quali,grid,0.752,0.915,1.0,3,7,2.818,test 2025-2026
+2026,12,Dutch Grand Prix,post_quali,quali,0.752,0.915,1.0,3,7,2.818,test 2025-2026
+2026,13,Italian Grand Prix,post_quali,model,0.683,0.857,0.0,1,9,3.182,test 2025-2026
+2026,13,Italian Grand Prix,post_quali,elo,0.665,0.864,0.0,2,7,3.545,test 2025-2026
+2026,13,Italian Grand Prix,post_quali,grid,0.501,0.813,0.0,1,8,3.818,test 2025-2026
+2026,13,Italian Grand Prix,post_quali,quali,0.711,0.869,0.0,1,9,2.818,test 2025-2026
+2026,14,Spanish Grand Prix,post_quali,model,0.791,0.927,0.0,3,9,2.091,test 2025-2026
+2026,14,Spanish Grand Prix,post_quali,elo,0.71,0.905,0.0,2,9,3.091,test 2025-2026
+2026,14,Spanish Grand Prix,post_quali,grid,0.776,0.917,0.0,3,9,2.182,test 2025-2026
+2026,14,Spanish Grand Prix,post_quali,quali,0.774,0.917,0.0,3,9,2.1,test 2025-2026
+2026,15,Azerbaijan Grand Prix,post_quali,model,0.574,0.809,1.0,1,6,4.636,test 2025-2026
+2026,15,Azerbaijan Grand Prix,post_quali,elo,0.636,0.881,0.0,2,7,3.818,test 2025-2026
+2026,15,Azerbaijan Grand Prix,post_quali,grid,0.485,0.799,1.0,1,6,4.909,test 2025-2026
+2026,15,Azerbaijan Grand Prix,post_quali,quali,0.485,0.796,1.0,1,6,5.0,test 2025-2026
+2026,16,Bahrain Grand Prix in Malaysia,post_quali,model,0.722,0.909,1.0,3,8,3.455,test 2025-2026
+2026,16,Bahrain Grand Prix in Malaysia,post_quali,elo,0.647,0.863,1.0,1,9,3.364,test 2025-2026
+2026,16,Bahrain Grand Prix in Malaysia,post_quali,grid,0.654,0.874,1.0,3,7,3.909,test 2025-2026
+2026,16,Bahrain Grand Prix in Malaysia,post_quali,quali,0.747,0.876,1.0,2,7,3.545,test 2025-2026
+2026,17,Singapore Grand Prix,post_quali,model,0.894,0.981,1.0,2,9,2.273,test 2025-2026
+2026,17,Singapore Grand Prix,post_quali,elo,0.819,0.945,1.0,2,9,2.909,test 2025-2026
+2026,17,Singapore Grand Prix,post_quali,grid,0.753,0.966,1.0,2,8,3.0,test 2025-2026
+2026,17,Singapore Grand Prix,post_quali,quali,0.828,0.962,1.0,2,8,2.455,test 2025-2026
+2026,18,United States Grand Prix,post_quali,model,0.912,0.986,0.0,3,10,2.091,test 2025-2026
+2026,18,United States Grand Prix,post_quali,elo,0.864,0.954,0.0,2,9,2.364,test 2025-2026
+2026,18,United States Grand Prix,post_quali,grid,0.859,0.991,1.0,2,10,2.182,test 2025-2026
+2026,18,United States Grand Prix,post_quali,quali,0.909,0.983,1.0,2,9,2.091,test 2025-2026
+2026,19,Mexico City Grand Prix,post_quali,model,0.71,0.889,0.0,2,7,4.091,test 2025-2026
+2026,19,Mexico City Grand Prix,post_quali,elo,0.778,0.934,1.0,1,8,3.545,test 2025-2026
+2026,19,Mexico City Grand Prix,post_quali,grid,0.63,0.88,0.0,1,7,4.273,test 2025-2026
+2026,19,Mexico City Grand Prix,post_quali,quali,0.632,0.881,0.0,1,7,4.273,test 2025-2026
+2026,20,Brazilian Grand Prix,post_quali,model,0.922,0.982,1.0,1,10,1.905,test 2025-2026
+2026,20,Brazilian Grand Prix,post_quali,elo,0.857,0.956,0.0,1,9,2.667,test 2025-2026
+2026,20,Brazilian Grand Prix,post_quali,grid,0.397,0.86,1.0,1,7,5.238,test 2025-2026
+2026,20,Brazilian Grand Prix,post_quali,quali,0.643,0.867,1.0,1,7,4.19,test 2025-2026
+2026,21,Las Vegas Grand Prix,post_quali,model,0.617,0.885,1.0,2,8,4.286,test 2025-2026
+2026,21,Las Vegas Grand Prix,post_quali,elo,0.643,0.836,1.0,1,7,4.095,test 2025-2026
+2026,21,Las Vegas Grand Prix,post_quali,grid,0.421,0.811,1.0,2,7,4.762,test 2025-2026
+2026,21,Las Vegas Grand Prix,post_quali,quali,0.614,0.847,0.0,1,7,4.19,test 2025-2026
+2026,22,Qatar Grand Prix,post_quali,model,0.84,0.947,0.0,2,9,2.545,test 2025-2026
+2026,22,Qatar Grand Prix,post_quali,elo,0.839,0.919,0.0,1,9,2.545,test 2025-2026
+2026,22,Qatar Grand Prix,post_quali,grid,0.844,0.943,0.0,2,9,2.182,test 2025-2026
+2026,22,Qatar Grand Prix,post_quali,quali,0.84,0.943,0.0,2,9,2.273,test 2025-2026
+2026,23,Abu Dhabi Grand Prix,post_quali,model,0.841,0.919,0.0,2,8,2.545,test 2025-2026
+2026,23,Abu Dhabi Grand Prix,post_quali,elo,0.805,0.926,1.0,1,8,2.909,test 2025-2026
+2026,23,Abu Dhabi Grand Prix,post_quali,grid,0.817,0.878,0.0,1,8,2.636,test 2025-2026
+2026,23,Abu Dhabi Grand Prix,post_quali,quali,0.817,0.878,0.0,1,8,2.636,test 2025-2026

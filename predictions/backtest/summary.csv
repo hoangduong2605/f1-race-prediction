@@ -1,0 +1,17 @@
+period,checkpoint,method,events,spearman,ndcg10,winner,podium_hits,top10_hits,mae
+test 2025-2026,post_practice,elo,47,0.583,0.848,0.213,1.532,7.34,3.991
+test 2025-2026,post_practice,model,47,0.638,0.872,0.319,1.809,7.553,3.613
+test 2025-2026,post_quali,elo,47,0.583,0.848,0.213,1.532,7.34,3.991
+test 2025-2026,post_quali,grid,47,0.659,0.892,0.66,2.021,7.723,3.34
+test 2025-2026,post_quali,model,47,0.695,0.893,0.574,2.085,7.766,3.2
+test 2025-2026,post_quali,quali,47,0.683,0.895,0.638,1.979,7.766,3.229
+test 2025-2026,pre_weekend,elo,47,0.583,0.848,0.213,1.532,7.34,3.991
+test 2025-2026,pre_weekend,model,47,0.608,0.861,0.277,1.787,7.447,3.862
+validation 2023-2024,post_practice,elo,46,0.619,0.885,0.609,1.435,7.87,3.66
+validation 2023-2024,post_practice,model,46,0.647,0.894,0.543,1.674,7.935,3.545
+validation 2023-2024,post_quali,elo,46,0.619,0.885,0.609,1.435,7.87,3.66
+validation 2023-2024,post_quali,grid,46,0.667,0.895,0.543,1.978,7.891,3.254
+validation 2023-2024,post_quali,model,46,0.714,0.915,0.63,1.87,8.326,3.03
+validation 2023-2024,post_quali,quali,46,0.68,0.897,0.587,1.891,7.978,3.195
+validation 2023-2024,pre_weekend,elo,46,0.619,0.885,0.609,1.435,7.87,3.66
+validation 2023-2024,pre_weekend,model,46,0.641,0.892,0.587,1.565,7.891,3.526
