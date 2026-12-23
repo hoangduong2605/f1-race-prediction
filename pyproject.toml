@@ -4,6 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "f1pred"
+license = "MIT"
 version = "0.1.0"
 description = "F1 race prediction: three prediction checkpoints, driver form, car and power-unit ratings"
 requires-python = ">=3.12"

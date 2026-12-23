@@ -166,3 +166,9 @@ Only derived facts are stored; documents are not republished.
 This is an unofficial, non-commercial educational project. It is not associated in any
 way with the Formula 1 companies. F1, FORMULA ONE and related marks are trademarks of
 Formula One Licensing B.V.
+
+## License
+
+The code is released under the [MIT License](LICENSE). The data and anything derived
+from it remain subject to the terms of their sources listed above: for example,
+Open-Meteo data is CC BY 4.0 and FIA documents belong to the FIA.
