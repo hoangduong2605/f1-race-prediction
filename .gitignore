@@ -9,3 +9,6 @@ __pycache__/
 .ipynb_checkpoints/
 .env
 *.zip
+
+# local assistant instructions (personal)
+CLAUDE.md
