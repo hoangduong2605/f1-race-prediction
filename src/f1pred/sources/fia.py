@@ -177,8 +177,22 @@ def is_car_presentation(title: str) -> bool:
     return "car presentation" in t and "submission" in t
 
 
-def index_season(fetcher: Fetcher, ckpt: Checkpoint, year: int, url: str) -> dict:
-    """Build or extend data/raw/fia/index/<year>.json. Finished seasons are reused."""
+def is_pu_document(title: str) -> bool:
+    """Power unit usage documents: "PU elements used per driver up to now",
+    "New PU elements for this Event/Competition", "Power Unit Information" (2026+)."""
+    t = title.lower()
+    return ("pu elements" in t or "power unit information" in t) and "infringement" not in t \
+        and "offence" not in t and "decision" not in t
+
+
+SELECTORS = {"car_presentation": is_car_presentation, "pu": is_pu_document}
+
+
+def index_season(fetcher: Fetcher, ckpt: Checkpoint, year: int, url: str, refresh_latest: int = 0) -> dict:
+    """Build or extend data/raw/fia/index/<year>.json. Finished seasons are reused.
+
+    refresh_latest=N fetches the document lists of the N latest events again: during a
+    race weekend the FIA keeps adding documents to an event already indexed."""
     path = FIA_DIR / "index" / f"{year}.json"
     idx = json.loads(path.read_text()) if path.exists() else {"year": year, "events": {}}
     if True:  # one request: picks up events added since the last run
@@ -186,9 +200,10 @@ def index_season(fetcher: Fetcher, ckpt: Checkpoint, year: int, url: str) -> dic
         idx["event_order"] = [e["event_id"] for e in events]
         for e in events:
             idx["events"].setdefault(e["event_id"], {"event": e["event"], "documents": None})
+    latest = set(idx["event_order"][:refresh_latest])
     for eid in idx["event_order"]:
         key = f"index/{year}/{eid}"
-        if ckpt.done(key) and idx["events"][eid]["documents"] is not None:
+        if ckpt.done(key) and idx["events"][eid]["documents"] is not None and eid not in latest:
             continue
         try:
             docs = event_documents(fetcher, eid)
@@ -432,3 +447,183 @@ def updates_table() -> tuple[pd.DataFrame, pd.DataFrame]:
     if len(S):  # a team listed twice (two documents for one event): keep the first published
         S = S.sort_values("available_utc").drop_duplicates(["year", "round", "lineage"])
     return U, S
+
+
+# --------------------------------------------------------------------------- power unit usage
+PU_ELEMENTS = ("ICE", "TC", "MGU-H", "MGU-K", "ES", "CE", "EXH", "ANC")
+_PU_HEADER_TOKENS = {"ICE", "TC", "MGU", "-H", "-K", "MGU-H", "MGU-K", "ES", "CE", "EXH", "PU-", "PU-CE",
+                     "PU-ANC", "ANC", "EX", "H"}
+
+
+def _pu_element(name: str) -> str | None:
+    n = name.upper().replace(" ", "")
+    for pat, el in ((r"MGU-?H", "MGU-H"), (r"MGU-?K", "MGU-K"), (r"(PU-)?ANC", "ANC"), (r"EXH?", "EXH"),
+                    (r"ICE", "ICE"), (r"TC", "TC"), (r"(PU-)?CE", "CE"), (r"ES", "ES")):
+        if re.fullmatch(pat, n):
+            return el
+    return None
+
+
+def parse_pu_usage(path: Path) -> pd.DataFrame:
+    """"PU elements used per driver up to now": car, element, count (elements used so far).
+
+    Columns are located by the x position of the header words, which wrap over two
+    lines in some years ("MGU" above "-K"); each number goes to the nearest column."""
+    import pdfplumber
+
+    rows = []
+    with pdfplumber.open(path) as pdf:
+        for page in pdf.pages:
+            words = page.extract_words()
+            lines: dict[int, list] = {}
+            for w in words:
+                lines.setdefault(round(w["top"] / 3), []).append(w)
+            data = [sorted(ws, key=lambda w: w["x0"]) for _, ws in sorted(lines.items())
+                    if re.fullmatch(r"\d{1,2}", sorted(ws, key=lambda w: w["x0"])[0]["text"])
+                    and sum(re.fullmatch(r"\d{1,2}", w["text"]) is not None for w in ws) >= 6]
+            if not data:
+                continue
+            top0 = data[0][0]["top"]
+            head = [w for w in words if top0 - 40 < w["top"] < top0 - 2 and w["text"].upper() in _PU_HEADER_TOKENS]
+            if head:  # only the header band itself, not the legend printed just above it
+                band = max(w["top"] for w in head)
+                head = [w for w in head if w["top"] >= band - 14]
+            cols: list[list] = []
+            for w in sorted(head, key=lambda w: (w["x0"] + w["x1"]) / 2):
+                xc = (w["x0"] + w["x1"]) / 2
+                if cols and abs(xc - cols[-1][0]) < 14:
+                    cols[-1][1].append(w)
+                else:
+                    cols.append([xc, [w]])
+            centers = []
+            for xc, ws in cols:
+                el = _pu_element("".join(w["text"] for w in sorted(ws, key=lambda w: w["top"])))
+                if el:
+                    centers.append((xc, el))
+            if len(centers) < 5:
+                continue
+            first_col = min(c for c, _ in centers) - 12
+            for ws in data:
+                car = int(ws[0]["text"])
+                for w in ws[1:]:
+                    xc = (w["x0"] + w["x1"]) / 2
+                    if xc < first_col or not re.fullmatch(r"\d{1,2}", w["text"]):
+                        continue
+                    d, el = min((abs(xc - c), el) for c, el in centers)
+                    if d < 14:
+                        rows.append(dict(car=car, element=el, count=int(w["text"])))
+    return pd.DataFrame(rows, columns=["car", "element", "count"]).drop_duplicates(["car", "element"], keep="last")
+
+
+_NEW_HEADER = re.compile(r"(?:with|using|use|fitted|fit)\s+an?\s+new\s+([a-z \-\n]+?)\s*\(([A-Za-z\-]+)\)[^:()]{0,80}:", re.I)
+_NUM_WORDS = {"two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10}
+_LIMIT = re.compile(r"of\s+the\s+(?:[a-z]+\s+\((\d+)\)|(two|three|four|five|six|seven|eight|nine|ten))\s+(?:new\s+)?[a-z\-\s]*?(?:allowed|permitted)", re.I)
+
+
+def parse_pu_new(path: Path) -> pd.DataFrame:
+    """"New PU elements for this Event/Competition": car, element, prev (used before), limit.
+
+    One block per element ("... with a new turbocharger (TC):"), one line per driver
+    ending with the number previously used. The season allowance is read from the
+    compliance sentence ("... the fifth (5th) of the four (4) new ... allowed"); NaN
+    when the document does not state it."""
+    import pdfplumber
+
+    with pdfplumber.open(path) as pdf:
+        text = "\n".join(pg.extract_text() or "" for pg in pdf.pages)
+    heads = list(_NEW_HEADER.finditer(text))
+    rows = []
+    for i, h in enumerate(heads):
+        el = _pu_element(h.group(2))
+        if el is None:
+            continue
+        seg = text[h.end(): heads[i + 1].start() if i + 1 < len(heads) else len(text)]
+        lim = _LIMIT.search(seg)
+        for line in seg.splitlines():
+            m = re.fullmatch(r"\s*(\d{1,2})\s+\D.*?\s(\d{1,2})\s*", line)
+            if m:
+                limit = (int(lim.group(1)) if lim.group(1) else _NUM_WORDS[lim.group(2).lower()]) if lim else None
+                rows.append(dict(car=int(m.group(1)), element=el, prev=int(m.group(2)), limit=limit))
+    return pd.DataFrame(rows, columns=["car", "element", "prev", "limit"])
+
+
+def _is_pu_new(title: str) -> bool:
+    return "new pu elements" in title.lower()
+
+
+def _is_pu_usage(title: str) -> bool:
+    return "pu elements used per driver" in title.lower()
+
+
+_PU_INFRINGEMENT = re.compile(r"(?:Infringement|Offence|Decision)\s*-\s*Cars?\s*([\d ,&and]+?)\s*-\s*(.*)", re.I)
+_PU_WORDS = re.compile(r"\bPU\b|power unit|elements?\b|\bICE\b|MGU|turbo|energy store|control electronics", re.I)
+
+
+def _event_rounds(year: int):
+    """Map an FIA event (name, document time) to the Jolpica round of `year`."""
+    import pandas as pd
+
+    from f1pred import timeline
+
+    evy = timeline.events()[timeline.events().year == year]
+    names = {_norm(n): int(r) for n, r in zip(evy.race_name, evy["round"])}
+
+    def rnd(event: str, ts) -> int | None:
+        if _norm(event) in names:
+            return names[_norm(event)]
+        m = evy[(evy.race_start - pd.Timedelta("8D") <= ts) & (ts <= evy.race_start + pd.Timedelta("1D"))]
+        return int(m["round"].iat[0]) if len(m) == 1 else None
+    return rnd
+
+
+def pu_tables() -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
+    """Power unit usage, new elements and PU penalty decisions, each row stamped with its
+    FIA publication time.
+
+    usage:        year, round, car, element, count, available_utc, document
+                  (elements used so far this season, as published at that event)
+    new:          year, round, car, element, prev, limit, available_utc, document
+                  (a new element fitted at that event; prev = number used before it;
+                  limit = season allowance as this document states it, else NaN;
+                  static.pu_limits() holds the checked values)
+    infringement: year, round, car, available_utc, title
+                  (stewards' documents about PU elements; from titles in the index, no PDF needed)
+    """
+    import pandas as pd
+
+    use, new, inf = [], [], []
+    for f in sorted((FIA_DIR / "index").glob("*.json")):
+        idx = json.loads(f.read_text())
+        year = idx["year"]
+        rnd_of = _event_rounds(year)
+        for eid in idx["event_order"]:
+            e = idx["events"][eid]
+            for doc in e["documents"] or []:
+                t = pd.Timestamp(doc["published_utc"])
+                title = re.sub(r"^Doc \d+ - ", "", doc["title"])
+                m = _PU_INFRINGEMENT.search(title)
+                if m and _PU_WORDS.search(m.group(2)) and "practice start" not in m.group(2).lower():
+                    r = rnd_of(e["event"], t)
+                    for car in re.findall(r"\d+", m.group(1)):
+                        inf.append(dict(year=year, round=r, car=int(car), available_utc=t, title=title))
+                kind = "usage" if _is_pu_usage(title) else "new" if _is_pu_new(title) else None
+                if kind is None:
+                    continue
+                path = FIA_DIR / str(year) / unquote(doc["url"].rsplit("/", 1)[-1])
+                r = rnd_of(e["event"], t)
+                if r is None or not path.exists():
+                    log.warning("PU %s not matched / missing: %s %s", kind, year, e["event"])
+                    continue
+                try:
+                    P = parse_pu_usage(path) if kind == "usage" else parse_pu_new(path)
+                except Exception as ex:  # a broken PDF must not stop the table
+                    log.warning("parse %s failed: %s", path.name, ex)
+                    continue
+                if P.empty and kind == "usage":
+                    log.warning("no PU table in %s", path.name)
+                (use if kind == "usage" else new).append(
+                    P.assign(year=year, round=r, available_utc=t, document=path.name))
+    U = pd.concat(use, ignore_index=True) if use else pd.DataFrame()
+    N = pd.concat(new, ignore_index=True) if new else pd.DataFrame()
+    I = pd.DataFrame(inf, columns=["year", "round", "car", "available_utc", "title"])
+    return U, N, I

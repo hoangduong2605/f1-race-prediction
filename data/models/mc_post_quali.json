@@ -1,8 +1,8 @@
 {
  "dnf_model": "logistic",
  "dnf_logloss_valid": {
-  "logistic": 0.32032180348923567,
-  "lgb": 0.3263219589166265
+  "logistic": 0.31880267872469237,
+  "lgb": 0.3247835984038531
  },
  "sigma": 0.4,
  "sc_boost": 0.5,

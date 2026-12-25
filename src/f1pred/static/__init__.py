@@ -18,6 +18,11 @@ def power_units() -> pd.DataFrame:
 
 
 @lru_cache(maxsize=1)
+def pu_limits() -> pd.DataFrame:
+    """year, element, limit: power unit elements allowed per season before a grid penalty."""
+    return pd.read_csv(HERE / "pu_limits.csv", comment="#")
+
+
 def entry_overrides() -> pd.DataFrame:
     """Known line-up changes for weekends without an official entry list yet.
     action: add (driver joins Team) or remove (driver leaves). round empty = whole season."""

@@ -48,7 +48,8 @@ def run(checkpoint: str, events: list[int], cfg: rankers.Config | None = None,
             year = int(X[X.event_idx == e].year.iat[0])
             model = rankers.fit(train, cols, year, cfg)
             dnf_models = {k: dnf.fit(train, cols, k) for k in dnf_kinds}
-        E = X[(X.event_idx == e) & ~X.dns].copy()
+        # non-starters stay in: who will not start is only known on race day
+        E = X[X.event_idx == e].copy()
         E["score"] = model.score(E)
         a, b = model.score_parts(E)
         E["score_lgb"], E["score_xgb"] = a, b

@@ -18,16 +18,23 @@ from f1pred import predict, timeline
 
 
 def next_event() -> tuple[int, int, list[str]]:
-    """The next weekend whose race has not started, and the checkpoints already reached."""
+    """The next weekend whose race has not started, and the checkpoints reached.
+
+    A checkpoint counts as reached when its cut-off has passed, or earlier when the
+    data it is about is already in: post_quali once this weekend's qualifying has been
+    downloaded (Saturday evening, not only an hour before the race). Features then use
+    what is known now, which is never more than what the cut-off allows."""
     now = pd.Timestamp.now(tz="UTC")
     ev = timeline.events()
-    up = ev[ev.race_start > now - pd.Timedelta("3h")].sort_values("race_start")
+    up = ev[ev.race_start > now].sort_values("race_start")  # never after the start: no overwrite
     if up.empty:
         raise SystemExit("no upcoming race in the calendar")
     e = up.iloc[0]
     c = timeline.checkpoints()
     c = c[(c.year == e.year) & (c["round"] == e["round"])]
     reached = [str(x) for x in c[c.cutoff_utc <= now].checkpoint]
+    if "post_quali" not in reached and pd.notna(e.get("quali_key")) and pd.notna(e.quali_end) and e.quali_end <= now:
+        reached.append("post_quali")
     return int(e.year), int(e["round"]), reached or ["pre_weekend"]
 
 
@@ -38,6 +45,7 @@ def main() -> int:
     ap.add_argument("--round", type=int)
     ap.add_argument("--checkpoints", nargs="+", default=["all"])
     ap.add_argument("--score", action="store_true")
+    ap.add_argument("--force", action="store_true", help="replace a pre-race prediction with a backfill")
     a = ap.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)-7s %(message)s")
     warnings.filterwarnings("ignore", category=UserWarning)
@@ -51,7 +59,9 @@ def main() -> int:
         cps = []
     for cp in cps:
         P = predict.predict(y, r, cp)
-        d = predict.save(P)
+        d = predict.save(P, force=a.force)
+        if d is None:
+            continue
         top = P.drivers.head(3)
         logging.info("%d R%02d %s -> %s | top 3: %s", y, r, cp, d,
                      ", ".join(f"{x.Driver} {x.p_win:.0%}" for x in top.itertuples()))

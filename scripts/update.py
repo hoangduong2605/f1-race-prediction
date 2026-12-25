@@ -3,18 +3,20 @@
 Runs every step that has something new to do and exits quickly otherwise, so a
 scheduler can call it often (deploy/f1-update.timer: every 30 min).
 
-    1. download (current season): Jolpica calendar and results, live weather forecast,
-       then FastF1 sessions and pre-season testing (only with a valid F1TV token;
-       without one it notifies and skips them instead of waiting)
+    1. download (current season, and the next from November): Jolpica calendar and
+       results, live weather forecast, then FastF1 sessions and pre-season testing (only
+       with a valid F1TV token; without one it notifies and skips them instead of
+       waiting), and around race weekends the FIA upgrade documents
     2. process new sessions (sessions finished partial are processed again once complete)
     3. session summaries; full feature rebuild when a new race result arrived (training data)
-    4. predict the next race weekend at the latest checkpoint reached, again whenever
-       new input arrived, until the race starts
+    4. predict the next race weekend at the latest checkpoint reached (post_quali as
+       soon as qualifying is in), again whenever new input arrived, until the race starts
     5. score the prediction log, refresh the app files
     6. optional (--push): commit predictions/ and push
 
 Usage:
     python -I scripts/update.py [--year 2027] [--no-download] [--push]
+    (default seasons: see seasons(); a December final race is still downloaded)
 """
 from __future__ import annotations
 
@@ -83,6 +85,28 @@ def process(year: int, state: dict) -> bool:
     return bool(new or upgraded)
 
 
+def seasons(now: pd.Timestamp) -> list[int]:
+    """Seasons to update: this year while it still has a race in the last 7 days or
+    ahead (a final race in December included), next year from November on (calendar,
+    testing), and next year alone once this one is over."""
+    years = []
+    sched = ROOT / "data" / "processed" / "jolpica_schedule.parquet"
+    j = pd.read_parquet(sched, columns=["season", "race_date"]) if sched.exists() else pd.DataFrame()
+    this = j[j.season == now.year] if len(j) else j
+    if this.empty or (pd.to_datetime(this.race_date).dt.tz_localize("UTC") >= now - pd.Timedelta("7D")).any():
+        years.append(now.year)
+    if now.month >= 11 or not years:
+        years.append(now.year + 1)
+    return years
+
+
+def fia_window(now: pd.Timestamp) -> bool:
+    """True around a race weekend: from 5 days before a race to 2 days after it."""
+    from f1pred import timeline  # noqa: E402
+    rs = timeline.events().race_start
+    return bool(((rs - pd.Timedelta("5D") <= now) & (now <= rs + pd.Timedelta("2D"))).any())
+
+
 def fingerprint(paths: list[Path]) -> str:
     h = hashlib.sha1()
     for p in paths:
@@ -109,20 +133,28 @@ def main() -> int:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)-7s %(message)s",
                         handlers=[logging.StreamHandler(sys.stdout),
                                   logging.FileHandler(ROOT / "logs" / f"update_{datetime.now():%Y%m%d}.log")])
-    year = a.year or datetime.now().year + (1 if datetime.now().month == 12 else 0)
+    now = pd.Timestamp.now(tz="UTC")
+    years = [a.year] if a.year else seasons(now)
+    ys = [str(y) for y in years]
+    log.info("seasons: %s", ", ".join(ys))
     state = load_state()
 
     # 1. download
     if not a.no_download:
         # a failed download (source down, calendar not published) must not stop the
         # rest: predictions are then made from the data already there
-        run("scripts/download_season.py", "--years", str(year), "--sources", "jolpica,forecast", "--done-marker", "-",
+        run("scripts/download_season.py", "--years", *ys, "--sources", "jolpica,forecast", "--done-marker", "-",
             check=False)
         ok, msg = token_ok()
         if ok:
-            run("scripts/download_season.py", "--years", str(year), "--sources", "testing,fastf1", "--done-marker", "-",
+            run("scripts/download_season.py", "--years", *ys, "--sources", "testing,fastf1", "--done-marker", "-",
                 check=False)
-        else:
+        # FIA Car Presentation Submissions (upgrade features): the latest event's
+        # document list is fetched again, only around race weekends (Crawl-delay 10 s)
+        if fia_window(now):
+            run("scripts/download_fia.py", "--years", *ys, "--refresh-latest", "1", "--done-marker", "-",
+                check=False)
+        if not ok:
             log.warning("FastF1 sessions skipped: %s", msg)
             if not state.get("token_warned"):
                 notify("F1 update: F1TV token needed", "Run: .venv/bin/python -m fastf1 auth f1tv --authenticate")
@@ -131,7 +163,7 @@ def main() -> int:
             state["token_warned"] = False
 
     # 2-3. processed tables, summaries, features
-    new_sessions = process(year, state)
+    new_sessions = any([process(y, state) for y in years])
     run("scripts/build_processed.py", "--jolpica-only")  # calendar and Jolpica results (cheap, always)
     if new_sessions:
         run("scripts/build_features.py", "--summaries")
@@ -155,7 +187,7 @@ def main() -> int:
         cp = reached[-1]
         inputs = fingerprint([ROOT / "data" / "features" / "summaries", RAW / "openmeteo" / "live",
                               ROOT / "data" / "processed" / "jolpica_schedule.parquet",
-                              ROOT / "src" / "f1pred" / "static"])
+                              ROOT / "src" / "f1pred" / "static", RAW / "fia" / str(y)])
         key = f"{y}/{r}/{cp}"
         if state["inputs"].get(key) != inputs:
             run("scripts/predict.py", "--year", str(y), "--round", str(r), "--checkpoints", cp)

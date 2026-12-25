@@ -18,7 +18,7 @@ and use only the data that was known at that moment.
 | Driver form | Index 0–100 and its trend over the last three races |
 | Race context | Safety-car probability, expected pit stops, overtaking difficulty, rain |
 | Teammate duel | Probability of finishing ahead of the teammate |
-| Explanation | SHAP contributions behind each driver's position |
+| Explanation | In plain words: what moves each driver up or down, in finishing places (SHAP of both rankers, blended like the score) |
 
 Three checkpoints per weekend, each with its own model:
 
@@ -28,6 +28,11 @@ Three checkpoints per weekend, each with its own model:
 | After practice | 30 min after practice | long-run and one-lap pace (sprint weekends: FP1) |
 | After qualifying | 1 h before the race | qualifying, sprint, starting grid |
 
+Live, the after-qualifying prediction is published as soon as qualifying results are in
+(Saturday evening), with the qualifying order standing in for the grid until the official
+grid with penalties is out. A prediction made before the race is never overwritten
+after the start.
+
 ## Results
 
 Walk-forward backtest: every race of 2025 and 2026 (47 races) was predicted by models
@@ -35,17 +40,20 @@ trained only on earlier races. Hyperparameters were tuned on 2023–2024 only.
 
 | Checkpoint | Method | Spearman | NDCG@10 | Winner | Podium hits /3 | Top-10 hits /10 | Mean position error |
 |---|---|---|---|---|---|---|---|
-| Before the weekend | **Model** | **0.608** | **0.861** | **28%** | **1.79** | **7.45** | **3.86** |
-|  | Elo rating | 0.583 | 0.848 | 21% | 1.53 | 7.34 | 3.99 |
-| After practice | **Model** | **0.638** | **0.872** | **32%** | **1.81** | **7.55** | **3.61** |
-|  | Elo rating | 0.583 | 0.848 | 21% | 1.53 | 7.34 | 3.99 |
-| After qualifying | **Model** | **0.695** | 0.893 | 57% | **2.09** | **7.77** | **3.20** |
-|  | Starting grid | 0.659 | 0.892 | **66%** | 2.02 | 7.72 | 3.34 |
-|  | Qualifying order | 0.683 | **0.895** | 64% | 1.98 | 7.77 | 3.23 |
+| Before the weekend | **Model** | **0.604** | **0.853** | **28%** | **1.77** | **7.38** | **3.94** |
+|  | Elo rating | 0.576 | 0.843 | 21% | 1.49 | 7.32 | 4.10 |
+| After practice | **Model** | **0.630** | **0.864** | **32%** | **1.77** | **7.53** | **3.70** |
+|  | Elo rating | 0.576 | 0.843 | 21% | 1.49 | 7.32 | 4.10 |
+| After qualifying | **Model** | **0.688** | **0.890** | 57% | **2.09** | **7.77** | **3.30** |
+|  | Starting grid | 0.651 | 0.887 | **66%** | 2.02 | 7.68 | 3.44 |
+|  | Qualifying order | 0.676 | **0.890** | 64% | 1.98 | 7.72 | 3.33 |
 
-The model beats each baseline in about two races out of three (paired t = 2.0, 4.4
+Every driver on the entry list counts, including those who did not start: who will not
+start is only known on race day, so a fair test cannot leave them out.
+
+The model beats each baseline in about two races out of three (paired t = 2.2, 4.4
 and 2.4 for the three checkpoints). Probabilities from the Monte Carlo simulation have a
-log loss of 0.086 for the winner after qualifying, against 0.194 for a uniform guess.
+log loss of 0.085 for the winner after qualifying, against 0.192 for a uniform guess.
 
 Known weaknesses:
 - After qualifying, the favourite's win probability is still a little low: predicted 48 % on average, observed 57 %.
@@ -75,7 +83,7 @@ Five checks, the first four automated in `tests/`:
 2. **Perturbation.** Shuffling or noising all future data changes no feature.
 3. **Retraining.** Permuting the results of the predicted race and every later race changes no prediction.
 4. **Positive control.** Permuting earlier results does change predictions, so the tests are able to fail.
-5. **Plausibility.** Before-weekend accuracy stays clearly below after-qualifying accuracy (ratio 0.87), and the SHAP drivers of each checkpoint make sense.
+5. **Plausibility.** Before-weekend accuracy stays clearly below after-qualifying accuracy (ratio 0.88), and the SHAP drivers of each checkpoint make sense.
 
 ## How it works
 

@@ -270,15 +270,16 @@ def entries(S: Store, year: int, rnd: int) -> pd.DataFrame:
 
 
 def provisional_entries(S: Store, year: int, rnd: int) -> pd.DataFrame:
-    """Upcoming weekend without an entry list: drivers of this weekend's sessions so far
-    (practice reserve drivers excluded once a qualifying-type session exists), else the
-    line-up of the latest known race, both corrected by static/entry_overrides.csv."""
+    """Upcoming weekend without an entry list: the drivers of this weekend's qualifying-type
+    sessions once there is one; before that the line-up of pre-season testing (round 1)
+    or of the latest race, corrected by static/entry_overrides.csv."""
     ds = S["driver_session"]
     cur = ds[(ds.year == year) & (ds["round"] == rnd)] if len(ds) else ds
-    if len(cur):
-        q = cur[cur.kind.isin(["quali", "sprint_quali", "sprint"])]
-        src = (q if len(q) else cur).drop_duplicates("Driver")
-        base = src[["Driver", "Team"]].copy()
+    q = cur[cur.kind.isin(["quali", "sprint_quali", "sprint"])] if len(cur) else cur
+    if len(q):
+        # a qualifying-type session shows the racing line-up; practice alone does not
+        # (teams run young drivers in some FP1 sessions)
+        base = q.drop_duplicates("Driver")[["Driver", "Team"]].copy()
         last = S["entry_list"].sort_values("event_idx").drop_duplicates("Driver", keep="last")
         base["DriverNumber"] = base.Driver.map(last.set_index("Driver").DriverNumber)
     else:
@@ -294,7 +295,7 @@ def provisional_entries(S: Store, year: int, rnd: int) -> pd.DataFrame:
             base = e[e.event_idx == e.event_idx.max()][["Driver", "DriverNumber", "Team"]].copy()
     ov = static.entry_overrides()
     ov = ov[(ov.year == year) & (ov["round"].isna() | (ov["round"] == rnd))]
-    if len(cur) == 0:  # an observed weekend line-up needs no correction
+    if len(q) == 0:  # an observed qualifying line-up needs no correction
         base = base[~base.Driver.isin(ov[ov.action == "remove"].Driver)]
         add = ov[ov.action == "add"][["Driver", "DriverNumber", "Team"]]
         base = pd.concat([base[~base.Driver.isin(add.Driver)], add], ignore_index=True)
@@ -546,6 +547,15 @@ def build(store: Store, year: int, rnd: int, checkpoint: str) -> pd.DataFrame:
         out["grid"] = out.grid.replace(0, len(out) + 1)  # pit-lane start: behind the whole field
         if "q_position" in out:
             out["grid_penalty"] = out.grid - out.q_position
+        out["grid_source"] = "official"
+    elif "q_position" in out and out.q_position.notna().any():
+        # live, before the starting grid is published (it comes with the race result in
+        # Jolpica): qualifying order, no penalties. Never used in training, where the
+        # official grid is always known at the post_quali cut-off.
+        out["grid"] = out.q_position.fillna(len(out) + 1).rank(method="first")
+        out["pit_lane_start"] = 0.0
+        out["grid_penalty"] = 0.0
+        out["grid_source"] = "qualifying order"
 
     # --- relative versions within the event -----------------------------------------------
     for c in ("elo", "S_ewm", "team_q_best_pct_ewm", "team_r_median_corr_pct_ewm"):

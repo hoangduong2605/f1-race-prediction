@@ -1,10 +1,10 @@
 year,round,race_name,checkpoint,backfill,favourite,favourite_p_win,actual_winner,spearman,ndcg10,winner_hit,podium_hits,top10_hits,mae
-2026,20,Brazilian Grand Prix,post_practice,True,VER,0.4056,NOR,0.87,0.947,0.0,1,9,2.667
-2026,20,Brazilian Grand Prix,post_quali,True,NOR,0.4737,NOR,0.922,0.982,1.0,1,10,1.905
-2026,20,Brazilian Grand Prix,pre_weekend,True,VER,0.432,NOR,0.887,0.95,0.0,1,9,2.286
-2026,21,Las Vegas Grand Prix,post_practice,True,VER,0.2687,VER,0.692,0.899,1.0,2,8,3.905
-2026,21,Las Vegas Grand Prix,post_quali,True,VER,0.4234,VER,0.617,0.885,1.0,2,8,4.286
-2026,21,Las Vegas Grand Prix,pre_weekend,True,VER,0.3096,VER,0.696,0.864,1.0,2,7,3.905
+2026,20,Brazilian Grand Prix,post_practice,True,VER,0.41,NOR,0.887,0.947,0.0,1,9,2.545
+2026,20,Brazilian Grand Prix,post_quali,True,NOR,0.4772,NOR,0.928,0.982,1.0,1,10,1.909
+2026,20,Brazilian Grand Prix,pre_weekend,True,VER,0.439,NOR,0.902,0.95,0.0,1,9,2.182
+2026,21,Las Vegas Grand Prix,post_practice,True,VER,0.2667,VER,0.732,0.899,1.0,2,8,3.727
+2026,21,Las Vegas Grand Prix,post_quali,True,VER,0.4174,VER,0.623,0.885,1.0,2,8,4.545
+2026,21,Las Vegas Grand Prix,pre_weekend,True,VER,0.3294,VER,0.724,0.864,1.0,2,7,3.909
 2026,22,Qatar Grand Prix,post_practice,True,VER,0.4019,ANT,0.836,0.933,0.0,1,9,2.545
 2026,22,Qatar Grand Prix,post_quali,True,RUS,0.3738,ANT,0.84,0.947,0.0,2,9,2.545
 2026,22,Qatar Grand Prix,pre_weekend,True,VER,0.3837,ANT,0.771,0.921,0.0,1,9,3.091

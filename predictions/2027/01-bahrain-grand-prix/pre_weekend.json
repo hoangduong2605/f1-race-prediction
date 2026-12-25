@@ -7,7 +7,7 @@
   "checkpoint": "pre_weekend",
   "cutoff_utc": "2027-03-12T10:30:00+00:00",
   "race_start_utc": "2027-03-14T15:00:00+00:00",
-  "generated_utc": "2026-12-23T02:15:14+00:00",
+  "generated_utc": "2026-12-25T09:43:41+00:00",
   "backfill": false,
   "calendar_estimated": true,
   "provisional_entry_list": true,
@@ -16,7 +16,9 @@
   "sigma": 0.6,
   "sc_boost": 0.5,
   "gamma": 0.0,
-  "dnf_model": "logistic"
+  "dnf_model": "logistic",
+  "grid_source": null,
+  "baseline_position": 11.5
  },
  "context": {
   "safety_car_probability_model": 0.765,

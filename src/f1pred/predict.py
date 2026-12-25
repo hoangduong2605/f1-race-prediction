@@ -5,7 +5,7 @@
     3. driver form: index 0-100 and its trend over the last 3 events
     4. race context: safety car, pit stops, overtaking difficulty, rain
     5. teammate head-to-head: P(finishing ahead of the teammate)
-    6. explanation: SHAP contributions per driver
+    6. explanation: SHAP contributions per driver, in plain words and finishing places
 
 The models are trained on every event with a result before the predicted one, with
 the configuration chosen in Phase 3 (data/models/config_*.json, mc_*.json). Features
@@ -22,16 +22,14 @@ from functools import lru_cache
 
 import numpy as np
 import pandas as pd
-import shap
 
-from f1pred import features, timeline, weather
+from f1pred import explain, features, timeline, weather
 from f1pred.models import backtest, data, dnf, rankers, simulate
 from f1pred.paths import PROCESSED, ROOT
 
 log = logging.getLogger("predict")
 OUT = ROOT / "predictions"
 LOG_FILE = OUT / "log.csv"
-N_TOP_SHAP = 6
 DEFAULT_SC = 0.75
 
 
@@ -151,9 +149,6 @@ def predict(year: int, rnd: int, checkpoint: str, n_sims: int = simulate.N_SIMS)
     X = features.build(store(), year, rnd, checkpoint)
     X["event_idx"] = e
     provisional = bool(X["provisional"].any()) if "provisional" in X else False
-    if "dns" in X_all and len(X_all[(X_all.event_idx == e)]):
-        dns = X_all[(X_all.event_idx == e) & X_all.dns].Driver  # known non-starters (past events only)
-        X = X[~X.Driver.isin(dns)].reset_index(drop=True)
 
     ens = rankers.fit(train, cols, year, cfg)
     dm = dnf.fit(train, cols, mc["dnf_model"])
@@ -188,16 +183,8 @@ def predict(year: int, rnd: int, checkpoint: str, n_sims: int = simulate.N_SIMS)
         D["grid"] = X.grid.to_numpy()
     D = D.sort_values("pred_rank").reset_index(drop=True)
 
-    # SHAP of the LightGBM ranker (positive = pushes the driver up the order)
-    sv = shap.TreeExplainer(ens.lgb_model).shap_values(X.reindex(columns=cols).astype(float).to_numpy())
-    rows = []
-    for i, d in enumerate(X.Driver):
-        top = np.argsort(-np.abs(sv[i]))[:N_TOP_SHAP]
-        for k in top:
-            v = X[cols[k]].iat[i] if cols[k] in X else np.nan
-            rows.append(dict(Driver=d, feature=cols[k], value=None if pd.isna(v) else round(float(v), 4),
-                             shap=round(float(sv[i, k]), 4)))
-    shap_df = pd.DataFrame(rows)
+    # explanation: SHAP of both rankers, blended like the score, in finishing places
+    why = explain.explain(ens, X, score, S.exp_position.to_numpy())
 
     ctx = dict(safety_car_probability_model=round(sc, 3), **_sc_history(ev.circuit_id, e),
                **_circuit_history(ev.circuit_id, year), rain=_rain(X, year, rnd, ev.circuit_id, cut))
@@ -208,8 +195,10 @@ def predict(year: int, rnd: int, checkpoint: str, n_sims: int = simulate.N_SIMS)
                 backfill=bool(now >= ev.race_start), calendar_estimated=bool(ev.get("calendar_estimated", False)),
                 provisional_entry_list=provisional, train_events=int(train.event_idx.nunique()),
                 n_sims=n_sims, sigma=mc["sigma"], sc_boost=mc["sc_boost"], gamma=mc.get("gamma", 0.0),
-                dnf_model=mc["dnf_model"])
-    return Prediction(D, ctx, shap_df, meta)
+                dnf_model=mc["dnf_model"],
+                grid_source=str(X.grid_source.iat[0]) if "grid_source" in X and pd.notna(X.grid_source.iat[0]) else None)
+    meta["baseline_position"] = round(explain.baseline_position(S.exp_position.to_numpy()), 2)
+    return Prediction(D, ctx, why, meta)
 
 
 # --------------------------------------------------------------------------- output
@@ -218,7 +207,7 @@ def _markdown(P: Prediction) -> str:
     lines = [f"# {m['year']} {m['race_name']}: {m['checkpoint'].replace('_', ' ')}", "",
              f"Data cut-off {m['cutoff_utc'][:16].replace('T', ' ')} UTC, generated "
              f"{m['generated_utc'][:16].replace('T', ' ')} UTC"
-             + (" (backfill: generated after the race, for evaluation)" if m["backfill"] else "") + "."]
+             + (" (made after the race, for testing)" if m["backfill"] else "") + "."]
     if m["calendar_estimated"] or m["provisional_entry_list"]:
         lines.append("Provisional: " + ", ".join(x for x, f in (("estimated session times", m["calendar_estimated"]),
                                                                 ("entry list not yet published", m["provisional_entry_list"])) if f) + ".")
@@ -229,15 +218,25 @@ def _markdown(P: Prediction) -> str:
         t[c] = (t[c] * 100).round(0).astype("Int64").astype(str) + "%"
     t = t.drop(columns=["range_low", "range_high"]).rename(columns={
         "pred_rank": "#", "exp_position": "expected", "p_win": "win", "p_podium": "podium", "p_top10": "top 10",
-        "p_dnf": "DNF", "form_index": "form", "p_beat_teammate": "beats teammate"})
+        "p_dnf": "retires", "form_index": "form", "p_beat_teammate": "beats teammate"})
     lines += ["", t.to_markdown(index=False), "", "Context: " + json.dumps(P.context), ""]
     return "\n".join(lines)
 
 
-def save(P: Prediction) -> "Path":  # noqa: F821
+def save(P: Prediction, force: bool = False) -> "Path | None":  # noqa: F821
+    """Write the prediction files and its rows in the public log.
+
+    A prediction published before the race is never replaced by one generated after
+    the start (a backfill), unless force=True: the log must show what was predicted
+    in advance."""
     d = event_dir(P.meta["year"], P.meta["round"])
     d.mkdir(parents=True, exist_ok=True)
     cp = P.meta["checkpoint"]
+    old_meta = d / f"{cp}.json"
+    if not force and P.meta["backfill"] and old_meta.exists() \
+            and not json.loads(old_meta.read_text())["meta"].get("backfill", True):
+        log.warning("%s: keeping the prediction published before the race", old_meta)
+        return None
     P.drivers.to_csv(d / f"{cp}.csv", index=False)
     P.shap.to_csv(d / f"{cp}_shap.csv", index=False)
     (d / f"{cp}.json").write_text(json.dumps(dict(meta=P.meta, context=P.context), indent=1, default=str))

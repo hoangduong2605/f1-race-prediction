@@ -12,139 +12,139 @@
 
 | checkpoint    | method   |   events |   spearman |   ndcg10 |   winner |   podium_hits |   top10_hits |   mae |
 |:--------------|:---------|---------:|-----------:|---------:|---------:|--------------:|-------------:|------:|
-| pre_weekend   | model    |       47 |      0.608 |    0.861 |    0.277 |         1.787 |        7.447 | 3.862 |
-| pre_weekend   | elo      |       47 |      0.583 |    0.848 |    0.213 |         1.532 |        7.34  | 3.991 |
-| post_practice | model    |       47 |      0.638 |    0.872 |    0.319 |         1.809 |        7.553 | 3.613 |
-| post_practice | elo      |       47 |      0.583 |    0.848 |    0.213 |         1.532 |        7.34  | 3.991 |
-| post_quali    | model    |       47 |      0.695 |    0.893 |    0.574 |         2.085 |        7.766 | 3.2   |
-| post_quali    | elo      |       47 |      0.583 |    0.848 |    0.213 |         1.532 |        7.34  | 3.991 |
-| post_quali    | grid     |       47 |      0.659 |    0.892 |    0.66  |         2.021 |        7.723 | 3.34  |
-| post_quali    | quali    |       47 |      0.683 |    0.895 |    0.638 |         1.979 |        7.766 | 3.229 |
+| pre_weekend   | model    |       47 |      0.604 |    0.853 |    0.277 |         1.766 |        7.383 | 3.936 |
+| pre_weekend   | elo      |       47 |      0.576 |    0.843 |    0.213 |         1.489 |        7.319 | 4.097 |
+| post_practice | model    |       47 |      0.63  |    0.864 |    0.319 |         1.766 |        7.532 | 3.696 |
+| post_practice | elo      |       47 |      0.576 |    0.843 |    0.213 |         1.489 |        7.319 | 4.097 |
+| post_quali    | model    |       47 |      0.688 |    0.89  |    0.574 |         2.085 |        7.766 | 3.299 |
+| post_quali    | elo      |       47 |      0.576 |    0.843 |    0.213 |         1.489 |        7.319 | 4.097 |
+| post_quali    | grid     |       47 |      0.651 |    0.887 |    0.66  |         2.021 |        7.681 | 3.435 |
+| post_quali    | quali    |       47 |      0.676 |    0.89  |    0.638 |         1.979 |        7.723 | 3.332 |
 
 ### Paired difference in Spearman, model minus baseline (test)
 | checkpoint    | baseline   |   events |   mean_diff |   std_error |    t |   model_better |   baseline_better |
 |:--------------|:-----------|---------:|------------:|------------:|-----:|---------------:|------------------:|
-| pre_weekend   | elo        |       47 |       0.025 |       0.012 | 1.98 |             30 |                16 |
-| post_practice | elo        |       47 |       0.055 |       0.013 | 4.4  |             33 |                14 |
+| pre_weekend   | elo        |       47 |       0.029 |       0.013 | 2.24 |             29 |                17 |
+| post_practice | elo        |       47 |       0.055 |       0.012 | 4.44 |             33 |                14 |
 | post_quali    | grid       |       47 |       0.037 |       0.015 | 2.41 |             33 |                14 |
 
 ### Validation 2023-2024 (used for tuning)
 
 | checkpoint    | method   |   events |   spearman |   ndcg10 |   winner |   podium_hits |   top10_hits |   mae |
 |:--------------|:---------|---------:|-----------:|---------:|---------:|--------------:|-------------:|------:|
-| pre_weekend   | model    |       46 |      0.641 |    0.892 |    0.587 |         1.565 |        7.891 | 3.526 |
-| pre_weekend   | elo      |       46 |      0.619 |    0.885 |    0.609 |         1.435 |        7.87  | 3.66  |
-| post_practice | model    |       46 |      0.647 |    0.894 |    0.543 |         1.674 |        7.935 | 3.545 |
-| post_practice | elo      |       46 |      0.619 |    0.885 |    0.609 |         1.435 |        7.87  | 3.66  |
-| post_quali    | model    |       46 |      0.714 |    0.915 |    0.63  |         1.87  |        8.326 | 3.03  |
-| post_quali    | elo      |       46 |      0.619 |    0.885 |    0.609 |         1.435 |        7.87  | 3.66  |
-| post_quali    | grid     |       46 |      0.667 |    0.895 |    0.543 |         1.978 |        7.891 | 3.254 |
-| post_quali    | quali    |       46 |      0.68  |    0.897 |    0.587 |         1.891 |        7.978 | 3.195 |
+| pre_weekend   | model    |       46 |      0.634 |    0.889 |    0.587 |         1.543 |        7.87  | 3.586 |
+| pre_weekend   | elo      |       46 |      0.614 |    0.882 |    0.609 |         1.435 |        7.848 | 3.72  |
+| post_practice | model    |       46 |      0.643 |    0.891 |    0.543 |         1.674 |        7.913 | 3.597 |
+| post_practice | elo      |       46 |      0.614 |    0.882 |    0.609 |         1.435 |        7.848 | 3.72  |
+| post_quali    | model    |       46 |      0.708 |    0.912 |    0.63  |         1.87  |        8.283 | 3.092 |
+| post_quali    | elo      |       46 |      0.614 |    0.882 |    0.609 |         1.435 |        7.848 | 3.72  |
+| post_quali    | grid     |       46 |      0.659 |    0.892 |    0.543 |         1.957 |        7.891 | 3.312 |
+| post_quali    | quali    |       46 |      0.672 |    0.893 |    0.587 |         1.87  |        7.957 | 3.255 |
 
 ## First 5 races after a rules change
 |   season | checkpoint    | method   |   events |   spearman |   ndcg10 |   winner |   podium_hits |
 |---------:|:--------------|:---------|---------:|-----------:|---------:|---------:|--------------:|
 |     2022 | pre_weekend   | model    |        5 |      0.447 |    0.798 |      0.4 |           1.6 |
 |     2022 | pre_weekend   | elo      |        5 |      0.399 |    0.78  |      0   |           1.4 |
-|     2026 | pre_weekend   | model    |        5 |      0.521 |    0.846 |      0.2 |           1.4 |
-|     2026 | pre_weekend   | elo      |        5 |      0.457 |    0.811 |      0   |           1   |
+|     2026 | pre_weekend   | model    |        5 |      0.486 |    0.78  |      0.2 |           1.2 |
+|     2026 | pre_weekend   | elo      |        5 |      0.376 |    0.766 |      0   |           0.6 |
 |     2022 | post_practice | model    |        5 |      0.429 |    0.804 |      0.8 |           1.8 |
 |     2022 | post_practice | elo      |        5 |      0.399 |    0.78  |      0   |           1.4 |
-|     2026 | post_practice | model    |        5 |      0.574 |    0.851 |      0.2 |           1.4 |
-|     2026 | post_practice | elo      |        5 |      0.457 |    0.811 |      0   |           1   |
+|     2026 | post_practice | model    |        5 |      0.492 |    0.78  |      0.2 |           1   |
+|     2026 | post_practice | elo      |        5 |      0.376 |    0.766 |      0   |           0.6 |
 |     2022 | post_quali    | model    |        5 |      0.508 |    0.817 |      0.2 |           2.2 |
 |     2022 | post_quali    | elo      |        5 |      0.399 |    0.78  |      0   |           1.4 |
 |     2022 | post_quali    | grid     |        5 |      0.532 |    0.833 |      0.6 |           2.2 |
 |     2022 | post_quali    | quali    |        5 |      0.531 |    0.841 |      0.6 |           2.2 |
-|     2026 | post_quali    | model    |        5 |      0.669 |    0.88  |      0.8 |           1.6 |
-|     2026 | post_quali    | elo      |        5 |      0.457 |    0.811 |      0   |           1   |
-|     2026 | post_quali    | grid     |        5 |      0.7   |    0.874 |      0.8 |           1.8 |
-|     2026 | post_quali    | quali    |        5 |      0.715 |    0.878 |      0.8 |           1.8 |
+|     2026 | post_quali    | model    |        5 |      0.587 |    0.847 |      0.8 |           1.6 |
+|     2026 | post_quali    | elo      |        5 |      0.376 |    0.766 |      0   |           0.6 |
+|     2026 | post_quali    | grid     |        5 |      0.611 |    0.834 |      0.8 |           1.8 |
+|     2026 | post_quali    | quali    |        5 |      0.618 |    0.838 |      0.8 |           1.8 |
 
 ## Probabilities (test 2025-2026)
 | checkpoint    | target   | calibrated   |   brier |   logloss |
 |:--------------|:---------|:-------------|--------:|----------:|
-| pre_weekend   | p_win    | False        |  0.0389 |    0.1254 |
-| pre_weekend   | p_win    | True         |  0.0423 |    0.135  |
-| pre_weekend   | p_win    | base rate    |  0.046  |    0.1935 |
-| pre_weekend   | p_podium | False        |  0.0782 |    0.2405 |
-| pre_weekend   | p_podium | True         |  0.0792 |    0.2422 |
-| pre_weekend   | p_podium | base rate    |  0.1239 |    0.4138 |
-| pre_weekend   | p_top10  | False        |  0.1681 |    0.5121 |
-| pre_weekend   | p_top10  | True         |  0.1705 |    0.528  |
-| pre_weekend   | p_top10  | base rate    |  0.2497 |    0.6926 |
-| post_practice | p_win    | False        |  0.0387 |    0.1243 |
-| post_practice | p_win    | True         |  0.0403 |    0.1283 |
-| post_practice | p_win    | base rate    |  0.046  |    0.1935 |
-| post_practice | p_podium | False        |  0.0759 |    0.2348 |
-| post_practice | p_podium | True         |  0.0766 |    0.2387 |
-| post_practice | p_podium | base rate    |  0.1239 |    0.4138 |
-| post_practice | p_top10  | False        |  0.1623 |    0.4939 |
-| post_practice | p_top10  | True         |  0.1628 |    0.5028 |
-| post_practice | p_top10  | base rate    |  0.2497 |    0.6926 |
-| post_quali    | p_win    | False        |  0.0262 |    0.0856 |
-| post_quali    | p_win    | True         |  0.0263 |    0.0871 |
-| post_quali    | p_win    | base rate    |  0.046  |    0.1935 |
-| post_quali    | p_podium | False        |  0.0612 |    0.1996 |
-| post_quali    | p_podium | True         |  0.062  |    0.2023 |
-| post_quali    | p_podium | base rate    |  0.1239 |    0.4138 |
-| post_quali    | p_top10  | False        |  0.1488 |    0.4613 |
-| post_quali    | p_top10  | True         |  0.1496 |    0.4851 |
-| post_quali    | p_top10  | base rate    |  0.2497 |    0.6926 |
+| pre_weekend   | p_win    | False        |  0.0384 |    0.1248 |
+| pre_weekend   | p_win    | True         |  0.0416 |    0.1338 |
+| pre_weekend   | p_win    | base rate    |  0.0454 |    0.1917 |
+| pre_weekend   | p_podium | False        |  0.0783 |    0.2409 |
+| pre_weekend   | p_podium | True         |  0.0796 |    0.2442 |
+| pre_weekend   | p_podium | base rate    |  0.1227 |    0.4106 |
+| pre_weekend   | p_top10  | False        |  0.1695 |    0.5164 |
+| pre_weekend   | p_top10  | True         |  0.171  |    0.5349 |
+| pre_weekend   | p_top10  | base rate    |  0.2495 |    0.6921 |
+| post_practice | p_win    | False        |  0.0383 |    0.1236 |
+| post_practice | p_win    | True         |  0.0397 |    0.127  |
+| post_practice | p_win    | base rate    |  0.0454 |    0.1917 |
+| post_practice | p_podium | False        |  0.0762 |    0.2355 |
+| post_practice | p_podium | True         |  0.0773 |    0.2401 |
+| post_practice | p_podium | base rate    |  0.1227 |    0.4106 |
+| post_practice | p_top10  | False        |  0.1639 |    0.4988 |
+| post_practice | p_top10  | True         |  0.1641 |    0.5056 |
+| post_practice | p_top10  | base rate    |  0.2495 |    0.6921 |
+| post_quali    | p_win    | False        |  0.0259 |    0.0848 |
+| post_quali    | p_win    | True         |  0.0261 |    0.0864 |
+| post_quali    | p_win    | base rate    |  0.0454 |    0.1917 |
+| post_quali    | p_podium | False        |  0.0609 |    0.1979 |
+| post_quali    | p_podium | True         |  0.0613 |    0.1998 |
+| post_quali    | p_podium | base rate    |  0.1227 |    0.4106 |
+| post_quali    | p_top10  | False        |  0.1507 |    0.4673 |
+| post_quali    | p_top10  | True         |  0.1509 |    0.4813 |
+| post_quali    | p_top10  | base rate    |  0.2495 |    0.6921 |
 
 ### Isotonic calibration, decided on validation (fit 2023, score 2024)
 | checkpoint    | target   |   logloss_raw |   logloss_isotonic |
 |:--------------|:---------|--------------:|-------------------:|
-| pre_weekend   | p_win    |        0.1399 |             0.2238 |
-| pre_weekend   | p_podium |        0.272  |             0.3207 |
-| pre_weekend   | p_top10  |        0.4647 |             0.5147 |
-| post_practice | p_win    |        0.1429 |             0.3128 |
-| post_practice | p_podium |        0.2847 |             0.3529 |
-| post_practice | p_top10  |        0.4466 |             0.4895 |
-| post_quali    | p_win    |        0.1247 |             0.223  |
-| post_quali    | p_podium |        0.2301 |             0.3098 |
-| post_quali    | p_top10  |        0.3768 |             0.4082 |
+| pre_weekend   | p_win    |        0.139  |             0.2243 |
+| pre_weekend   | p_podium |        0.2703 |             0.3195 |
+| pre_weekend   | p_top10  |        0.4645 |             0.5141 |
+| post_practice | p_win    |        0.142  |             0.3019 |
+| post_practice | p_podium |        0.285  |             0.3823 |
+| post_practice | p_top10  |        0.4468 |             0.4895 |
+| post_quali    | p_win    |        0.1249 |             0.2214 |
+| post_quali    | p_podium |        0.2287 |             0.3077 |
+| post_quali    | p_top10  |        0.3766 |             0.4436 |
 
 ### Reliability, post_quali, raw Monte Carlo probabilities (test)
 | target   | bin            |   n |   predicted |   observed |
 |:---------|:---------------|----:|------------:|-----------:|
-| p_win    | (-0.001, 0.05] | 784 |       0.004 |      0.001 |
-| p_win    | (0.05, 0.1]    |  43 |       0.073 |      0     |
+| p_win    | (-0.001, 0.05] | 796 |       0.004 |      0.001 |
+| p_win    | (0.05, 0.1]    |  44 |       0.074 |      0     |
 | p_win    | (0.1, 0.2]     |  60 |       0.143 |      0.133 |
-| p_win    | (0.2, 0.3]     |  37 |       0.245 |      0.243 |
-| p_win    | (0.3, 0.5]     |  30 |       0.393 |      0.467 |
-| p_win    | (0.5, 0.7]     |  18 |       0.597 |      0.778 |
+| p_win    | (0.2, 0.3]     |  36 |       0.246 |      0.25  |
+| p_win    | (0.3, 0.5]     |  30 |       0.392 |      0.467 |
+| p_win    | (0.5, 0.7]     |  18 |       0.596 |      0.778 |
 | p_win    | (0.7, 1.0]     |   1 |       0.783 |      1     |
-| p_podium | (-0.001, 0.05] | 653 |       0.005 |      0.008 |
-| p_podium | (0.05, 0.1]    |  35 |       0.069 |      0.114 |
-| p_podium | (0.1, 0.2]     |  59 |       0.142 |      0.102 |
-| p_podium | (0.2, 0.3]     |  29 |       0.256 |      0.207 |
-| p_podium | (0.3, 0.5]     |  64 |       0.395 |      0.406 |
-| p_podium | (0.5, 0.7]     |  65 |       0.604 |      0.585 |
-| p_podium | (0.7, 1.0]     |  68 |       0.807 |      0.824 |
-| p_top10  | (-0.001, 0.05] |  35 |       0.042 |      0     |
-| p_top10  | (0.05, 0.1]    | 133 |       0.074 |      0.075 |
-| p_top10  | (0.1, 0.2]     | 149 |       0.142 |      0.188 |
-| p_top10  | (0.2, 0.3]     |  95 |       0.247 |      0.295 |
-| p_top10  | (0.3, 0.5]     | 116 |       0.398 |      0.422 |
-| p_top10  | (0.5, 0.7]     |  95 |       0.591 |      0.547 |
-| p_top10  | (0.7, 1.0]     | 350 |       0.891 |      0.866 |
+| p_podium | (-0.001, 0.05] | 664 |       0.005 |      0.008 |
+| p_podium | (0.05, 0.1]    |  34 |       0.069 |      0.118 |
+| p_podium | (0.1, 0.2]     |  58 |       0.142 |      0.103 |
+| p_podium | (0.2, 0.3]     |  30 |       0.255 |      0.2   |
+| p_podium | (0.3, 0.5]     |  69 |       0.395 |      0.406 |
+| p_podium | (0.5, 0.7]     |  63 |       0.603 |      0.587 |
+| p_podium | (0.7, 1.0]     |  67 |       0.807 |      0.821 |
+| p_top10  | (-0.001, 0.05] |  37 |       0.042 |      0     |
+| p_top10  | (0.05, 0.1]    | 145 |       0.075 |      0.083 |
+| p_top10  | (0.1, 0.2]     | 149 |       0.14  |      0.195 |
+| p_top10  | (0.2, 0.3]     |  92 |       0.244 |      0.304 |
+| p_top10  | (0.3, 0.5]     | 118 |       0.395 |      0.415 |
+| p_top10  | (0.5, 0.7]     |  94 |       0.591 |      0.553 |
+| p_top10  | (0.7, 1.0]     | 350 |       0.892 |      0.857 |
 
 ## DNF model (test 2025-2026)
 | checkpoint    | model     |   brier |   logloss |
 |:--------------|:----------|--------:|----------:|
-| pre_weekend   | logistic  |  0.116  |    0.392  |
-| pre_weekend   | lgb       |  0.1135 |    0.3836 |
-| pre_weekend   | base rate |  0.118  |    0.3989 |
-| post_practice | logistic  |  0.1164 |    0.3937 |
-| post_practice | lgb       |  0.1133 |    0.381  |
-| post_practice | base rate |  0.118  |    0.3989 |
-| post_quali    | logistic  |  0.1204 |    0.3998 |
-| post_quali    | lgb       |  0.1135 |    0.3833 |
-| post_quali    | base rate |  0.118  |    0.3989 |
+| pre_weekend   | logistic  |  0.1149 |    0.3889 |
+| pre_weekend   | lgb       |  0.1124 |    0.381  |
+| pre_weekend   | base rate |  0.1168 |    0.3958 |
+| post_practice | logistic  |  0.1152 |    0.3906 |
+| post_practice | lgb       |  0.1122 |    0.3784 |
+| post_practice | base rate |  0.1168 |    0.3958 |
+| post_quali    | logistic  |  0.1192 |    0.3966 |
+| post_quali    | lgb       |  0.1125 |    0.3809 |
+| post_quali    | base rate |  0.1168 |    0.3958 |
 
 ## Leak test step 4: plausibility
-Spearman pre_weekend 0.608, post_practice 0.638, post_quali 0.695; ratio pre/post-quali = 0.87 (OK: clearly lower)
+Spearman pre_weekend 0.604, post_practice 0.630, post_quali 0.688; ratio pre/post-quali = 0.88 (OK: clearly lower)
 
 ### SHAP, pre_weekend (model trained before 2026 R20)
 | feature                         |   mean_abs_shap |
@@ -187,15 +187,15 @@ Spearman pre_weekend 0.608, post_practice 0.638, post_quali 0.695; ratio pre/pos
 ## Leak test step 5: last 4 events of 2026
 | event    | checkpoint    | predicted_top3            | actual_podium   |   podium_hits |   spearman |
 |:---------|:--------------|:--------------------------|:----------------|--------------:|-----------:|
-| 2026 R20 | pre_weekend   | VER 44%, ANT 19%, LEC 11% | NOR, VER, HAD   |             1 |       0.89 |
-| 2026 R21 | pre_weekend   | VER 32%, NOR 16%, ANT 15% | VER, NOR, PIA   |             2 |       0.7  |
+| 2026 R20 | pre_weekend   | VER 43%, ANT 19%, LEC 11% | NOR, VER, HAD   |             1 |       0.9  |
+| 2026 R21 | pre_weekend   | VER 32%, NOR 17%, ANT 15% | VER, NOR, PIA   |             2 |       0.72 |
 | 2026 R22 | pre_weekend   | VER 38%, NOR 18%, ANT 11% | ANT, RUS, PIA   |             1 |       0.77 |
 | 2026 R23 | pre_weekend   | VER 27%, ANT 25%, NOR 15% | VER, PIA, ANT   |             2 |       0.85 |
-| 2026 R20 | post_practice | VER 41%, ANT 31%, LEC 10% | NOR, VER, HAD   |             1 |       0.87 |
-| 2026 R21 | post_practice | VER 27%, LEC 15%, NOR 14% | VER, NOR, PIA   |             2 |       0.69 |
+| 2026 R20 | post_practice | VER 41%, ANT 30%, LEC 10% | NOR, VER, HAD   |             1 |       0.89 |
+| 2026 R21 | post_practice | VER 27%, LEC 15%, NOR 14% | VER, NOR, PIA   |             2 |       0.73 |
 | 2026 R22 | post_practice | VER 41%, ANT 17%, NOR 13% | ANT, RUS, PIA   |             1 |       0.84 |
 | 2026 R23 | post_practice | VER 27%, NOR 22%, ANT 15% | VER, PIA, ANT   |             2 |       0.9  |
-| 2026 R20 | post_quali    | NOR 48%, ANT 23%, RUS 13% | NOR, VER, HAD   |             1 |       0.92 |
-| 2026 R21 | post_quali    | VER 42%, NOR 25%, RUS 14% | VER, NOR, PIA   |             2 |       0.62 |
+| 2026 R20 | post_quali    | NOR 46%, ANT 23%, RUS 14% | NOR, VER, HAD   |             1 |       0.93 |
+| 2026 R21 | post_quali    | VER 43%, NOR 26%, ANT 14% | VER, NOR, PIA   |             2 |       0.62 |
 | 2026 R22 | post_quali    | RUS 38%, ANT 27%, NOR 16% | ANT, RUS, PIA   |             2 |       0.84 |
 | 2026 R23 | post_quali    | ANT 34%, VER 20%, HAD 20% | VER, PIA, ANT   |             2 |       0.84 |
